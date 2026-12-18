@@ -1,37 +1,37 @@
 #!/usr/bin/env python3
-"""Met à jour les jeux de cartes data/<sujet>.js à partir de sources ouvertes.
+"""Génère des BROUILLONS de cartes à partir de sources ouvertes.
 
 Bibliothèque standard uniquement (aucun paquet externe, aucune clé API).
 
-- Lit la liste des sources dans sources.yaml (format YAML simplifié :
-  une clé par sujet, suivie de lignes « - https://... »).
-- Pour chaque source : récupère le titre, une date (métadonnées ou texte) et
-  un COURT EXTRAIT du contenu. Aucun texte intégral n'est stocké.
-- Écrit data/<sujet>.js : chaque carte porte sa source citée (titre, URL, date).
-  Aucune carte n'est écrite sans source.
+- Lit sources.yaml (format simplifié : une clé par sujet, lignes « - https://... »).
+- Pour chaque source : récupère titre, lien, date de récupération et un COURT
+  EXTRAIT (300 caractères max). Aucun texte intégral n'est stocké.
+- Écrit UNIQUEMENT dans drafts/<sujet>.json : chaque brouillon porte
+  "statut": "a-relire". Aucun écrit dans data/ — data/ ne contient que des
+  cartes validées (voir tools/valider.py).
+- Rapport local (non versionné, voir .gitignore) : tools/dernier_rapport.txt.
+  Les sources en échec y sont listées sans bloquer les autres.
 
 Usage : python3 tools/update_sources.py
-Rapport : affiche les sources en échec à la fin et les écrit dans
-tools/dernier_rapport.txt.
 """
 
 import json
 import re
 import sys
 import urllib.request
-from datetime import date, datetime, timezone
+from datetime import datetime, timezone
 from html import unescape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES_YAML = ROOT / "sources.yaml"
-DATA_DIR = ROOT / "data"
+DRAFTS_DIR = ROOT / "drafts"
 RAPPORT = ROOT / "tools" / "dernier_rapport.txt"
 
 USER_AGENT = "flashcards-web-source-checker/1.0 (contact: local)"
 TIMEOUT = 20
 MAX_OCTETS = 300_000
-TAILLE_EXTRAIT = 240
+TAILLE_EXTRAIT = 300
 
 SUJETS = {
     "nis2": "NIS2",
@@ -44,7 +44,6 @@ SUJETS = {
 
 
 def lire_sources(chemin):
-    """Parse le YAML simplifié : {sujet: [url, ...]}."""
     sources = {}
     sujet = None
     for ligne in chemin.read_text(encoding="utf-8").splitlines():
@@ -63,7 +62,7 @@ def fetch(url):
     with urllib.request.urlopen(req, timeout=TIMEOUT) as rep:
         octets = rep.read(MAX_OCTETS)
         charset = rep.headers.get_content_charset() or "utf-8"
-    return octets.decode(charset, errors="replace")
+    return octets.decode(charset, errors="replace"), rep.status
 
 
 def nettoyer_texte(html):
@@ -81,57 +80,20 @@ def extraire_titre(html):
     return unescape(m.group(1)).strip() if m else ""
 
 
-def extraire_date(html, texte):
-    motifs = [
-        r'(?is)<meta[^>]+(?:property|name)=["\'](?:article:published_time|date|dc\.date|dc\.date\.issued)["\'][^>]+content=["\']([^"\']+)',
-        r"(\d{4}-\d{2}-\d{2})",
-        r"(\d{2}/\d{2}/\d{4})",
-    ]
-    for motif in motifs:
-        m = re.search(motif, html if motif.startswith("(?is)<meta") else texte)
-        if m:
-            brut = m.group(1)
-            for fmt in ("%Y-%m-%d", "%d/%m/%Y"):
-                try:
-                    return datetime.strptime( brut, fmt).date().isoformat()
-                except ValueError:
-                    pass
-            return brut
-    return ""
-
-
-def construire_carte(url, html):
+def construire_brouillon(url, html, statut_http):
     titre = extraire_titre(html) or url
     texte = nettoyer_texte(html)
     extrait = texte[:TAILLE_EXTRAIT].strip()
-    if extrait:
-        extrait += "…" if len(texte) > TAILLE_EXTRAIT else ""
+    if extrait and len(texte) > TAILLE_EXTRAIT:
+        extrait += "…"
     return {
-        "question": titre,
-        "answer": extrait or "(aucun extrait disponible — consulter la source)",
-        "source": {
-            "titre": titre,
-            "url": url,
-            "date": extraire_date(html, texte),
-        },
+        "titre": titre,
+        "url": url,
+        "date_recuperation": datetime.now(timezone.utc).date().isoformat(),
+        "extrait": extrait or "(aucun extrait disponible — consulter la source)",
+        "http": statut_http,
+        "statut": "a-relire",
     }
-
-
-def ecrire_deck(sujet, nom, cartes):
-    DATA_DIR.mkdir(exist_ok=True)
-    chemin = DATA_DIR / f"{sujet}.js"
-    deck = {"sujet": nom, "cartes": cartes}
-    corps = json.dumps(deck, ensure_ascii=False, indent=2)
-    contenu = (
-        "// Jeu de cartes « " + nom + " » — chaque carte cite sa source.\n"
-        "// Généré par tools/update_sources.py le "
-        + date.today().isoformat()
-        + " à partir de sources.yaml. Ne pas éditer à la main.\n"
-        "window.FLASHCARDS_DECKS = window.FLASHCARDS_DECKS || {};\n"
-        "window.FLASHCARDS_DECKS['" + sujet + "'] = " + corps + ";\n"
-    )
-    chemin.write_text(contenu, encoding="utf-8")
-    return chemin
 
 
 def main():
@@ -139,21 +101,28 @@ def main():
         print(f"sources.yaml introuvable : {SOURCES_YAML}", file=sys.stderr)
         return 1
     sources = lire_sources(SOURCES_YAML)
+    DRAFTS_DIR.mkdir(exist_ok=True)
     echecs = []
     for sujet, urls in sources.items():
-        nom = SUJETS.get(sujet, sujet)
-        cartes = []
+        brouillons = []
         for url in urls:
             try:
-                html = fetch(url)
-                cartes.append(construire_carte(url, html))
-                print(f"OK    [{sujet}] {url}")
+                html, statut = fetch(url)
+                brouillons.append(construire_brouillon(url, html, statut))
+                print(f"OK    [{sujet}] HTTP {statut} {url}")
             except Exception as err:
                 echecs.append((sujet, url, f"{type(err).__name__}: {err}"))
                 print(f"ECHEC [{sujet}] {url} -> {type(err).__name__}: {err}")
-        if cartes:
-            chemin = ecrire_deck(sujet, nom, cartes)
-            print(f"      -> {len(cartes)} carte(s) écrites dans {chemin.relative_to(ROOT)}")
+        chemin = DRAFTS_DIR / f"{sujet}.json"
+        chemin.write_text(
+            json.dumps(
+                {"sujet": SUJETS.get(sujet, sujet), "brouillons": brouillons},
+                ensure_ascii=False, indent=2,
+            )
+            + "\n",
+            encoding="utf-8",
+        )
+        print(f"      -> {len(brouillons)} brouillon(s) dans {chemin.relative_to(ROOT)} (statut a-relire)")
     lignes = [
         f"Rapport du {datetime.now(timezone.utc).isoformat(timespec='seconds')}",
         f"Sources en échec : {len(echecs)}",
@@ -161,7 +130,7 @@ def main():
     for sujet, url, err in echecs:
         lignes.append(f"- [{sujet}] {url} -> {err}")
     RAPPORT.write_text("\n".join(lignes) + "\n", encoding="utf-8")
-    print(f"\n{len(echecs)} source(s) en échec (voir {RAPPORT.relative_to(ROOT)})")
+    print(f"\n{len(echecs)} source(s) en échec (rapport local : {RAPPORT.relative_to(ROOT)})")
     return 0
 
 
