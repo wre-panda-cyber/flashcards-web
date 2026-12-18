@@ -104,4 +104,88 @@ test('score de session : bonnes réponses / total', () => {
   assert.equal(reponses.length, 5);
 });
 
+// --- Règles de correction (18/12/2026) ---
+
+// Cas 11 : bonne_reponse = phrase complète autonome, 40-250 caractères, ponctuation finale
+test('bonne_reponse : 40-250 car., se termine par une ponctuation', () => {
+  const dir = path.join(__dirname, '..', 'data');
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.js'))) {
+    const sandbox = { window: {} };
+    vm.runInNewContext(fs.readFileSync(path.join(dir, f), 'utf8'), sandbox);
+    for (const deck of Object.values(sandbox.window.FLASHCARDS_DECKS || {})) {
+      for (const c of deck.cartes) {
+        if (!estQcm(c)) continue;
+        const b = c.bonne_reponse;
+        assert.ok(b.length >= 40 && b.length <= 250, `${f}: bonne_reponse ${b.length} car. — "${b}"`);
+        assert.ok(/[.!?]$/.test(b.trim()), `${f}: bonne_reponse sans ponctuation finale — "${b}"`);
+      }
+    }
+  }
+});
+
+// Cas 12 : 3 distracteurs uniques DANS LE SUJET (aucun doublon), non vides, différents de la bonne réponse
+test('distracteurs : 3 par carte, uniques dans le sujet', () => {
+  const dir = path.join(__dirname, '..', 'data');
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.js'))) {
+    const sandbox = { window: {} };
+    vm.runInNewContext(fs.readFileSync(path.join(dir, f), 'utf8'), sandbox);
+    for (const deck of Object.values(sandbox.window.FLASHCARDS_DECKS || {})) {
+      const vus = new Set();
+      for (const c of deck.cartes) {
+        if (!estQcm(c)) continue;
+        assert.equal(c.distracteurs.length, 3, `${f}: ${c.question}`);
+        for (const d of c.distracteurs) {
+          assert.ok(d.trim().length > 0, `${f}: distracteur vide`);
+          assert.notEqual(d.trim().toLowerCase(), c.bonne_reponse.trim().toLowerCase(), `${f}: distracteur = bonne réponse`);
+          const cle = d.trim().toLowerCase();
+          assert.ok(!vus.has(cle), `${f}: distracteur en double dans le sujet — "${d}"`);
+          vus.add(cle);
+        }
+      }
+    }
+  }
+});
+
+// Cas 13 : explication non vide sur chaque carte QCM
+test('explication non vide sur chaque carte QCM', () => {
+  const dir = path.join(__dirname, '..', 'data');
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.js'))) {
+    const sandbox = { window: {} };
+    vm.runInNewContext(fs.readFileSync(path.join(dir, f), 'utf8'), sandbox);
+    for (const deck of Object.values(sandbox.window.FLASHCARDS_DECKS || {})) {
+      for (const c of deck.cartes) {
+        if (estQcm(c)) assert.ok(c.explication && c.explication.trim().length > 0, `${f}: explication vide — ${c.question}`);
+      }
+    }
+  }
+});
+
+// Cas 14 : source = page précise, pas une racine de domaine
+test('source.url n\'est pas une racine de domaine', () => {
+  const dir = path.join(__dirname, '..', 'data');
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.js'))) {
+    const sandbox = { window: {} };
+    vm.runInNewContext(fs.readFileSync(path.join(dir, f), 'utf8'), sandbox);
+    for (const deck of Object.values(sandbox.window.FLASHCARDS_DECKS || {})) {
+      for (const c of deck.cartes) {
+        const u = new URL(c.source.url);
+        assert.ok(u.pathname.length > 1 && u.pathname !== '/', `${f}: racine de domaine refusée — ${c.source.url} (${c.question})`);
+      }
+    }
+  }
+});
+
+// Cas 15 : rendu — le mode par défaut affiche 4 réponses QCM, pas « Afficher la réponse »
+test('rendu : mode QCM par défaut (4 options, pas de bouton « Afficher la réponse » en premier)', () => {
+  const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+  assert.ok(/<option value="qcm" selected>/.test(html), 'option qcm non sélectionnée par défaut');
+  assert.ok(html.includes('id="qcm-options"'), 'bloc options QCM absent');
+  // le bouton « Afficher la réponse » appartient au bloc carte, masqué en mode QCM
+  const iBtn = html.indexOf('btn-show-answer');
+  const iQcm = html.indexOf('id="qcm-block"');
+  const iCard = html.indexOf('id="study-card"');
+  assert.ok(iCard !== -1 && iQcm !== -1, 'blocs carte/QCM présents');
+  assert.ok(iBtn > iCard, '« Afficher la réponse » reste dans le bloc carte (masqué en QCM)');
+});
+
 console.log(passed + ' tests réussis');

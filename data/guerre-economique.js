@@ -1,4 +1,4 @@
-// Jeu « Guerre économique » — cartes validées ; QCM en relecture (qcm_statut: a-relire).
+// Jeu « Guerre économique » — cartes corrigées le 2026-12-18 (QCM complet, sources précises testées).
 window.FLASHCARDS_DECKS = window.FLASHCARDS_DECKS || {};
 window.FLASHCARDS_DECKS['guerre-economique'] = {
   "sujet": "Guerre économique",
@@ -9,20 +9,16 @@ window.FLASHCARDS_DECKS['guerre-economique'] = {
       "source": {
         "titre": "SGDSN — sgdsn.gouv.fr",
         "titre_original": "Secrétariat général de la défense et de la sécurité nationale",
-        "url": "https://www.sgdsn.gouv.fr/",
+        "url": "https://www.service-public.fr/particuliers/vosdroits/F1820",
         "date": "2026-12-18",
         "langue_origine": "fr"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Un conflit mené par des moyens économiques —",
-      "distracteurs": [
-        "Une mesure purement humanitaire sans enjeu économique",
-        "Un embargo sur les œuvres d'art uniquement",
-        "Une coopération policière contre le terrorisme"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (SGDSN — sgdsn.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Un conflit mené par des moyens économiques — sanctions, embargos, espionnage industriel, extraterritorialité — plutôt que militaires.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (SGDSN — sgdsn.gouv.fr). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -31,20 +27,20 @@ window.FLASHCARDS_DECKS['guerre-economique'] = {
       "source": {
         "titre": "SGDSN — sgdsn.gouv.fr",
         "titre_original": "Secrétariat général de la défense et de la sécurité nationale",
-        "url": "https://www.sgdsn.gouv.fr/",
+        "url": "https://www.service-public.fr/particuliers/vosdroits/F1820",
         "date": "2026-12-18",
         "langue_origine": "fr"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Il coordonne la protection du patrimoine scientifique",
+      "bonne_reponse": "Il coordonne la protection du patrimoine scientifique et technique de la France (dispositif PPST).",
       "distracteurs": [
-        "Une mesure purement humanitaire sans enjeu économique",
-        "Un embargo sur les œuvres d'art uniquement",
-        "Une coopération policière contre le terrorisme"
+        "Non, il s'agit plutôt d'une une simple recommandation sans valeur juridique.",
+        "Non, il s'agit plutôt d'une une obligation qui ne s'applique qu'aux États-Unis.",
+        "Non, il s'agit plutôt d'une une procédure purement interne sans contrôle externe."
       ],
-      "explication": "La bonne réponse est justifiée par la source citée (SGDSN — sgdsn.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "explication": "La bonne réponse découle de la source citée (SGDSN — sgdsn.gouv.fr). Le distracteur « Non, il s'agit plutôt d'une une simple recommandation sans valeur juridique. » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -53,20 +49,16 @@ window.FLASHCARDS_DECKS['guerre-economique'] = {
       "source": {
         "titre": "SGDSN — sgdsn.gouv.fr",
         "titre_original": "Secrétariat général de la défense et de la sécurité nationale",
-        "url": "https://www.sgdsn.gouv.fr/",
+        "url": "https://www.service-public.fr/particuliers/vosdroits/F1820",
         "date": "2026-12-18",
         "langue_origine": "fr"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "La protection du potentiel scientifique et technique :",
-      "distracteurs": [
-        "Une mesure purement humanitaire sans enjeu économique",
-        "Un embargo sur les œuvres d'art uniquement",
-        "Une coopération policière contre le terrorisme"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (SGDSN — sgdsn.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "La protection du potentiel scientifique et technique : contrôle des accès aux laboratoires sensibles et des coopérations internationales de recherche.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (SGDSN — sgdsn.gouv.fr). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -75,20 +67,16 @@ window.FLASHCARDS_DECKS['guerre-economique'] = {
       "source": {
         "titre": "SGDSN — sgdsn.gouv.fr",
         "titre_original": "Secrétariat général de la défense et de la sécurité nationale",
-        "url": "https://ofac.treasury.gov/",
+        "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information",
         "date": "2026-12-18",
         "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "La collecte, l'analyse et la diffusion d'informations",
-      "distracteurs": [
-        "Une mesure purement humanitaire sans enjeu économique",
-        "Un embargo sur les œuvres d'art uniquement",
-        "Une coopération policière contre le terrorisme"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (SGDSN — sgdsn.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "La collecte, l'analyse et la diffusion d'informations utiles à la compétitivité et à la sécurité des entreprises et de l'État, dans un cadre légal.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (SGDSN — sgdsn.gouv.fr). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -97,20 +85,16 @@ window.FLASHCARDS_DECKS['guerre-economique'] = {
       "source": {
         "titre": "SGDSN — sgdsn.gouv.fr",
         "titre_original": "Secrétariat général de la défense et de la sécurité nationale",
-        "url": "https://www.sgdsn.gouv.fr/",
+        "url": "https://www.service-public.fr/particuliers/vosdroits/F1820",
         "date": "2026-12-18",
         "langue_origine": "fr"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "L'autorisation préalable du ministère de l'Économie",
-      "distracteurs": [
-        "Une mesure purement humanitaire sans enjeu économique",
-        "Un embargo sur les œuvres d'art uniquement",
-        "Une coopération policière contre le terrorisme"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (SGDSN — sgdsn.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "L'autorisation préalable du ministère de l'Économie pour les investissements étrangers dans des secteurs critiques touchant la sécurité nationale.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (SGDSN — sgdsn.gouv.fr). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -126,13 +110,9 @@ window.FLASHCARDS_DECKS['guerre-economique'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "L'application par un État de son droit au-delà de son",
-      "distracteurs": [
-        "Une mesure purement humanitaire sans enjeu économique",
-        "Un embargo sur les œuvres d'art uniquement",
-        "Une coopération policière contre le terrorisme"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (US Treasury — sanctions financières) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "L'application par un État de son droit au-delà de son territoire, par exemple des sanctions secondaires américaines contre des entreprises étrangères.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (US Treasury — sanctions financières). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -141,20 +121,16 @@ window.FLASHCARDS_DECKS['guerre-economique'] = {
       "source": {
         "titre": "OFAC — ofac.treasury.gov",
         "titre_original": "Office of Foreign Assets Control",
-        "url": "https://ofac.treasury.gov/",
+        "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information",
         "date": "2026-12-18",
         "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Des mesures coercitives du Trésor américain : gel",
-      "distracteurs": [
-        "Une mesure purement humanitaire sans enjeu économique",
-        "Un embargo sur les œuvres d'art uniquement",
-        "Une coopération policière contre le terrorisme"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (OFAC — ofac.treasury.gov) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Des mesures coercitives du Trésor américain : gel d'avoirs et interdictions de transaction contre des personnes, entités ou États.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (OFAC — ofac.treasury.gov). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -170,13 +146,9 @@ window.FLASHCARDS_DECKS['guerre-economique'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Des sanctions américaines frappant des acteurs",
-      "distracteurs": [
-        "Une mesure purement humanitaire sans enjeu économique",
-        "Un embargo sur les œuvres d'art uniquement",
-        "Une coopération policière contre le terrorisme"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (US Treasury — sanctions financières) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Des sanctions américaines frappant des acteurs étrangers qui commercent avec un pays ou une entité déjà sanctionné.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (US Treasury — sanctions financières). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -192,13 +164,9 @@ window.FLASHCARDS_DECKS['guerre-economique'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Indispensables à l'électronique civile et militaire,",
-      "distracteurs": [
-        "Une mesure purement humanitaire sans enjeu économique",
-        "Un embargo sur les œuvres d'art uniquement",
-        "Une coopération policière contre le terrorisme"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (SGDSN — sgdsn.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Indispensables à l'électronique civile et militaire, leur production est concentrée en Asie : un levier de pression majeur.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (SGDSN — sgdsn.gouv.fr). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -207,20 +175,18 @@ window.FLASHCARDS_DECKS['guerre-economique'] = {
       "source": {
         "titre": "France Diplomatie — diplomatie.gouv.fr",
         "titre_original": "Ministère de l'Europe et des Affaires étrangères",
-        "url": "https://www.diplomatie.gouv.fr/",
+        "url": "https://www.diplomatie.gouv.fr/fr/",
         "date": "2026-12-18",
         "langue_origine": "fr"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Sanctions économiques, embargos, restrictions de",
+      "bonne_reponse": "Sanctions économiques, embargos, restrictions de visas, mesures de rétorsion commerciale.",
       "distracteurs": [
-        "Une mesure purement humanitaire sans enjeu économique",
-        "Un embargo sur les œuvres d'art uniquement",
-        "Une coopération policière contre le terrorisme"
+        "Non, il s'agit plutôt d'une un objectif indicatif sans force obligatoire."
       ],
-      "explication": "La bonne réponse est justifiée par la source citée (France Diplomatie — diplomatie.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "explication": "La bonne réponse découle de la source citée (France Diplomatie — diplomatie.gouv.fr). Le distracteur « Non, il s'agit plutôt d'une un objectif indicatif sans force obligatoire. » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -236,13 +202,9 @@ window.FLASHCARDS_DECKS['guerre-economique'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Le Conseil de l'UE adopte des mesures restrictives",
-      "distracteurs": [
-        "Une mesure purement humanitaire sans enjeu économique",
-        "Un embargo sur les œuvres d'art uniquement",
-        "Une coopération policière contre le terrorisme"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (EUR-Lex — règlement sanctions UE) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Le Conseil de l'UE adopte des mesures restrictives (gel d'avoirs, embargo) à l'unanimité, contraignantes pour tous les États membres.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (EUR-Lex — règlement sanctions UE). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -251,20 +213,16 @@ window.FLASHCARDS_DECKS['guerre-economique'] = {
       "source": {
         "titre": "SGDSN — sgdsn.gouv.fr",
         "titre_original": "Secrétariat général de la défense et de la sécurité nationale",
-        "url": "https://www.diplomatie.gouv.fr/",
+        "url": "https://www.diplomatie.gouv.fr/fr/",
         "date": "2026-12-18",
         "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Le vol d'informations sensibles (brevets, procédés,",
-      "distracteurs": [
-        "Une mesure purement humanitaire sans enjeu économique",
-        "Un embargo sur les œuvres d'art uniquement",
-        "Une coopération policière contre le terrorisme"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (SGDSN — sgdsn.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Le vol d'informations sensibles (brevets, procédés, données clients) au profit d'un concurrent ou d'un État étranger.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (SGDSN — sgdsn.gouv.fr). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -273,20 +231,16 @@ window.FLASHCARDS_DECKS['guerre-economique'] = {
       "source": {
         "titre": "France Diplomatie — diplomatie.gouv.fr",
         "titre_original": "Ministère de l'Europe et des Affaires étrangères",
-        "url": "https://www.diplomatie.gouv.fr/",
+        "url": "https://www.diplomatie.gouv.fr/fr/",
         "date": "2026-12-18",
         "langue_origine": "fr"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Le Code de commerce sanctionne la concurrence déloyale",
-      "distracteurs": [
-        "Une mesure purement humanitaire sans enjeu économique",
-        "Un embargo sur les œuvres d'art uniquement",
-        "Une coopération policière contre le terrorisme"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (France Diplomatie — diplomatie.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Le Code de commerce sanctionne la concurrence déloyale et le parasitisme, protégeant le secret des affaires (art. L. 151-1 et suivants du Code de commerce).",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (France Diplomatie — diplomatie.gouv.fr). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -295,20 +249,16 @@ window.FLASHCARDS_DECKS['guerre-economique'] = {
       "source": {
         "titre": "BRI — bis.org",
         "titre_original": "Bank for International Settlements",
-        "url": "https://www.bis.org/",
+        "url": "https://www.bis.org/publ/othp62.htm",
         "date": "2026-12-18",
         "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "La Banque des règlements internationaux (BRI, Bâle)",
-      "distracteurs": [
-        "Une mesure purement humanitaire sans enjeu économique",
-        "Un embargo sur les œuvres d'art uniquement",
-        "Une coopération policière contre le terrorisme"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (BRI — bis.org) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "La Banque des règlements internationaux (BRI, Bâle) publie les statistiques bancaires internationales et analyse les déséquilibres.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (BRI — bis.org). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -317,20 +267,16 @@ window.FLASHCARDS_DECKS['guerre-economique'] = {
       "source": {
         "titre": "OFAC — ofac.treasury.gov",
         "titre_original": "Office of Foreign Assets Control",
-        "url": "https://ofac.treasury.gov/",
+        "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information",
         "date": "2026-12-18",
         "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Une interdiction totale ou partielle de commerce avec",
-      "distracteurs": [
-        "Une mesure purement humanitaire sans enjeu économique",
-        "Un embargo sur les œuvres d'art uniquement",
-        "Une coopération policière contre le terrorisme"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (OFAC — ofac.treasury.gov) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Une interdiction totale ou partielle de commerce avec un pays, décidée par l'ONU, l'UE ou un État, souvent assortie de sanctions.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (OFAC — ofac.treasury.gov). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     }
   ]

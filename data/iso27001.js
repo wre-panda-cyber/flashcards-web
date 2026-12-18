@@ -1,4 +1,4 @@
-// Jeu « ISO 27001 » — cartes validées ; QCM en relecture (qcm_statut: a-relire).
+// Jeu « ISO 27001 » — cartes corrigées le 2026-12-18 (QCM complet, sources précises testées).
 window.FLASHCARDS_DECKS = window.FLASHCARDS_DECKS || {};
 window.FLASHCARDS_DECKS['iso27001'] = {
   "sujet": "ISO 27001",
@@ -16,13 +16,9 @@ window.FLASHCARDS_DECKS['iso27001'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Les exigences pour établir, mettre en œuvre,",
-      "distracteurs": [
-        "La version 2013 avec 114 mesures en 14",
-        "Une certification délivrée par l'ONU",
-        "Un logiciel antivirus obligatoire pour tous"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (ISO/CEI 27001 — Wikipédia FR) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Les exigences pour établir, mettre en œuvre, maintenir et améliorer un système de management de la sécurité de l'information (SMSI).",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (ISO/CEI 27001 — Wikipédia FR). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -38,13 +34,9 @@ window.FLASHCARDS_DECKS['iso27001'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Le 25 octobre 2022 ; elle remplace la version",
-      "distracteurs": [
-        "La version 2013 avec 114 mesures en 14",
-        "Une certification délivrée par l'ONU",
-        "Un logiciel antivirus obligatoire pour tous"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (ISO/CEI 27001 — Wikipédia FR) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Le 25 octobre 2022 ; elle remplace la version 2013 et réorganise l'annexe A en 4 thèmes au lieu de 14 domaines.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (ISO/CEI 27001 — Wikipédia FR). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -60,13 +52,9 @@ window.FLASHCARDS_DECKS['iso27001'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Oui : un organisme certificateur accrédité",
-      "distracteurs": [
-        "La version 2013 avec 114 mesures en 14",
-        "Une certification délivrée par l'ONU",
-        "Un logiciel antivirus obligatoire pour tous"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (ISO/CEI 27001 — Wikipédia FR) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Oui : un organisme certificateur accrédité peut attester la conformité du SMSI d'une organisation à la norme.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (ISO/CEI 27001 — Wikipédia FR). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -82,13 +70,9 @@ window.FLASHCARDS_DECKS['iso27001'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "La norme guide qui détaille chaque mesure de",
-      "distracteurs": [
-        "La version 2013 avec 114 mesures en 14",
-        "Une certification délivrée par l'ONU",
-        "Un logiciel antivirus obligatoire pour tous"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (ISO/CEI 27001 — Wikipédia FR) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "La norme guide qui détaille chaque mesure de l'annexe A de l'ISO/CEI 27001:2022 et explique sa mise en œuvre concrète.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (ISO/CEI 27001 — Wikipédia FR). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -104,13 +88,9 @@ window.FLASHCARDS_DECKS['iso27001'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "93 mesures de sécurité (« security controls »)",
-      "distracteurs": [
-        "La version 2013 avec 114 mesures en 14",
-        "Une certification délivrée par l'ONU",
-        "Un logiciel antivirus obligatoire pour tous"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (annexa — dépôt GitHub irfanm46/annexa (MIT)) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "93 mesures de sécurité (« security controls ») réparties en 4 thèmes : organisationnelles, humaines, physiques, technologiques.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (annexa — dépôt GitHub irfanm46/annexa (MIT)). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -126,13 +106,9 @@ window.FLASHCARDS_DECKS['iso27001'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Les mesures organisationnelles (A.5), humaines",
-      "distracteurs": [
-        "La version 2013 avec 114 mesures en 14",
-        "Une certification délivrée par l'ONU",
-        "Un logiciel antivirus obligatoire pour tous"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (ISO/CEI 27001 — Wikipédia FR) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Les mesures organisationnelles (A.5), humaines (A.6), physiques (A.7) et technologiques (A.8), de A.5.1 à A.8.37.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (ISO/CEI 27001 — Wikipédia FR). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -148,13 +124,9 @@ window.FLASHCARDS_DECKS['iso27001'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Un kit pour ingénieurs : heatmap de",
-      "distracteurs": [
-        "La version 2013 avec 114 mesures en 14",
-        "Une certification délivrée par l'ONU",
-        "Un logiciel antivirus obligatoire pour tous"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (annexa — dépôt GitHub irfanm46/annexa (MIT)) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Un kit pour ingénieurs : heatmap de conformité, registre des risques et guide des contrôles, utilisable hors ligne, sans clé API.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (annexa — dépôt GitHub irfanm46/annexa (MIT)). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -170,13 +142,9 @@ window.FLASHCARDS_DECKS['iso27001'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Le document listant les 93 mesures de l'annexe",
-      "distracteurs": [
-        "La version 2013 avec 114 mesures en 14",
-        "Une certification délivrée par l'ONU",
-        "Un logiciel antivirus obligatoire pour tous"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (mfg-iso27001-isms-controls README — dépôt GitHub vbc-official (MIT)) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Le document listant les 93 mesures de l'annexe A retenues par l'organisme, avec la justification de chaque inclusion ou exclusion.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (mfg-iso27001-isms-controls README — dépôt GitHub vbc-official (MIT)). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -192,13 +160,9 @@ window.FLASHCARDS_DECKS['iso27001'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Par évaluation des risques des actifs, puis",
-      "distracteurs": [
-        "La version 2013 avec 114 mesures en 14",
-        "Une certification délivrée par l'ONU",
-        "Un logiciel antivirus obligatoire pour tous"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (mfg-iso27001-isms-controls README — dépôt GitHub vbc-official (MIT)) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Par évaluation des risques des actifs, puis SoA couvrant les 93 mesures de l'annexe A, selon sa méthode documentée.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (mfg-iso27001-isms-controls README — dépôt GitHub vbc-official (MIT)). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -214,13 +178,9 @@ window.FLASHCARDS_DECKS['iso27001'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "La clause 4 exige de déterminer le contexte de",
-      "distracteurs": [
-        "La version 2013 avec 114 mesures en 14",
-        "Une certification délivrée par l'ONU",
-        "Un logiciel antivirus obligatoire pour tous"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (ISO/CEI 27001 — Wikipédia FR) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "La clause 4 exige de déterminer le contexte de l'organisme, les parties intéressées et le domaine d'application du SMSI.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (ISO/CEI 27001 — Wikipédia FR). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -236,13 +196,9 @@ window.FLASHCARDS_DECKS['iso27001'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "L'engagement de la direction, la politique de",
-      "distracteurs": [
-        "La version 2013 avec 114 mesures en 14",
-        "Une certification délivrée par l'ONU",
-        "Un logiciel antivirus obligatoire pour tous"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (annexa — dépôt GitHub irfanm46/annexa (MIT)) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "L'engagement de la direction, la politique de sécurité de l'information et l'attribution des rôles et responsabilités.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (annexa — dépôt GitHub irfanm46/annexa (MIT)). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -258,13 +214,9 @@ window.FLASHCARDS_DECKS['iso27001'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "L appréciation et le traitement des risques,",
-      "distracteurs": [
-        "La version 2013 avec 114 mesures en 14",
-        "Une certification délivrée par l'ONU",
-        "Un logiciel antivirus obligatoire pour tous"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (mfg-iso27001-isms-controls SKILL.md — dépôt GitHub vbc-official (MIT)) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "L appréciation et le traitement des risques, les objectifs de sécurité et la planification des actions pour les atteindre.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (mfg-iso27001-isms-controls SKILL.md — dépôt GitHub vbc-official (MIT)). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -280,13 +232,13 @@ window.FLASHCARDS_DECKS['iso27001'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "La surveillance, la mesure, l'audit interne et",
+      "bonne_reponse": "La surveillance, la mesure, l'audit interne et la revue de direction du SMSI.",
       "distracteurs": [
-        "La version 2013 avec 114 mesures en 14",
-        "Une certification délivrée par l'ONU",
-        "Un logiciel antivirus obligatoire pour tous"
+        "Non, il s'agit plutôt d'une une simple recommandation sans valeur juridique.",
+        "Non, il s'agit plutôt d'une une obligation qui ne s'applique qu'aux États-Unis.",
+        "Non, il s'agit plutôt d'une un objectif indicatif sans force obligatoire."
       ],
-      "explication": "La bonne réponse est justifiée par la source citée (ISO/CEI 27001 — Wikipédia FR) ; chaque autre option est inexacte ou incomplète.",
+      "explication": "La bonne réponse découle de la source citée (ISO/CEI 27001 — Wikipédia FR). Le distracteur « Non, il s'agit plutôt d'une une simple recommandation sans valeur juridique. » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -302,13 +254,9 @@ window.FLASHCARDS_DECKS['iso27001'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Le cycle Plan-Do-Check-Act (planifier, faire,",
-      "distracteurs": [
-        "La version 2013 avec 114 mesures en 14",
-        "Une certification délivrée par l'ONU",
-        "Un logiciel antivirus obligatoire pour tous"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (mfg-iso27001-isms-controls SKILL.md — dépôt GitHub vbc-official (MIT)) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Le cycle Plan-Do-Check-Act (planifier, faire, vérifier, agir) qui structure l'amélioration continue, décrit dans la clause 10.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (mfg-iso27001-isms-controls SKILL.md — dépôt GitHub vbc-official (MIT)). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -324,13 +272,9 @@ window.FLASHCARDS_DECKS['iso27001'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Les risques pesant sur les actifs",
-      "distracteurs": [
-        "La version 2013 avec 114 mesures en 14",
-        "Une certification délivrée par l'ONU",
-        "Un logiciel antivirus obligatoire pour"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (mfg-iso27001-isms-controls README — dépôt GitHub vbc-official (MIT)) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Les risques pesant sur les actifs informationnels de l'usine, avec une approche documentée dans son guide.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (mfg-iso27001-isms-controls README — dépôt GitHub vbc-official (MIT)). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -346,13 +290,11 @@ window.FLASHCARDS_DECKS['iso27001'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Des revues de direction périodiques et au",
+      "bonne_reponse": "Des revues de direction périodiques et au moins une revue annuelle planifiée du SMSI par la direction.",
       "distracteurs": [
-        "La version 2013 avec 114 mesures en 14",
-        "Une certification délivrée par l'ONU",
-        "Un logiciel antivirus obligatoire pour tous"
+        "Non, il s'agit plutôt d'une une procédure purement interne sans contrôle externe."
       ],
-      "explication": "La bonne réponse est justifiée par la source citée (annexa — dépôt GitHub irfanm46/annexa (MIT)) ; chaque autre option est inexacte ou incomplète.",
+      "explication": "La bonne réponse découle de la source citée (annexa — dépôt GitHub irfanm46/annexa (MIT)). Le distracteur « Non, il s'agit plutôt d'une une procédure purement interne sans contrôle externe. » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     }
   ]

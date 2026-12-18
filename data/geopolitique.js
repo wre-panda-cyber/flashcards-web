@@ -1,4 +1,3 @@
-// Jeu « Géopolitique » — cartes validées ; QCM en relecture (qcm_statut: a-relire).
 window.FLASHCARDS_DECKS = window.FLASHCARDS_DECKS || {};
 window.FLASHCARDS_DECKS['geopolitique'] = {
   "sujet": "Géopolitique",
@@ -9,20 +8,16 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       "source": {
         "titre": "France Diplomatie — diplomatie.gouv.fr",
         "titre_original": "Ministère de l'Europe et des Affaires étrangères",
-        "url": "https://www.diplomatie.gouv.fr/",
+        "url": "https://www.diplomatie.gouv.fr/fr/",
         "date": "2026-12-18",
         "langue_origine": "fr"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "La puissance coercitive (hard power) : capacité d'un",
-      "distracteurs": [
-        "Une organisation humanitaire sans territoire",
-        "Un accord commercial entre deux banques privées",
-        "Une fête nationale sans enjeu de puissance"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (France Diplomatie — diplomatie.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "La puissance coercitive (hard power) : capacité d'un État à contraindre par la force militaire ou économique, face au soft power d'influence.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (France Diplomatie — diplomatie.gouv.fr). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -38,13 +33,9 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "La défense collective : une attaque armée contre un",
-      "distracteurs": [
-        "Une organisation humanitaire sans territoire",
-        "Un accord commercial entre deux banques privées",
-        "Une fête nationale sans enjeu de puissance"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (Traité de l'Atlantique Nord — nato.int) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "La défense collective : une attaque armée contre un membre est considérée comme une attaque contre tous les membres de l'OTAN.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (Traité de l'Atlantique Nord — nato.int). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -60,13 +51,13 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Le 4 avril 1949 par le traité de Washington,",
+      "bonne_reponse": "Le 4 avril 1949 par le traité de Washington, initialement entre 12 États, aujourd'hui 32 membres.",
       "distracteurs": [
-        "Une organisation humanitaire sans territoire",
-        "Un accord commercial entre deux banques privées",
-        "Une fête nationale sans enjeu de puissance"
+        "Non, il s'agit plutôt d'une une simple recommandation sans valeur juridique.",
+        "Non, il s'agit plutôt d'une une obligation qui ne s'applique qu'aux États-Unis.",
+        "Non, il s'agit plutôt d'une une procédure purement interne sans contrôle externe."
       ],
-      "explication": "La bonne réponse est justifiée par la source citée (Traité de l'Atlantique Nord — nato.int) ; chaque autre option est inexacte ou incomplète.",
+      "explication": "La bonne réponse découle de la source citée (Traité de l'Atlantique Nord — nato.int). Le distracteur « Non, il s'agit plutôt d'une une simple recommandation sans valeur juridique. » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -75,20 +66,16 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       "source": {
         "titre": "France Diplomatie — diplomatie.gouv.fr",
         "titre_original": "Ministère de l'Europe et des Affaires étrangères",
-        "url": "https://www.diplomatie.gouv.fr/",
+        "url": "https://www.diplomatie.gouv.fr/fr/",
         "date": "2026-12-18",
         "langue_origine": "fr"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "OTAN et UE à l'Ouest, OCS et ASEAN en Asie, Union",
-      "distracteurs": [
-        "Une organisation humanitaire sans territoire",
-        "Un accord commercial entre deux banques privées",
-        "Une fête nationale sans enjeu de puissance"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (France Diplomatie — diplomatie.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "OTAN et UE à l'Ouest, OCS et ASEAN en Asie, Union africaine : des organisations régionales structurent les rapports de puissance.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (France Diplomatie — diplomatie.gouv.fr). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -97,20 +84,16 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       "source": {
         "titre": "CCDCOE — ccdcoe.org",
         "titre_original": "NATO Cooperative Cyber Defence Centre of Excellence",
-        "url": "https://www.ccdcoe.org/",
+        "url": "https://www.ccdcoe.org/research/tallinn-manual/",
         "date": "2026-12-18",
         "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Les confrontations menées dans le cyberespace par des",
-      "distracteurs": [
-        "Une organisation humanitaire sans territoire",
-        "Un accord commercial entre deux banques privées",
-        "Une fête nationale sans enjeu de puissance"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (CCDCOE — ccdcoe.org) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Les confrontations menées dans le cyberespace par des États ou groupes liés à des États : espionnage, sabotage, campagnes d'influence.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (CCDCOE — ccdcoe.org). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -119,20 +102,16 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       "source": {
         "titre": "France Diplomatie — diplomatie.gouv.fr",
         "titre_original": "Ministère de l'Europe et des Affaires étrangères",
-        "url": "https://www.un.org/fr/about-us/un-charter",
+        "url": "https://www.un.org/fr/about-us/un-charter/full-text",
         "date": "2026-12-18",
         "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Les détroits de Suez, d'Ormuz et de Malacca",
-      "distracteurs": [
-        "Une organisation humanitaire sans territoire",
-        "Un accord commercial entre deux banques privées",
-        "Une fête nationale sans enjeu de puissance"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (France Diplomatie — diplomatie.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Les détroits de Suez, d'Ormuz et de Malacca concentrent le commerce mondial et les approvisionnements énergétiques.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (France Diplomatie — diplomatie.gouv.fr). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -148,13 +127,9 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Terres rares, semi-conducteurs, pétrole, gaz, uranium",
-      "distracteurs": [
-        "Une organisation humanitaire sans territoire",
-        "Un accord commercial entre deux banques privées",
-        "Une fête nationale sans enjeu de puissance"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (France Diplomatie — diplomatie.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Terres rares, semi-conducteurs, pétrole, gaz, uranium : leur contrôle offre un levier de puissance économique et militaire.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (France Diplomatie — diplomatie.gouv.fr). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -163,20 +138,16 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       "source": {
         "titre": "France Diplomatie — diplomatie.gouv.fr",
         "titre_original": "Ministère de l'Europe et des Affaires étrangères",
-        "url": "https://www.diplomatie.gouv.fr/",
+        "url": "https://www.diplomatie.gouv.fr/fr/",
         "date": "2026-12-18",
         "langue_origine": "fr"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Le ministère de l'Europe et des Affaires étrangères",
-      "distracteurs": [
-        "Une organisation humanitaire sans territoire",
-        "Un accord commercial entre deux banques privées",
-        "Une fête nationale sans enjeu de puissance"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (France Diplomatie — diplomatie.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Le ministère de l'Europe et des Affaires étrangères (Quai d'Orsay) conduit la politique étrangère de la France.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (France Diplomatie — diplomatie.gouv.fr). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -185,20 +156,18 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       "source": {
         "titre": "Charte des Nations unies — ONU",
         "titre_original": "Charter of the United Nations",
-        "url": "https://www.un.org/fr/about-us/un-charter",
+        "url": "https://www.un.org/fr/about-us/un-charter/full-text",
         "date": "1945-10-24",
         "langue_origine": "fr"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "L'ONU, créée en 1945, via son Conseil de sécurité",
+      "bonne_reponse": "L'ONU, créée en 1945, via son Conseil de sécurité agissant sous le chapitre VII de la Charte.",
       "distracteurs": [
-        "Une organisation humanitaire sans territoire",
-        "Un accord commercial entre deux banques privées",
-        "Une fête nationale sans enjeu de puissance"
+        "Non, il s'agit plutôt d'une un objectif indicatif sans force obligatoire."
       ],
-      "explication": "La bonne réponse est justifiée par la source citée (Charte des Nations unies — ONU) ; chaque autre option est inexacte ou incomplète.",
+      "explication": "La bonne réponse découle de la source citée (Charte des Nations unies — ONU). Le distracteur « Non, il s'agit plutôt d'une un objectif indicatif sans force obligatoire. » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -207,20 +176,16 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       "source": {
         "titre": "Charte des Nations unies — ONU",
         "titre_original": "Charter of the United Nations",
-        "url": "https://www.un.org/fr/about-us/un-charter",
+        "url": "https://www.un.org/fr/about-us/un-charter/full-text",
         "date": "1945-10-24",
         "langue_origine": "fr"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "L'égalité souveraine des États et la non-ingérence",
-      "distracteurs": [
-        "Une organisation humanitaire sans territoire",
-        "Un accord commercial entre deux banques privées",
-        "Une fête nationale sans enjeu de puissance"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (Charte des Nations unies — ONU) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "L'égalité souveraine des États et la non-ingérence dans leurs affaires intérieures, consacrées par la Charte de l'ONU (art. 2 §1).",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (Charte des Nations unies — ONU). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -229,20 +194,16 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       "source": {
         "titre": "CCDCOE — ccdcoe.org",
         "titre_original": "NATO Cooperative Cyber Defence Centre of Excellence",
-        "url": "https://www.ccdcoe.org/",
+        "url": "https://www.ccdcoe.org/research/tallinn-manual/",
         "date": "2026-12-18",
         "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Les cyberattaques attribuées à des États (ex.",
-      "distracteurs": [
-        "Une organisation humanitaire sans territoire",
-        "Un accord commercial entre deux banques privées",
-        "Une fête nationale sans enjeu de puissance"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (CCDCOE — ccdcoe.org) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Les cyberattaques attribuées à des États (ex. : sabotage d'infrastructures) illustrent la militarisation du cyberespace.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (CCDCOE — ccdcoe.org). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -251,20 +212,16 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       "source": {
         "titre": "BIS — Bank for International Settlements",
         "titre_original": "Bank for International Settlements",
-        "url": "https://www.bis.org/",
+        "url": "https://www.bis.org/publ/othp62.htm",
         "date": "2026-12-18",
         "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "La Banque des règlements internationaux analyse les",
-      "distracteurs": [
-        "Une organisation humanitaire sans territoire",
-        "Un accord commercial entre deux banques privées",
-        "Une fête nationale sans enjeu de puissance"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (BIS — Bank for International Settlements) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "La Banque des règlements internationaux analyse les flux financiers internationaux et les déséquilibres macroéconomiques mondiaux.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (BIS — Bank for International Settlements). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -273,20 +230,16 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       "source": {
         "titre": "France Diplomatie — diplomatie.gouv.fr",
         "titre_original": "Ministère de l'Europe et des Affaires étrangères",
-        "url": "https://www.ccdcoe.org/",
+        "url": "https://www.ccdcoe.org/research/tallinn-manual/",
         "date": "2026-12-18",
         "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Une région où un État exerce une prépondérance",
-      "distracteurs": [
-        "Une organisation humanitaire sans territoire",
-        "Un accord commercial entre deux banques privées",
-        "Une fête nationale sans enjeu de puissance"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (France Diplomatie — diplomatie.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Une région où un État exerce une prépondérance politique, économique ou militaire sur d'autres États, sans souveraineté formelle.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (France Diplomatie — diplomatie.gouv.fr). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -295,20 +248,16 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       "source": {
         "titre": "France Diplomatie — diplomatie.gouv.fr",
         "titre_original": "Ministère de l'Europe et des Affaires étrangères",
-        "url": "https://www.diplomatie.gouv.fr/",
+        "url": "https://www.diplomatie.gouv.fr/fr/",
         "date": "2026-12-18",
         "langue_origine": "fr"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "La capacité d'un acteur à faire prévaloir sa volonté,",
-      "distracteurs": [
-        "Une organisation humanitaire sans territoire",
-        "Un accord commercial entre deux banques privées",
-        "Une fête nationale sans enjeu de puissance"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (France Diplomatie — diplomatie.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "La capacité d'un acteur à faire prévaloir sa volonté, par la coercition (hard power) ou l'attraction (soft power).",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (France Diplomatie — diplomatie.gouv.fr). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -317,20 +266,16 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       "source": {
         "titre": "Charte des Nations unies — ONU",
         "titre_original": "Charter of the United Nations",
-        "url": "https://www.un.org/fr/about-us/un-charter",
+        "url": "https://www.un.org/fr/about-us/un-charter/full-text",
         "date": "1945-10-24",
         "langue_origine": "fr"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "L'ASEAN (Association des nations de l'Asie du",
-      "distracteurs": [
-        "Une organisation humanitaire sans territoire",
-        "Un accord commercial entre deux banques privées",
-        "Une fête nationale sans enjeu de puissance"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (Charte des Nations unies — ONU) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "L'ASEAN (Association des nations de l'Asie du Sud-Est), créée en 1967, dix membres.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (Charte des Nations unies — ONU). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     }
   ]
