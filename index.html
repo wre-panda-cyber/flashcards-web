@@ -98,6 +98,7 @@
   <p>Collez un texte, générez des cartes, révisez avec répétition espacée. Tout reste dans votre navigateur (localStorage).</p>
 </header>
 <main>
+  <p class="muted hidden" id="stockage-msg" role="alert"></p>
   <section id="import-section">
     <h2>1. Importer un texte</h2>
     <p class="muted">Formats reconnus : « Terme : définition », « Q: … » suivi de « R: … », ou titre Markdown (# Titre) suivi de son texte.</p>
@@ -252,6 +253,7 @@
         return !(c.source && c.source.url) ? false : true;
       });
       cards = [];
+      currentSlug = slug;
       acceptees.forEach(function (c) {
         window.FlashcardsCore.addCardToDeck(cards, newCard(c.question, c.answer, c.source));
       });
@@ -301,6 +303,36 @@
   var queue = [];
   var current = null;
   var NEW_LIMIT_KEY = 'flashcards-web.newLimit';
+  var journal = window.FlashcardsCore.loadJournal(window.localStorage);
+  var currentSlug = 'import';
+  var cardShownAt = 0;
+
+  function saveJournalSafe() {
+    try {
+      window.FlashcardsCore.saveJournal(window.localStorage, journal);
+    } catch (e) {
+      var msg = document.getElementById('stockage-msg');
+      if (msg) {
+        msg.textContent = 'Espace de stockage plein : exportez vos données.';
+        msg.classList.remove('hidden');
+      }
+    }
+  }
+
+  function recordEvent(card, grade, intervalAvant, intervalApres) {
+    var duree = cardShownAt ? (Date.now() - cardShownAt) / 1000 : 0;
+    var ev = window.FlashcardsCore.makeEvent(currentSlug, card.id, grade, intervalAvant, intervalApres, duree, Date.now());
+    var r = window.FlashcardsCore.appendEvent(journal, ev, window.FlashcardsCore.JOURNAL_LIMIT);
+    journal = r.journal;
+    if (r.full) {
+      var msg = document.getElementById('stockage-msg');
+      if (msg) {
+        msg.textContent = 'Journal plein (' + window.FlashcardsCore.JOURNAL_LIMIT + ' événements) : exportez vos données (section Export). Aucun événement supprimé.';
+        msg.classList.remove('hidden');
+      }
+    }
+    saveJournalSafe();
+  }
 
   function newLimit() {
     var v = parseInt(els.newLimit.value, 10);
@@ -329,6 +361,7 @@
       renderCards();
       return;
     }
+    cardShownAt = Date.now();
     var estNouvelle = current.reps === 0 && current.interval === 0;
     els.studyProgress.textContent = (estNouvelle ? '🆕 Nouvelle carte — ' : 'Carte due — ')
       + 'restantes dans la session : ' + (queue.length + 1);
@@ -355,11 +388,13 @@
     btn.addEventListener('click', function () {
       if (!current) return;
       var grade = parseInt(btn.dataset.grade, 10);
+      var intervalAvant = current.interval;
       var s = window.FlashcardsCore.schedule(current, grade);
       current.ease = s.ease;
       current.interval = s.interval;
       current.reps = s.reps;
       current.due = window.FlashcardsCore.dueDate(s, Date.now());
+      recordEvent(current, grade, intervalAvant, s.interval);
       save();
       nextCard();
     });
