@@ -94,3 +94,40 @@ test('clé journal distincte de la clé cartes', () => {
 });
 
 console.log(passed + ' tests réussis');
+
+// Cas 7 : stats — cartes maîtrisées (intervalle >= 21 j) et à revoir aujourd'hui
+test('computeStats : maîtrisées et à revoir par sujet', () => {
+  const NOW = 1700000000000;
+  const cards = [
+    { id: 'a', sujet: 'nis2', interval: 30, due: NOW + 86400000 },
+    { id: 'b', sujet: 'nis2', interval: 1, due: NOW - 1000 },
+    { id: 'c', sujet: 'usa', interval: 0, due: NOW + 86400000 }
+  ];
+  const stats = core.computeStats(cards, [], NOW, 21);
+  assert.equal(stats.parSujet.nis2.maitrisees, 1);
+  assert.equal(stats.parSujet.nis2.aRevoir, 1);
+  assert.equal(stats.parSujet.usa.cartes, 1);
+  assert.equal(stats.total, 0);
+});
+
+// Cas 8 : courbe hebdomadaire ISO, taux de bonnes réponses (note >= 3)
+test('computeStats : courbe hebdomadaire et taux', () => {
+  const j = [
+    core.makeEvent('nis2', 'a', 3, 0, 1, 5, Date.UTC(2026, 11, 15)), // 2026-W51
+    core.makeEvent('nis2', 'b', 0, 1, 1, 5, Date.UTC(2026, 11, 16)), // 2026-W51
+    core.makeEvent('usa', 'c', 5, 0, 1, 5, Date.UTC(2026, 11, 22))   // 2026-W52
+  ];
+  const stats = core.computeStats([], j, Date.UTC(2026, 11, 23), 21);
+  assert.equal(stats.courbe.length, 2);
+  assert.equal(stats.courbe[0].semaine, '2026-W51');
+  assert.equal(stats.courbe[0].reponses, 2);
+  assert.equal(stats.courbe[0].tauxBonnes, 50);
+  assert.equal(stats.courbe[1].tauxBonnes, 100);
+});
+
+// Cas 9 : journal vide -> stats vides sans erreur
+test('computeStats avec journal vide ne plante pas', () => {
+  const stats = core.computeStats([], [], Date.now(), 21);
+  assert.equal(stats.courbe.length, 0);
+  assert.deepEqual(stats.parSujet, {});
+});
