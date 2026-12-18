@@ -141,5 +141,25 @@
     return now + state.interval * 24 * 60 * 60 * 1000;
   }
 
-  return { parseText, schedule, dueDate };
+  /*
+   * Export CSV compatible Anki : séparateur tabulation, champs « Question » et « Réponse ».
+   * - en-tête : Question\tRéponse
+   * - chaque champ est entouré de guillemets, les guillemets internes sont doublés
+   * - fins de ligne CRLF (recommandé pour Excel / import Anki)
+   *
+   * @param {Array<{question: string, answer: string}>} cards
+   * @returns {string}
+   */
+  function toCsv(cards) {
+    function field(value) {
+      return '"' + String(value == null ? '' : value).replace(/"/g, '""') + '"';
+    }
+    var lines = ['Question\tRéponse'];
+    cards.forEach(function (c) {
+      lines.push(field(c.question) + '\t' + field(c.answer));
+    });
+    return lines.join('\r\n') + '\r\n';
+  }
+
+  return { parseText, schedule, dueDate, toCsv };
 });
