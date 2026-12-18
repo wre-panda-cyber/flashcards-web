@@ -1,0 +1,6 @@
+date;sujet;carte;note;intervalle_avant;intervalle_apres;duree_secondes
+"2026-12-14T09:12:00.000Z";"nis2";"c-fictive-1";"3";"0";"1";"8"
+"2026-12-14T09:15:00.000Z";"nis2";"c-fictive-2";"5";"1";"6";"12"
+"2026-12-15T18:03:00.000Z";"usa";"c-fictive-3";"1";"0";"1";"20"
+"2026-12-16T07:45:00.000Z";"europe";"c-fictive-4";"3";"0";"1";"6"
+"2026-12-16T07:50:00.000Z";"nis2";"c-fictive-1";"0";"1";"1";"15"
