@@ -1,4 +1,4 @@
-// Jeu « Europe » — cartes validées en français. Sources consultées le 2026-12-18 (HTTP 200/202).
+// Jeu « Europe » — cartes validées ; QCM en relecture (qcm_statut: a-relire).
 window.FLASHCARDS_DECKS = window.FLASHCARDS_DECKS || {};
 window.FLASHCARDS_DECKS['europe'] = {
   "sujet": "Europe",
@@ -15,7 +15,15 @@ window.FLASHCARDS_DECKS['europe'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Le TUE et le TFUE, signés à Maastricht en 1992 et révisés par",
+      "distracteurs": [
+        "Une directive de 1975 sur les tracteurs agricoles",
+        "Un accord commercial entre deux États non membres",
+        "Une résolution symbolique sans force obligatoire"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (TUE consolidé — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Quelles sont les principales institutions de l'UE ?",
@@ -29,7 +37,15 @@ window.FLASHCARDS_DECKS['europe'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "La Commission européenne, le Parlement européen, le Conseil de",
+      "distracteurs": [
+        "Une directive de 1975 sur les tracteurs agricoles",
+        "Un accord commercial entre deux États non membres",
+        "Une résolution symbolique sans force obligatoire"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (TFUE consolidé — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que répartissent les articles 3 à 6 du TFUE ?",
@@ -43,7 +59,15 @@ window.FLASHCARDS_DECKS['europe'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Les compétences exclusives de l'UE (art.",
+      "distracteurs": [
+        "Une directive de 1975 sur les tracteurs agricoles",
+        "Un accord commercial entre deux États non membres",
+        "Une résolution symbolique sans force obligatoire"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (TFUE consolidé — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que prévoit le RGPD pour les données personnelles ?",
@@ -57,7 +81,15 @@ window.FLASHCARDS_DECKS['europe'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Licéité, minimisation, droits des personnes (art.",
+      "distracteurs": [
+        "Une directive de 1975 sur les tracteurs agricoles",
+        "Un accord commercial entre deux États non membres",
+        "Une résolution symbolique sans force obligatoire"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Règlement (UE) 2016/679 (RGPD) — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que vise la directive NIS2 (UE) 2022/2555 ?",
@@ -71,7 +103,15 @@ window.FLASHCARDS_DECKS['europe'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Un niveau élevé commun de cybersécurité pour les entités",
+      "distracteurs": [
+        "Une directive de 1975 sur les tracteurs agricoles",
+        "Un accord commercial entre deux États non membres",
+        "Une résolution symbolique sans force obligatoire"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Directive (UE) 2022/2555 (NIS2) — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que dit le règlement DORA (UE) 2022/2554 ?",
@@ -85,7 +125,15 @@ window.FLASHCARDS_DECKS['europe'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Il impose aux entités financières des exigences de résilience",
+      "distracteurs": [
+        "Une directive de 1975 sur les tracteurs agricoles",
+        "Un accord commercial entre deux États non membres",
+        "Une résolution symbolique sans force obligatoire"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Règlement (UE) 2022/2554 (DORA) — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que prévoit le règlement eIDAS (UE) 2019/881 ?",
@@ -99,7 +147,15 @@ window.FLASHCARDS_DECKS['europe'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Un cadre pour l'identification électronique et les services de",
+      "distracteurs": [
+        "Une directive de 1975 sur les tracteurs agricoles",
+        "Un accord commercial entre deux États non membres",
+        "Une résolution symbolique sans force obligatoire"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Règlement (UE) 2019/881 (eIDAS) — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que vise le Cyber Resilience Act (règlement UE 2024/2690) ?",
@@ -113,7 +169,15 @@ window.FLASHCARDS_DECKS['europe'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Des exigences de cybersécurité pour les produits comportant",
+      "distracteurs": [
+        "Une directive de 1975 sur les tracteurs agricoles",
+        "Un accord commercial entre deux États non membres",
+        "Une résolution symbolique sans force obligatoire"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Règlement (UE) 2024/2690 (Cyber Resilience Act) — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que prévoit le Cyber Solidarity Act (règlement UE 2024/2847) ?",
@@ -127,7 +191,15 @@ window.FLASHCARDS_DECKS['europe'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Un mécanisme de solidarité cyber européen : alerte",
+      "distracteurs": [
+        "Une directive de 1975 sur les tracteurs agricoles",
+        "Un accord commercial entre deux États non membres",
+        "Une résolution symbolique sans force obligatoire"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Règlement (UE) 2024/2847 (Cyber Solidarity Act) — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que protège la Convention européenne des droits de l'homme ?",
@@ -141,7 +213,15 @@ window.FLASHCARDS_DECKS['europe'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Les droits fondamentaux (vie, procès équitable, vie privée...)",
+      "distracteurs": [
+        "Une directive de 1975 sur les tracteurs agricoles",
+        "Un accord commercial entre deux États non membres",
+        "Une résolution symbolique sans force obligatoire"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (CEDH — echr.coe.int) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Quel est le rôle de l'ENISA ?",
@@ -155,7 +235,15 @@ window.FLASHCARDS_DECKS['europe'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "L'agence UE de cybersécurité (Athènes) soutient la mise en",
+      "distracteurs": [
+        "Une directive de 1975 sur les tracteurs agricoles",
+        "Un accord commercial entre deux États non membres",
+        "Une résolution symbolique sans force obligatoire"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (ENISA — enisa.europa.eu) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Quel traité a institué la Communauté économique européenne ?",
@@ -169,7 +257,15 @@ window.FLASHCARDS_DECKS['europe'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Le traité de Rome de 1957, entré en vigueur le 1er janvier",
+      "distracteurs": [
+        "Une directive de 1975 sur les tracteurs agricoles",
+        "Un accord commercial entre deux États non membres",
+        "Une résolution symbolique sans force obligatoire"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (TUE consolidé — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Quelle institution légifère avec le Parlement européen ?",
@@ -183,7 +279,15 @@ window.FLASHCARDS_DECKS['europe'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Le Conseil de l'UE adopte les actes législatifs conjointement",
+      "distracteurs": [
+        "Une directive de 1975 sur les tracteurs agricoles",
+        "Un accord commercial entre deux États non membres",
+        "Une résolution symbolique sans force obligatoire"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (TFUE consolidé — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que signifie le principe de primauté du droit de l'UE ?",
@@ -197,7 +301,15 @@ window.FLASHCARDS_DECKS['europe'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Le droit de l'UE prime sur les droits nationaux des États",
+      "distracteurs": [
+        "Une directive de 1975 sur les tracteurs agricoles",
+        "Un accord commercial entre deux États non membres",
+        "Une résolution symbolique sans force obligatoire"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (TFUE consolidé — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que prévoit le RGPD sur le consentement (art. 6-7) ?",
@@ -211,7 +323,15 @@ window.FLASHCARDS_DECKS['europe'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Le traitement doit reposer sur une base légale ; le",
+      "distracteurs": [
+        "Une directive de 1975 sur les tracteurs agricoles",
+        "Un accord commercial entre deux États non membres",
+        "Une résolution symbolique sans force obligatoire"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Règlement (UE) 2016/679 (RGPD) — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que vise la directive NIS2 en matière de notification ?",
@@ -225,7 +345,15 @@ window.FLASHCARDS_DECKS['europe'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Alerte précoce en 24 h, notification en 72 h et rapport final",
+      "distracteurs": [
+        "Une directive de 1975 sur les tracteurs agricoles",
+        "Un accord commercial entre deux États non membres",
+        "Une résolution symbolique sans force obligatoire"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Directive (UE) 2022/2555 (NIS2) — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que crée le Cyber Solidarity Act en matière de certification ?",
@@ -239,7 +367,15 @@ window.FLASHCARDS_DECKS['europe'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Il renforce le schéma européen de certification de",
+      "distracteurs": [
+        "Une directive de 1975 sur les tracteurs agricoles",
+        "Un accord commercial entre deux États non membres",
+        "Une résolution symbolique sans force obligatoire"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Règlement (UE) 2024/2847 (Cyber Solidarity Act) — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     }
   ]
 };
