@@ -10,7 +10,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
-const { validateDeck, toCsv } = require('../flashcards-core.js');
+const { validateDeck, addCardToDeck, toCsv } = require('../flashcards-core.js');
 
 let passed = 0;
 function test(name, fn) {
@@ -70,6 +70,22 @@ test('toCsv exporte la colonne Source', () => {
 test('toCsv : source absente -> champ Source vide', () => {
   const csv = toCsv([{ question: 'Q', answer: 'R' }]);
   assert.ok(csv.includes('"Q"\t"R"\t""'));
+});
+
+// Cas 6 : le validateur refuse d'ajouter une carte sans source à un jeu
+test('addCardToDeck refuse une carte sans source', () => {
+  const deck = [];
+  const res = addCardToDeck(deck, { question: 'Q', answer: 'R' });
+  assert.equal(res.ok, false);
+  assert.equal(deck.length, 0);
+});
+
+// Cas 7 : le validateur accepte une carte avec source
+test('addCardToDeck accepte une carte avec source', () => {
+  const deck = [];
+  const res = addCardToDeck(deck, { question: 'Q', answer: 'R', source: { url: 'https://exemple.fr' } });
+  assert.equal(res.ok, true);
+  assert.equal(deck.length, 1);
 });
 
 console.log(passed + ' tests réussis');

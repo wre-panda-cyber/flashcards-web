@@ -175,5 +175,21 @@
     });
   }
 
-  return { parseText, schedule, dueDate, toCsv, validateDeck };
+  /*
+   * Règle métier : aucune carte sans source n'est ajoutée à un jeu de données.
+   * Retourne { ok: true, card } si la carte porte une source (URL), sinon
+   * { ok: false, error } et la carte est refusée (non ajoutée).
+   *
+   * @param {Array} deck jeu de données (tableau de cartes, modifié si ok)
+   * @param {{question: string, answer: string, source?: {url?: string}}} card
+   */
+  function addCardToDeck(deck, card) {
+    if (!card || !card.source || !card.source.url) {
+      return { ok: false, error: 'Carte refusée : aucune source citée (URL obligatoire).' };
+    }
+    deck.push(card);
+    return { ok: true, card: card };
+  }
+
+  return { parseText, schedule, dueDate, toCsv, validateDeck, addCardToDeck };
 });

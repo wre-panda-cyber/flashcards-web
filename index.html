@@ -235,10 +235,18 @@
         els.topicMsg.classList.remove('hidden');
         return;
       }
-      cards = deck.cartes.map(function (c) { return newCard(c.question, c.answer, c.source); });
+      var rejetees = window.FlashcardsCore.validateDeck(deck.cartes);
+      var acceptees = deck.cartes.filter(function (c) {
+        return !(c.source && c.source.url) ? false : true;
+      });
+      cards = [];
+      acceptees.forEach(function (c) {
+        window.FlashcardsCore.addCardToDeck(cards, newCard(c.question, c.answer, c.source));
+      });
       save();
       renderCards();
-      els.topicMsg.textContent = 'Sujet « ' + deck.sujet + ' » chargé : ' + cards.length + ' carte(s), chacune avec sa source.';
+      els.topicMsg.textContent = 'Sujet « ' + deck.sujet + ' » chargé : ' + cards.length + ' carte(s) sourcée(s)'
+        + (rejetees.length > 0 ? ', ' + rejetees.length + ' carte(s) refusée(s) (sans source).' : ', toutes sourcées.');
       els.topicMsg.classList.remove('hidden');
     };
     script.onerror = function () {
