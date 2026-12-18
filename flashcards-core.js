@@ -191,5 +191,27 @@
     return { ok: true, card: card };
   }
 
-  return { parseText, schedule, dueDate, toCsv, validateDeck, addCardToDeck };
+  /*
+   * Découpe une session de révision en deux files :
+   * - due      : cartes dues (due <= now), triées par échéance croissante ;
+   * - nouvelles: cartes jamais vues (reps === 0 && interval === 0), limitées à `newLimit`.
+   * La file des nouvelles est affichée APRÈS les cartes dues.
+   *
+   * @param {Array} cards
+   * @param {number} now timestamp ms
+   * @param {number} newLimit limite de nouvelles cartes par session (>= 0)
+   * @returns {{due: Array, nouvelles: Array}}
+   */
+  function splitSession(cards, now, newLimit) {
+    var limite = Math.max(0, newLimit | 0);
+    var due = (cards || [])
+      .filter(function (c) { return c.due <= now; })
+      .sort(function (a, b) { return a.due - b.due; });
+    var nouvelles = (cards || [])
+      .filter(function (c) { return c.due > now && c.reps === 0 && c.interval === 0; })
+      .slice(0, limite);
+    return { due: due, nouvelles: nouvelles };
+  }
+
+  return { parseText, schedule, dueDate, toCsv, validateDeck, addCardToDeck, splitSession };
 });
