@@ -117,10 +117,21 @@
   <section id="cards-section">
     <h2>2. Mes cartes (<span id="card-count">0</span>)</h2>
     <div class="toolbar">
+      <label for="topic-select" class="muted">Sujet :</label>
+      <select id="topic-select">
+        <option value="">— Charger un jeu de cartes…</option>
+        <option value="nis2">NIS2</option>
+        <option value="iso27001">ISO 27001</option>
+        <option value="droit-francais">Droit français</option>
+        <option value="droit-international">Droit international</option>
+        <option value="geopolitique">Géopolitique</option>
+        <option value="guerre-economique">Guerre économique</option>
+      </select>
       <button id="btn-add-card">Ajouter une carte</button>
       <button id="btn-study" class="primary">Lancer la révision</button>
       <button id="btn-export">Exporter en CSV (Anki)</button>
     </div>
+    <p class="muted hidden" id="topic-msg"></p>
     <div id="card-list"></div>
     <p class="muted hidden" id="empty-msg">Aucune carte pour le moment. Importez un texte ci-dessus ou ajoutez une carte.</p>
   </section>
@@ -170,9 +181,18 @@
   function uid() {
     return 'c' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
   }
-  function newCard(question, answer) {
-    return { id: uid(), question: question || '', answer: answer || '', ease: 2.5, interval: 0, reps: 0, due: Date.now() };
+  function newCard(question, answer, source) {
+    return { id: uid(), question: question || '', answer: answer || '', source: source || null, ease: 2.5, interval: 0, reps: 0, due: Date.now() };
   }
+
+  var TOPICS = {
+    'nis2': 'NIS2',
+    'iso27001': 'ISO 27001',
+    'droit-francais': 'Droit français',
+    'droit-international': 'Droit international',
+    'geopolitique': 'Géopolitique',
+    'guerre-economique': 'Guerre économique'
+  };
 
   var els = {
     importText: document.getElementById('import-text'),
@@ -195,8 +215,36 @@
     btnShowAnswer: document.getElementById('btn-show-answer'),
     studyGrades: document.getElementById('study-grades'),
     studyInterval: document.getElementById('study-interval'),
-    btnStopStudy: document.getElementById('btn-stop-study')
+    btnStopStudy: document.getElementById('btn-stop-study'),
+    topicSelect: document.getElementById('topic-select'),
+    topicMsg: document.getElementById('topic-msg')
   };
+
+  // Charge un jeu de cartes via une balise <script> (pas de fetch : fonctionne hors serveur).
+  els.topicSelect.addEventListener('change', function () {
+    var slug = els.topicSelect.value;
+    if (!slug || !TOPICS[slug]) return;
+    var script = document.createElement('script');
+    script.src = 'data/' + slug + '.js';
+    script.onload = function () {
+      var deck = window.FLASHCARDS_DECKS && window.FLASHCARDS_DECKS[slug];
+      if (!deck || !deck.cartes) {
+        els.topicMsg.textContent = 'Jeu de cartes introuvable pour ce sujet.';
+        els.topicMsg.classList.remove('hidden');
+        return;
+      }
+      cards = deck.cartes.map(function (c) { return newCard(c.question, c.answer, c.source); });
+      save();
+      renderCards();
+      els.topicMsg.textContent = 'Sujet « ' + deck.sujet + ' » chargé : ' + cards.length + ' carte(s), chacune avec sa source.';
+      els.topicMsg.classList.remove('hidden');
+    };
+    script.onerror = function () {
+      els.topicMsg.textContent = 'Impossible de charger data/' + slug + '.js';
+      els.topicMsg.classList.remove('hidden');
+    };
+    document.body.appendChild(script);
+  });
 
   els.btnGenerate.addEventListener('click', function () {
     var result = window.FlashcardsCore.parseText(els.importText.value);
@@ -321,6 +369,11 @@
       var due = document.createElement('span');
       due.textContent = 'À revoir le ' + new Date(card.due).toLocaleDateString('fr-FR');
       meta.appendChild(due);
+      if (card.source && card.source.url) {
+        var src = document.createElement('span');
+        src.textContent = 'Source : ' + (card.source.titre || card.source.url) + (card.source.date ? ' (' + card.source.date + ')' : '');
+        meta.appendChild(src);
+      }
 
       var actions = document.createElement('div');
       actions.className = 'actions';
