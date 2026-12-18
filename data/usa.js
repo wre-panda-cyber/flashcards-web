@@ -1,4 +1,4 @@
-// Jeu « USA » — cartes validées en français depuis des sources anglaises. Consultées le 2026-12-18 (HTTP 200).
+// Jeu « USA » — cartes validées ; QCM en relecture (qcm_statut: a-relire).
 window.FLASHCARDS_DECKS = window.FLASHCARDS_DECKS || {};
 window.FLASHCARDS_DECKS['usa'] = {
   "sujet": "USA",
@@ -15,7 +15,15 @@ window.FLASHCARDS_DECKS['usa'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Gouverner (Govern), Identifier, Protéger, Détecter,",
+      "distracteurs": [
+        "Une agence régionale de l'État de Californie",
+        "Une norme ISO applicable dans le monde entier",
+        "Une directive de l'Union européenne de 2019"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (NIST Cybersecurity Framework — nist.gov) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Quand le NIST CSF 2.0 a-t-il été publié ?",
@@ -29,7 +37,15 @@ window.FLASHCARDS_DECKS['usa'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "En février 2024 ; la fonction « Gouverner » (Govern) y",
+      "distracteurs": [
+        "Une agence régionale de l'État de Californie",
+        "Une norme ISO applicable dans le monde entier",
+        "Une directive de l'Union européenne de 2019"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (NIST Cybersecurity Framework — nist.gov) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Qu'est-ce que la publication NIST SP 800-53 ?",
@@ -43,7 +59,15 @@ window.FLASHCARDS_DECKS['usa'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Le catalogue de mesures de sécurité et de protection de",
+      "distracteurs": [
+        "Une agence régionale de l'État de Californie",
+        "Une norme ISO applicable dans le monde entier",
+        "Une directive de l'Union européenne de 2019"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (NIST CSRC — publication SP 800-53) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Quel est le rôle de la CISA ?",
@@ -57,7 +81,15 @@ window.FLASHCARDS_DECKS['usa'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Créée en 2018, la CISA pilote la cybersécurité civile",
+      "distracteurs": [
+        "Une agence régionale de l'État de Californie",
+        "Une norme ISO applicable dans le monde entier",
+        "Une directive de l'Union européenne de 2019"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (CISA — cisa.gov) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que publie la CISA pour les organisations ?",
@@ -71,7 +103,15 @@ window.FLASHCARDS_DECKS['usa'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Des guides, alertes et services gratuits (ex.",
+      "distracteurs": [
+        "Une agence régionale de l'État de Californie",
+        "Une norme ISO applicable dans le monde entier",
+        "Une directive de l'Union européenne de 2019"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (CISA — cisa.gov) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que prévoit la loi FISMA de 2014 ?",
@@ -85,7 +125,15 @@ window.FLASHCARDS_DECKS['usa'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Elle oblige les agences fédérales à sécuriser leurs",
+      "distracteurs": [
+        "Une agence régionale de l'État de Californie",
+        "Une norme ISO applicable dans le monde entier",
+        "Une directive de l'Union européenne de 2019"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (NIST CSRC — publication SP 800-53) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Qu'est-ce que le CMMC ?",
@@ -99,7 +147,15 @@ window.FLASHCARDS_DECKS['usa'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Le Cybersecurity Maturity Model Certification : niveaux",
+      "distracteurs": [
+        "Une agence régionale de l'État de Californie",
+        "Une norme ISO applicable dans le monde entier",
+        "Une directive de l'Union européenne de 2019"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (NIST Cybersecurity Framework — nist.gov) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que demande la règle SEC sur les incidents cyber (Form 8-K, item 1.05) ?",
@@ -113,7 +169,15 @@ window.FLASHCARDS_DECKS['usa'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Déclarer un incident « material » dans les 4 jours",
+      "distracteurs": [
+        "Une agence régionale de l'État de Californie",
+        "Une norme ISO applicable dans le monde entier",
+        "Une directive de l'Union européenne de 2019"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (17 CFR 229.105 — Cornell LII (Form 8-K, item 1.05)) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Quand la règle SEC sur les incidents cyber est-elle entrée en vigueur ?",
@@ -127,7 +191,15 @@ window.FLASHCARDS_DECKS['usa'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Adoptée le 26 juillet 2023, publiée au Federal Register",
+      "distracteurs": [
+        "Une agence régionale de l'État de Californie",
+        "Une norme ISO applicable dans le monde entier",
+        "Une directive de l'Union européenne de 2019"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Federal Register — règle SEC incidents cyber) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que permet le CLOUD Act (18 U.S.C. § 2523) ?",
@@ -141,7 +213,15 @@ window.FLASHCARDS_DECKS['usa'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Il oblige les fournisseurs de services américains à",
+      "distracteurs": [
+        "Une agence régionale de l'État de Californie",
+        "Une norme ISO applicable dans le monde entier",
+        "Une directive de l'Union européenne de 2019"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (18 U.S.C. § 2523 — Cornell LII (CLOUD Act)) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que prévoit la section 702 de la FISA (50 U.S.C. § 1881a) ?",
@@ -155,7 +235,15 @@ window.FLASHCARDS_DECKS['usa'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "La surveillance d'étrangers situés hors des États-Unis",
+      "distracteurs": [
+        "Une agence régionale de l'État de Californie",
+        "Une norme ISO applicable dans le monde entier",
+        "Une directive de l'Union européenne de 2019"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (50 U.S.C. § 1881a — Cornell LII (FISA § 702)) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Quel rôle joue l'OFAC ?",
@@ -169,7 +257,15 @@ window.FLASHCARDS_DECKS['usa'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Il administre les programmes de sanctions économiques",
+      "distracteurs": [
+        "Une agence régionale de l'État de Californie",
+        "Une norme ISO applicable dans le monde entier",
+        "Une directive de l'Union européenne de 2019"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (OFAC — ofac.treasury.gov) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Qu'est-ce qu'une sanction secondaire de l'OFAC ?",
@@ -183,7 +279,15 @@ window.FLASHCARDS_DECKS['usa'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Une sanction contre un acteur étranger qui traite avec",
+      "distracteurs": [
+        "Une agence régionale de l'État de Californie",
+        "Une norme ISO applicable dans le monde entier",
+        "Une directive de l'Union européenne de 2019"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (OFAC — ofac.treasury.gov) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que signifie l'extraterritorialité du droit américain ?",
@@ -197,7 +301,15 @@ window.FLASHCARDS_DECKS['usa'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Des lois comme le CLOUD Act ou les sanctions de l'OFAC",
+      "distracteurs": [
+        "Une agence régionale de l'État de Californie",
+        "Une norme ISO applicable dans le monde entier",
+        "Une directive de l'Union européenne de 2019"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (18 U.S.C. § 2523 — Cornell LII (CLOUD Act)) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que sont les CISA Known Exploited Vulnerabilities (KEV) ?",
@@ -211,7 +323,15 @@ window.FLASHCARDS_DECKS['usa'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Le catalogue public des vulnérabilités exploitées, que",
+      "distracteurs": [
+        "Une agence régionale de l'État de Californie",
+        "Une norme ISO applicable dans le monde entier",
+        "Une directive de l'Union européenne de 2019"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (CISA — cisa.gov) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Quel est le référentiel de gouvernance cyber du NIST ?",
@@ -225,7 +345,15 @@ window.FLASHCARDS_DECKS['usa'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Le NIST CSF 2.0 intègre la gouvernance (fonction",
+      "distracteurs": [
+        "Une agence régionale de l'État de Californie",
+        "Une norme ISO applicable dans le monde entier",
+        "Une directive de l'Union européenne de 2019"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (NIST Cybersecurity Framework — nist.gov) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     }
   ]
 };
