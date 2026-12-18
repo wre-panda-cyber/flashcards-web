@@ -1,4 +1,3 @@
-// Rédigé à la main — cartes validées en français. Sources consultées le 2026-12-18 (HTTP 200).
 window.FLASHCARDS_DECKS = window.FLASHCARDS_DECKS || {};
 window.FLASHCARDS_DECKS['geopolitique'] = {
   "sujet": "Géopolitique",
@@ -79,9 +78,9 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       "source": {
         "titre": "France Diplomatie — diplomatie.gouv.fr",
         "titre_original": "Ministère de l'Europe et des Affaires étrangères",
-        "url": "https://www.diplomatie.gouv.fr/",
+        "url": "https://www.un.org/fr/about-us/un-charter",
         "date": "2026-12-18",
-        "langue_origine": "fr"
+        "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
@@ -93,9 +92,9 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       "source": {
         "titre": "France Diplomatie — diplomatie.gouv.fr",
         "titre_original": "Ministère de l'Europe et des Affaires étrangères",
-        "url": "https://www.diplomatie.gouv.fr/",
+        "url": "https://www.nato.int/cps/en/natolive/official_texts_17265.htm",
         "date": "2026-12-18",
-        "langue_origine": "fr"
+        "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
@@ -177,9 +176,9 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       "source": {
         "titre": "France Diplomatie — diplomatie.gouv.fr",
         "titre_original": "Ministère de l'Europe et des Affaires étrangères",
-        "url": "https://www.diplomatie.gouv.fr/",
+        "url": "https://www.ccdcoe.org/",
         "date": "2026-12-18",
-        "langue_origine": "fr"
+        "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",

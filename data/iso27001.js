@@ -1,4 +1,3 @@
-// Jeu « ISO 27001 » — cartes validées en français. Sources consultées le 2026-12-18 (HTTP 200).
 window.FLASHCARDS_DECKS = window.FLASHCARDS_DECKS || {};
 window.FLASHCARDS_DECKS['iso27001'] = {
   "sujet": "ISO 27001",
@@ -23,9 +22,9 @@ window.FLASHCARDS_DECKS['iso27001'] = {
       "source": {
         "titre": "ISO/CEI 27001 — Wikipédia FR",
         "titre_original": "ISO/CEI 27001",
-        "url": "https://raw.githubusercontent.com/vbc-official/mfg-iso27001-isms-controls/main/README.md",
+        "url": "https://raw.githubusercontent.com/irfanm46/annexa/main/README.md",
         "date": "2026-12-18",
-        "langue_origine": "vi"
+        "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
@@ -219,9 +218,9 @@ window.FLASHCARDS_DECKS['iso27001'] = {
       "source": {
         "titre": "annexa — dépôt GitHub irfanm46/annexa (MIT)",
         "titre_original": "annexa — ISO 27001:2022 toolkit for engineers",
-        "url": "https://raw.githubusercontent.com/irfanm46/annexa/main/README.md",
+        "url": "https://raw.githubusercontent.com/vbc-official/mfg-iso27001-isms-controls/main/SKILL.md",
         "date": "2026-12-18",
-        "langue_origine": "en"
+        "langue_origine": "vi"
       },
       "statut": "valide",
       "relecteur": "",
