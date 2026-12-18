@@ -1,4 +1,3 @@
-// Jeu « Droit international » — cartes validées en français. Sources consultées le 2026-12-18 (HTTP 200).
 window.FLASHCARDS_DECKS = window.FLASHCARDS_DECKS || {};
 window.FLASHCARDS_DECKS['droit-international'] = {
   "sujet": "Droit international",
@@ -191,7 +190,7 @@ window.FLASHCARDS_DECKS['droit-international'] = {
       "source": {
         "titre": "Charte des Nations unies — ONU",
         "titre_original": "Charter of the United Nations",
-        "url": "https://www.un.org/fr/about-us/un-charter",
+        "url": "https://www.icj-cij.org/",
         "date": "1945-10-24",
         "langue_origine": "fr"
       },

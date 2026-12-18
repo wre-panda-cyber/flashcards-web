@@ -1,4 +1,3 @@
-// Jeu « Guerre économique » — cartes validées en français. Sources consultées le 2026-12-18 (HTTP 200).
 window.FLASHCARDS_DECKS = window.FLASHCARDS_DECKS || {};
 window.FLASHCARDS_DECKS['guerre-economique'] = {
   "sujet": "Guerre économique",
@@ -51,9 +50,9 @@ window.FLASHCARDS_DECKS['guerre-economique'] = {
       "source": {
         "titre": "SGDSN — sgdsn.gouv.fr",
         "titre_original": "Secrétariat général de la défense et de la sécurité nationale",
-        "url": "https://www.sgdsn.gouv.fr/",
+        "url": "https://ofac.treasury.gov/",
         "date": "2026-12-18",
-        "langue_origine": "fr"
+        "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
@@ -121,9 +120,9 @@ window.FLASHCARDS_DECKS['guerre-economique'] = {
       "source": {
         "titre": "SGDSN — sgdsn.gouv.fr",
         "titre_original": "Secrétariat général de la défense et de la sécurité nationale",
-        "url": "https://www.sgdsn.gouv.fr/",
+        "url": "https://home.treasury.gov/policy-issues/financial-sanctions",
         "date": "2026-12-18",
-        "langue_origine": "fr"
+        "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
@@ -163,9 +162,9 @@ window.FLASHCARDS_DECKS['guerre-economique'] = {
       "source": {
         "titre": "SGDSN — sgdsn.gouv.fr",
         "titre_original": "Secrétariat général de la défense et de la sécurité nationale",
-        "url": "https://www.sgdsn.gouv.fr/",
+        "url": "https://www.diplomatie.gouv.fr/",
         "date": "2026-12-18",
-        "langue_origine": "fr"
+        "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
