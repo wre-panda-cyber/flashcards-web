@@ -48,6 +48,19 @@ Une carte par ligne reconnue ; les lignes non reconnues sont listées à part (j
    - **Facile** (5) → idem, avec un facteur de facilité qui augmente davantage.
    L'intervalle courant et la prochaine date de révision sont affichés à chaque carte.
 
+## Qualité des cartes : brouillons vs cartes validées
+
+Deux espaces strictement séparés :
+
+- **`drafts/<sujet>.json`** — brouillons générés automatiquement par `tools/update_sources.py` : titre, URL, date de récupération, extrait de 300 caractères max, `"statut": "a-relire"`. **Aucun brouillon n'est jamais écrit dans `data/`.**
+- **`data/<sujet>.js`** — cartes **validées** uniquement, chacune avec `"statut": "valide"`, `"relecteur"` (vide si pas encore relu) et `"date_validation"`.
+
+**Qui valide ?** Un humain, carte par carte, via `tools/valider.py` (liste les brouillons, `promouvoir <sujet> <n> --relecteur "Nom"`). **Jamais de promotion automatique.** Les règles de qualité (question ni URL ni titre de page, se terminant par « ? » ou commençant par Définir/Citer/Expliquer/Donner ; réponse de 20 à 300 caractères sans bruit de navigation ; aucun jeu vide) sont vérifiées par `tests/test-qualite.js` dans `run-all.js` et la CI.
+
+## Hors ligne
+
+`index.html`, `flashcards-core.js` et `data/` doivent rester **dans le même dossier** : l'application est ouverte par double-clic (`file://`), les jeux de cartes sont chargés par balise `<script src="data/<sujet>.js">` — aucun `fetch`, aucun serveur requis (fonctionne sur Mac et iPad).
+
 ## Mise à jour des sources (tools/update_sources.py)
 
 ```bash
@@ -57,7 +70,8 @@ python3 tools/update_sources.py
 - Lit `sources.yaml` (format simplifié : `<sujet>:` suivi de lignes `- https://…` ; lu sans PyYAML).
 - Récupère **titre, date et lien** de chaque source, plus un **court extrait** (240 caractères max). **Aucun texte intégral n'est stocké.**
 - Écrit `data/<sujet>.js` ; chaque carte porte sa source (titre, URL, date) — aucune carte n'est écrite sans source.
-- Les sources en échec sont listées dans `tools/dernier_rapport.txt` **sans bloquer** les autres.
+- Les sources en échec sont listées dans le rapport **local et non versionné** `tools/dernier_rapport.txt` (voir `.gitignore`) **sans bloquer** les autres ; les URL non consultables sont aussi documentées dans `SOURCES_A_CONFIRMER.md`.
+- **Légifrance** bloque le scraping (HTTP 403) : l'API officielle **DILA** (api.gouv.fr, endpoint PISTE) fournit les textes en JSON mais **exige une clé API** — elle n'est donc pas codée en dur ici. Pour l'utiliser : demander une clé sur api.gouv.fr, puis appeler l'API côté client ou via un petit script local (la clé reste hors du dépôt).
 
 ## Export Anki (CSV)
 
