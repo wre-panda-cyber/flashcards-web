@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flashcards Web — révision espacée</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --panel: #ffffff;
+    --ink: #1f2933;
+    --muted: #6b7280;
+    --accent: #2563eb;
+    --danger: #dc2626;
+    --border: #e5e7eb;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.5;
+  }
+  header {
+    background: var(--panel);
+    border-bottom: 1px solid var(--border);
+    padding: 1rem 1.25rem;
+  }
+  header h1 { margin: 0; font-size: 1.25rem; }
+  header p { margin: .25rem 0 0; color: var(--muted); font-size: .9rem; }
+  main { max-width: 860px; margin: 0 auto; padding: 1rem 1.25rem 3rem; }
+  section {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    margin-top: 1.25rem;
+  }
+  h2 { margin-top: 0; font-size: 1.05rem; }
+  textarea {
+    width: 100%;
+    min-height: 140px;
+    font: inherit;
+    padding: .6rem .7rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    resize: vertical;
+  }
+  button {
+    font: inherit;
+    border: 1px solid var(--border);
+    background: var(--panel);
+    color: var(--ink);
+    border-radius: 8px;
+    padding: .45rem .9rem;
+    cursor: pointer;
+  }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  button.danger { color: var(--danger); }
+  button:disabled { opacity: .5; cursor: default; }
+  .toolbar { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: .6rem; }
+  .card {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: .6rem .7rem;
+    margin-top: .6rem;
+  }
+  .card input {
+    width: 100%;
+    font: inherit;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    padding: .3rem .4rem;
+    margin-bottom: .3rem;
+    background: transparent;
+  }
+  .card input:hover, .card input:focus { border-color: var(--border); background: #fff; outline: none; }
+  .card .q { font-weight: 600; }
+  .card .meta { color: var(--muted); font-size: .8rem; margin-top: .35rem; display: flex; gap: 1rem; flex-wrap: wrap; }
+  .card .actions { margin-top: .35rem; display: flex; gap: .5rem; }
+  .badge {
+    display: inline-block;
+    background: #eef2ff;
+    color: #3730a3;
+    border-radius: 999px;
+    padding: .1rem .6rem;
+    font-size: .8rem;
+    margin: .15rem .2rem .15rem 0;
+  }
+  .muted { color: var(--muted); font-size: .9rem; }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Flashcards Web</h1>
+  <p>Collez un texte, générez des cartes, révisez avec répétition espacée. Tout reste dans votre navigateur (localStorage).</p>
+</header>
+<main>
+  <section id="import-section">
+    <h2>1. Importer un texte</h2>
+    <p class="muted">Formats reconnus : « Terme : définition », « Q: … » suivi de « R: … », ou titre Markdown (# Titre) suivi de son texte.</p>
+    <textarea id="import-text" placeholder="Capitale de la France : Paris&#10;Q: Port par défaut de SSH ?&#10;R: 22&#10;# RGPD&#10;Règlement européen sur la protection des données."></textarea>
+    <div class="toolbar">
+      <button id="btn-generate" class="primary">Générer les cartes</button>
+    </div>
+    <div id="import-result" class="hidden">
+      <p class="muted" id="import-summary"></p>
+      <div id="unrecognized-block" class="hidden">
+        <p class="muted">Lignes non reconnues (conservées, non perdues) :</p>
+        <div id="unrecognized-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cards-section">
+    <h2>2. Mes cartes (<span id="card-count">0</span>)</h2>
+    <div class="toolbar">
+      <button id="btn-add-card">Ajouter une carte</button>
+      <button id="btn-study" class="primary">Lancer la révision</button>
+      <button id="btn-export">Exporter en CSV (Anki)</button>
+    </div>
+    <div id="card-list"></div>
+    <p class="muted hidden" id="empty-msg">Aucune carte pour le moment. Importez un texte ci-dessus ou ajoutez une carte.</p>
+  </section>
+
+  <section id="study-section" class="hidden">
+    <h2>3. Session de révision</h2>
+    <p class="muted" id="study-progress"></p>
+    <div id="study-card" class="card hidden">
+      <p class="q" id="study-question"></p>
+      <p id="study-answer" class="hidden"></p>
+      <div class="toolbar">
+        <button id="btn-show-answer">Afficher la réponse</button>
+      </div>
+      <div class="toolbar hidden" id="study-grades">
+        <button data-grade="0" class="danger">À revoir</button>
+        <button data-grade="1">Difficile</button>
+        <button data-grade="3" class="primary">Bien</button>
+        <button data-grade="5">Facile</button>
+      </div>
+      <p class="muted" id="study-interval"></p>
+    </div>
+    <div class="toolbar">
+      <button id="btn-stop-study">Terminer la session</button>
+    </div>
+  </section>
+</main>
+<script src="flashcards-core.js"></script>
+<script>
+(function () {
+  'use strict';
+  var STORAGE_KEY = 'flashcards-web.cards.v1';
+  var cards = load();
+
+  function load() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return [];
+      var parsed = JSON.parse(raw);
+      return Array.isArray(parsed) ? parsed : [];
+    } catch (e) {
+      return [];
+    }
+  }
+  function save() {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(cards));
+  }
+  function uid() {
+    return 'c' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+  }
+  function newCard(question, answer) {
+    return { id: uid(), question: question || '', answer: answer || '', ease: 2.5, interval: 0, reps: 0, due: Date.now() };
+  }
+
+  var els = {
+    importText: document.getElementById('import-text'),
+    btnGenerate: document.getElementById('btn-generate'),
+    importResult: document.getElementById('import-result'),
+    importSummary: document.getElementById('import-summary'),
+    unrecognizedBlock: document.getElementById('unrecognized-block'),
+    unrecognizedList: document.getElementById('unrecognized-list'),
+    btnAdd: document.getElementById('btn-add-card'),
+    btnStudy: document.getElementById('btn-study'),
+    btnExport: document.getElementById('btn-export'),
+    cardList: document.getElementById('card-list'),
+    cardCount: document.getElementById('card-count'),
+    emptyMsg: document.getElementById('empty-msg'),
+    studySection: document.getElementById('study-section'),
+    studyProgress: document.getElementById('study-progress'),
+    studyCard: document.getElementById('study-card'),
+    studyQuestion: document.getElementById('study-question'),
+    studyAnswer: document.getElementById('study-answer'),
+    btnShowAnswer: document.getElementById('btn-show-answer'),
+    studyGrades: document.getElementById('study-grades'),
+    studyInterval: document.getElementById('study-interval'),
+    btnStopStudy: document.getElementById('btn-stop-study')
+  };
+
+  els.btnGenerate.addEventListener('click', function () {
+    var result = window.FlashcardsCore.parseText(els.importText.value);
+    result.cards.forEach(function (c) { cards.push(newCard(c.question, c.answer)); });
+    save();
+    renderCards();
+    els.importSummary.textContent = result.cards.length + ' carte(s) générée(s) et ajoutée(s).';
+    if (result.unrecognized.length > 0) {
+      els.unrecognizedBlock.classList.remove('hidden');
+      els.unrecognizedList.innerHTML = '';
+      result.unrecognized.forEach(function (line) {
+        var span = document.createElement('span');
+        span.className = 'badge';
+        span.textContent = line;
+        els.unrecognizedList.appendChild(span);
+      });
+    } else {
+      els.unrecognizedBlock.classList.add('hidden');
+    }
+    els.importResult.classList.remove('hidden');
+  });
+
+  els.btnAdd.addEventListener('click', function () {
+    cards.push(newCard('', ''));
+    save();
+    renderCards();
+    var inputs = els.cardList.querySelectorAll('.card input.q');
+    if (inputs.length) inputs[inputs.length - 1].focus();
+  });
+
+  function renderCards() {
+    els.cardCount.textContent = String(cards.length);
+    els.emptyMsg.classList.toggle('hidden', cards.length > 0);
+    els.cardList.innerHTML = '';
+    cards.forEach(function (card, index) {
+      var div = document.createElement('div');
+      div.className = 'card';
+      div.dataset.id = card.id;
+
+      var q = document.createElement('input');
+      q.className = 'q';
+      q.value = card.question;
+      q.placeholder = 'Question';
+      q.addEventListener('change', function () {
+        card.question = q.value;
+        save();
+      });
+
+      var a = document.createElement('input');
+      a.value = card.answer;
+      a.placeholder = 'Réponse';
+      a.addEventListener('change', function () {
+        card.answer = a.value;
+        save();
+      });
+
+      var meta = document.createElement('div');
+      meta.className = 'meta';
+      var due = document.createElement('span');
+      due.textContent = 'À revoir le ' + new Date(card.due).toLocaleDateString('fr-FR');
+      meta.appendChild(due);
+
+      var actions = document.createElement('div');
+      actions.className = 'actions';
+      var del = document.createElement('button');
+      del.className = 'danger';
+      del.textContent = 'Supprimer';
+      del.addEventListener('click', function () {
+        if (window.confirm('Supprimer cette carte ?\n« ' + card.question + ' »')) {
+          cards.splice(index, 1);
+          save();
+          renderCards();
+        }
+      });
+      actions.appendChild(del);
+
+      div.appendChild(q);
+      div.appendChild(a);
+      div.appendChild(meta);
+      div.appendChild(actions);
+      els.cardList.appendChild(div);
+    });
+  }
+
+  renderCards();
+})();
+</script>
+</body>
+</html>
