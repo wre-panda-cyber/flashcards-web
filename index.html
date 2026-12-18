@@ -227,6 +227,69 @@
     if (inputs.length) inputs[inputs.length - 1].focus();
   });
 
+  /* --- Session de révision (répétition espacée, SM-2 simplifié) --- */
+  var queue = [];
+  var current = null;
+
+  function dueCards() {
+    var now = Date.now();
+    return cards.filter(function (c) { return c.due <= now; })
+      .sort(function (a, b) { return a.due - b.due; });
+  }
+
+  function startStudy() {
+    queue = dueCards();
+    if (queue.length === 0) {
+      window.alert('Aucune carte à réviser pour le moment. Revenez plus tard !');
+      return;
+    }
+    els.studySection.classList.remove('hidden');
+    els.studySection.scrollIntoView({ behavior: 'smooth' });
+    nextCard();
+  }
+
+  function nextCard() {
+    current = queue.shift() || null;
+    if (!current) {
+      els.studyCard.classList.add('hidden');
+      els.studyProgress.textContent = 'Session terminée. Bravo !';
+      renderCards();
+      return;
+    }
+    els.studyProgress.textContent = 'Carte ' + (dueCards().length + 1) + ' — restantes dans la session : ' + (queue.length + 1);
+    els.studyQuestion.textContent = current.question;
+    els.studyAnswer.textContent = current.answer;
+    els.studyAnswer.classList.add('hidden');
+    els.studyGrades.classList.add('hidden');
+    els.btnShowAnswer.classList.remove('hidden');
+    els.studyInterval.textContent = 'Intervalle actuel : ' + current.interval + ' jour(s) — prochaine révision prévue le ' + new Date(current.due).toLocaleDateString('fr-FR');
+  }
+
+  els.btnStudy.addEventListener('click', startStudy);
+  els.btnStopStudy.addEventListener('click', function () {
+    queue = [];
+    current = null;
+    els.studySection.classList.add('hidden');
+  });
+  els.btnShowAnswer.addEventListener('click', function () {
+    els.studyAnswer.classList.remove('hidden');
+    els.btnShowAnswer.classList.add('hidden');
+    els.studyGrades.classList.remove('hidden');
+  });
+  Array.prototype.forEach.call(els.studyGrades.querySelectorAll('button'), function (btn) {
+    btn.addEventListener('click', function () {
+      if (!current) return;
+      var grade = parseInt(btn.dataset.grade, 10);
+      var s = window.FlashcardsCore.schedule(current, grade);
+      current.ease = s.ease;
+      current.interval = s.interval;
+      current.reps = s.reps;
+      current.due = window.FlashcardsCore.dueDate(s, Date.now());
+      save();
+      nextCard();
+    });
+  });
+
   function renderCards() {
     els.cardCount.textContent = String(cards.length);
     els.emptyMsg.classList.toggle('hidden', cards.length > 0);

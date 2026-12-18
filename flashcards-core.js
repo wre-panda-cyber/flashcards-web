@@ -103,5 +103,43 @@
     return { cards, unrecognized };
   }
 
-  return { parseText };
+  /*
+   * Planification — SM-2 simplifié (algorithme documenté, sans dépendance).
+   *
+   * Chaque carte possède un état : { ease, interval, reps }.
+   * - ease    : facteur de facilité, démarre à 2.5, jamais sous 1.3.
+   * - interval: nombre de jours avant la prochaine révision.
+   * - reps    : nombre de réussites consécutives.
+   *
+   * Quatre boutons : « À revoir » (0), « Difficile » (1), « Bien » (3), « Facile » (5).
+   * Règle :
+   *  - note < 3 (« À revoir », « Difficile ») : reps remis à 0, intervalle = 1 jour.
+   *  - note >= 3 : reps + 1 ; intervalle = 1 jour (1re fois), 6 jours (2e fois),
+   *    puis intervalle * ease (arrondi) pour les suivantes.
+   *  - ease évolue : ease += 0.1 - (5 - note) * (0.08 + (5 - note) * 0.02), minimum 1.3.
+   *
+   * @param {{ease: number, interval: number, reps: number}} state
+   * @param {0|1|3|5} grade
+   * @returns {{ease: number, interval: number, reps: number}}
+   */
+  function schedule(state, grade) {
+    var s = { ease: state.ease, interval: state.interval, reps: state.reps };
+    if (grade < 3) {
+      s.reps = 0;
+      s.interval = 1;
+    } else {
+      s.reps += 1;
+      if (s.reps === 1) s.interval = 1;
+      else if (s.reps === 2) s.interval = 6;
+      else s.interval = Math.max(1, Math.round(s.interval * s.ease));
+    }
+    s.ease = Math.max(1.3, s.ease + (0.1 - (5 - grade) * (0.08 + (5 - grade) * 0.02)));
+    return s;
+  }
+
+  function dueDate(state, now) {
+    return now + state.interval * 24 * 60 * 60 * 1000;
+  }
+
+  return { parseText, schedule, dueDate };
 });
