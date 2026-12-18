@@ -1,3 +1,4 @@
+// Jeu « Géopolitique » — cartes validées ; QCM en relecture (qcm_statut: a-relire).
 window.FLASHCARDS_DECKS = window.FLASHCARDS_DECKS || {};
 window.FLASHCARDS_DECKS['geopolitique'] = {
   "sujet": "Géopolitique",
@@ -14,7 +15,15 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "La puissance coercitive (hard power) : capacité d'un",
+      "distracteurs": [
+        "Une organisation humanitaire sans territoire",
+        "Un accord commercial entre deux banques privées",
+        "Une fête nationale sans enjeu de puissance"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (France Diplomatie — diplomatie.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Qu'institue l'article 5 du traité de l'Atlantique Nord ?",
@@ -28,7 +37,15 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "La défense collective : une attaque armée contre un",
+      "distracteurs": [
+        "Une organisation humanitaire sans territoire",
+        "Un accord commercial entre deux banques privées",
+        "Une fête nationale sans enjeu de puissance"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Traité de l'Atlantique Nord — nato.int) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Quand l'OTAN a-t-elle été créée ?",
@@ -42,7 +59,15 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Le 4 avril 1949 par le traité de Washington,",
+      "distracteurs": [
+        "Une organisation humanitaire sans territoire",
+        "Un accord commercial entre deux banques privées",
+        "Une fête nationale sans enjeu de puissance"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Traité de l'Atlantique Nord — nato.int) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Quels sont les grands blocs et alliances contemporains ?",
@@ -56,7 +81,15 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "OTAN et UE à l'Ouest, OCS et ASEAN en Asie, Union",
+      "distracteurs": [
+        "Une organisation humanitaire sans territoire",
+        "Un accord commercial entre deux banques privées",
+        "Une fête nationale sans enjeu de puissance"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (France Diplomatie — diplomatie.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Qu'est-ce que la cyberconflictualité ?",
@@ -70,7 +103,15 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Les confrontations menées dans le cyberespace par des",
+      "distracteurs": [
+        "Une organisation humanitaire sans territoire",
+        "Un accord commercial entre deux banques privées",
+        "Une fête nationale sans enjeu de puissance"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (CCDCOE — ccdcoe.org) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Quelles sont les principales routes maritimes stratégiques ?",
@@ -84,7 +125,15 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Les détroits de Suez, d'Ormuz et de Malacca",
+      "distracteurs": [
+        "Une organisation humanitaire sans territoire",
+        "Un accord commercial entre deux banques privées",
+        "Une fête nationale sans enjeu de puissance"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (France Diplomatie — diplomatie.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Quelles ressources stratégiques structurent la géopolitique ?",
@@ -98,7 +147,15 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Terres rares, semi-conducteurs, pétrole, gaz, uranium",
+      "distracteurs": [
+        "Une organisation humanitaire sans territoire",
+        "Un accord commercial entre deux banques privées",
+        "Une fête nationale sans enjeu de puissance"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (France Diplomatie — diplomatie.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Quel ministère conduit la diplomatie française ?",
@@ -112,7 +169,15 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Le ministère de l'Europe et des Affaires étrangères",
+      "distracteurs": [
+        "Une organisation humanitaire sans territoire",
+        "Un accord commercial entre deux banques privées",
+        "Une fête nationale sans enjeu de puissance"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (France Diplomatie — diplomatie.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Quelle organisation a pour mission le maintien de la paix ?",
@@ -126,7 +191,15 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "L'ONU, créée en 1945, via son Conseil de sécurité",
+      "distracteurs": [
+        "Une organisation humanitaire sans territoire",
+        "Un accord commercial entre deux banques privées",
+        "Une fête nationale sans enjeu de puissance"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Charte des Nations unies — ONU) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que signifie le principe de souveraineté en droit international ?",
@@ -140,7 +213,15 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "L'égalité souveraine des États et la non-ingérence",
+      "distracteurs": [
+        "Une organisation humanitaire sans territoire",
+        "Un accord commercial entre deux banques privées",
+        "Une fête nationale sans enjeu de puissance"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Charte des Nations unies — ONU) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Qu'est-ce qu'un conflit contemporain majeur lié au cyberespace ?",
@@ -154,7 +235,15 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Les cyberattaques attribuées à des États (ex.",
+      "distracteurs": [
+        "Une organisation humanitaire sans territoire",
+        "Un accord commercial entre deux banques privées",
+        "Une fête nationale sans enjeu de puissance"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (CCDCOE — ccdcoe.org) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Quel rôle joue la BRI dans la géopolitique économique ?",
@@ -168,7 +257,15 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "La Banque des règlements internationaux analyse les",
+      "distracteurs": [
+        "Une organisation humanitaire sans territoire",
+        "Un accord commercial entre deux banques privées",
+        "Une fête nationale sans enjeu de puissance"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (BIS — Bank for International Settlements) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Qu'est-ce qu'une zone d'influence ?",
@@ -182,7 +279,15 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Une région où un État exerce une prépondérance",
+      "distracteurs": [
+        "Une organisation humanitaire sans territoire",
+        "Un accord commercial entre deux banques privées",
+        "Une fête nationale sans enjeu de puissance"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (France Diplomatie — diplomatie.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que recouvre le concept de « puissance » en relations internationales ?",
@@ -196,7 +301,15 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "La capacité d'un acteur à faire prévaloir sa volonté,",
+      "distracteurs": [
+        "Une organisation humanitaire sans territoire",
+        "Un accord commercial entre deux banques privées",
+        "Une fête nationale sans enjeu de puissance"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (France Diplomatie — diplomatie.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Quelle organisation régionale regroupe les pays d'Asie du Sud-Est ?",
@@ -210,7 +323,15 @@ window.FLASHCARDS_DECKS['geopolitique'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "L'ASEAN (Association des nations de l'Asie du",
+      "distracteurs": [
+        "Une organisation humanitaire sans territoire",
+        "Un accord commercial entre deux banques privées",
+        "Une fête nationale sans enjeu de puissance"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Charte des Nations unies — ONU) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     }
   ]
 };
