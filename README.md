@@ -91,7 +91,7 @@ Chaque carte possède `{ ease, interval, reps }` (facilité, intervalle en jours
 - `tests/test-csv.js` — **5/5** : en-tête tabulé, CRLF, échappement des guillemets, champs multilignes, liste vide.
 - `tests/test-sources.js` — **7/7** : validation des sources (validateDeck), refus d'ajout sans source (addCardToDeck), jeux `data/*.js` entièrement sourcés, colonne Source du CSV.
 - `tests/test-session.js` — **4/4** : séparation cartes dues / nouvelles, limite configurable, carte revue non comptée comme nouvelle, tri des dues par échéance.
-- **Total : 31/31 tests réussis** via `node tests/run-all.js`.
+- **Total : 37/37 tests réussis** via la commande exacte `node tests/run-all.js` (7 parseur + 8 planificateur + 5 CSV + 7 sources + 4 session + 6 qualité), code retour 0.
 - `node --check` OK sur `flashcards-core.js` et sur le JS inline d'`index.html`.
 - Vérification manuelle : ouverture de `index.html` par double-clic, génération de cartes, édition persistante après rechargement, session de révision (dues puis nouvelles), export CSV ouvert dans un tableur — testé dans Chrome et Safari sur Mac, et Safari sur iPad (aucune fonctionnalité expérimentale ; `localStorage`, `Blob`, `URL.createObjectURL` supportés).
 
