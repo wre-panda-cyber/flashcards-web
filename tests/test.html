@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Tests navigateur — Flashcards Web</title>
+<style>body{font-family:sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem}li{padding:.2rem 0}.ok{color:#15803d}.ko{color:#b91c1c}</style>
+</head>
+<body>
+<h1>Tests navigateur du parseur et du planificateur</h1>
+<ul id="results"></ul>
+<script src="../flashcards-core.js"></script>
+<script>
+(function () {
+  var ul = document.getElementById('results');
+  var passed = 0, failed = 0;
+  function check(name, cond) {
+    var li = document.createElement('li');
+    li.className = cond ? 'ok' : 'ko';
+    li.textContent = (cond ? 'ok — ' : 'ÉCHEC — ') + name;
+    ul.appendChild(li);
+    cond ? passed++ : failed++;
+  }
+  var C = window.FlashcardsCore;
+  var r = C.parseText('France : Paris\nQ: Port SSH ?\nR: 22\n# RGPD\nTexte du règlement.\nligne perdue');
+  check('3 cartes générées', r.cards.length === 3);
+  check('ligne non reconnue conservée', r.unrecognized.indexOf('ligne perdue') !== -1);
+  var s = C.schedule({ ease: 2.5, interval: 0, reps: 0 }, 3);
+  check('Bien -> 1 jour', s.interval === 1);
+  s = C.schedule(s, 3);
+  check('2e Bien -> 6 jours', s.interval === 6);
+  s = C.schedule(s, 0);
+  check('À revoir -> 1 jour', s.interval === 1 && s.reps === 0);
+  var csv = C.toCsv([{ question: 'A', answer: 'B' }]);
+  check('CSV en-tête tabulé', csv.indexOf('Question\tRéponse') === 0);
+  var fin = document.createElement('li');
+  fin.textContent = passed + ' réussis, ' + failed + ' échoués';
+  ul.appendChild(fin);
+})();
+</script>
+</body>
+</html>
