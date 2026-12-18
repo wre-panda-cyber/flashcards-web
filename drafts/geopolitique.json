@@ -1,4 +1,13 @@
 {
   "sujet": "Géopolitique",
-  "brouillons": []
+  "brouillons": [
+    {
+      "titre": "Agreement | NATO Official text",
+      "url": "https://www.nato.int/cps/en/natolive/official_texts_17265.htm",
+      "date_recuperation": "2026-12-18",
+      "extrait": "Agreement | NATO Official text SEARCH CLOSE Search Language Selection: English English Français Menu Close Back About us Organization Founding treaty NATO member countries Structure NATO Military Committee portal Military Committee IMS Office of the Gender Advisor Science for Peace and Security hub…",
+      "http": 200,
+      "statut": "a-relire"
+    }
+  ]
 }

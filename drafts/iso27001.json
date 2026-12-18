@@ -1,4 +1,13 @@
 {
   "sujet": "ISO 27001",
-  "brouillons": []
+  "brouillons": [
+    {
+      "titre": "ISO/CEI 27001 — Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/ISO/CEI_27001",
+      "date_recuperation": "2026-12-18",
+      "extrait": "ISO/CEI 27001 — Wikipédia Aller au contenu Menu principal Menu principal déplacer vers la barre latérale masquer Navigation Page d’accueil Portails thématiques Article au hasard Contact Contribuer Débuter sur Wikipédia Aide Communauté Pages spéciales Modifications récentes Rechercher Rechercher Appa…",
+      "http": 200,
+      "statut": "a-relire"
+    }
+  ]
 }

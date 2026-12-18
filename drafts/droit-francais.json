@@ -1,4 +1,29 @@
 {
   "sujet": "Droit français",
-  "brouillons": []
+  "brouillons": [
+    {
+      "titre": "Site en cours de maintenance | Justice.fr",
+      "url": "https://www.justice.gouv.fr/",
+      "date_recuperation": "2026-12-18",
+      "extrait": "Site en cours de maintenance | Justice.fr En cours de maintenance -->",
+      "http": 200,
+      "statut": "a-relire"
+    },
+    {
+      "titre": "Particulier | CNIL",
+      "url": "https://www.cnil.fr/fr",
+      "date_recuperation": "2026-12-18",
+      "extrait": "Particulier | CNIL Aller au contenu principal Menu de navigation Rechercher Particuliers Professionnels Presse Fr En Gestionnaire de cookies Particuliers Professionnels Presse Mon quotidien Ma sécurité numérique Sites web et réseaux sociaux Téléphones et applications Objets connectés Enfants et ados…",
+      "http": 200,
+      "statut": "a-relire"
+    },
+    {
+      "titre": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "date_recuperation": "2026-12-18",
+      "extrait": "(aucun extrait disponible — consulter la source)",
+      "http": 202,
+      "statut": "a-relire"
+    }
+  ]
 }
