@@ -93,7 +93,6 @@ test('clé journal distincte de la clé cartes', () => {
   assert.notEqual(JOURNAL_KEY, 'flashcards-web.cards.v1');
 });
 
-console.log(passed + ' tests réussis');
 
 // Cas 7 : stats — cartes maîtrisées (intervalle >= 21 j) et à revoir aujourd'hui
 test('computeStats : maîtrisées et à revoir par sujet', () => {
@@ -131,3 +130,30 @@ test('computeStats avec journal vide ne plante pas', () => {
   assert.equal(stats.courbe.length, 0);
   assert.deepEqual(stats.parSujet, {});
 });
+
+// Cas 10 : export CSV du journal — séparateur « ; », CRLF, en-tête
+test('journalToCsv : séparateur ; et CRLF', () => {
+  const j = [core.makeEvent('nis2', 'c1', 3, 1, 6, 12, 1700000000000)];
+  const csv = core.journalToCsv(j);
+  assert.ok(csv.startsWith('date;sujet;carte;note;intervalle_avant;intervalle_apres;duree_secondes\r\n'));
+  assert.ok(csv.includes('"2023-11-14T22:13:20.000Z";"nis2";"c1";"3";"1";"6";"12"'));
+  assert.ok(csv.endsWith('\r\n'));
+});
+
+// Cas 11 : import JSON invalide refusé avec message clair
+test('validateImportJson refuse un JSON invalide', () => {
+  assert.equal(core.validateImportJson('pas du json').ok, false);
+  assert.equal(core.validateImportJson('{"cartes": []}').ok, false);
+  assert.equal(core.validateImportJson('{"cartes": [{"question": 1}], "journal": []}').ok, false);
+});
+
+// Cas 12 : import JSON valide accepté
+test('validateImportJson accepte une sauvegarde valide', () => {
+  const txt = core.exportStateJson([{ id: 'a', question: 'Q ?', answer: 'R', sujet: 'nis2' }], [core.makeEvent('nis2', 'a', 3, 0, 1, 4, 1700000000000)]);
+  const res = core.validateImportJson(txt);
+  assert.equal(res.ok, true);
+  assert.equal(res.data.cartes.length, 1);
+  assert.equal(res.data.journal.length, 1);
+});
+
+console.log(passed + ' tests réussis');
