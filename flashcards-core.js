@@ -142,24 +142,38 @@
   }
 
   /*
-   * Export CSV compatible Anki : séparateur tabulation, champs « Question » et « Réponse ».
-   * - en-tête : Question\tRéponse
+   * Export CSV compatible Anki : séparateur tabulation, champs « Question », « Réponse » et « Source ».
+   * - en-tête : Question\tRéponse\tSource
    * - chaque champ est entouré de guillemets, les guillemets internes sont doublés
    * - fins de ligne CRLF (recommandé pour Excel / import Anki)
    *
-   * @param {Array<{question: string, answer: string}>} cards
+   * @param {Array<{question: string, answer: string, source?: {url?: string}}>} cards
    * @returns {string}
    */
   function toCsv(cards) {
     function field(value) {
       return '"' + String(value == null ? '' : value).replace(/"/g, '""') + '"';
     }
-    var lines = ['Question\tRéponse'];
+    var lines = ['Question\tRéponse\tSource'];
     cards.forEach(function (c) {
-      lines.push(field(c.question) + '\t' + field(c.answer));
+      var source = c.source && c.source.url ? c.source.url : '';
+      lines.push(field(c.question) + '\t' + field(c.answer) + '\t' + field(source));
     });
     return lines.join('\r\n') + '\r\n';
   }
 
-  return { parseText, schedule, dueDate, toCsv };
+  /*
+   * Règle métier : aucune carte sans source citée.
+   * Retourne la liste des cartes dont la source (URL) est absente.
+   *
+   * @param {Array<{source?: {url?: string}}>} cards
+   * @returns {Array} cartes invalides
+   */
+  function validateDeck(cards) {
+    return (cards || []).filter(function (c) {
+      return !c.source || !c.source.url;
+    });
+  }
+
+  return { parseText, schedule, dueDate, toCsv, validateDeck };
 });

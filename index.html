@@ -132,6 +132,7 @@
       <button id="btn-export">Exporter en CSV (Anki)</button>
     </div>
     <p class="muted hidden" id="topic-msg"></p>
+    <p class="muted hidden" id="no-source-msg"></p>
     <div id="card-list"></div>
     <p class="muted hidden" id="empty-msg">Aucune carte pour le moment. Importez un texte ci-dessus ou ajoutez une carte.</p>
   </section>
@@ -217,7 +218,8 @@
     studyInterval: document.getElementById('study-interval'),
     btnStopStudy: document.getElementById('btn-stop-study'),
     topicSelect: document.getElementById('topic-select'),
-    topicMsg: document.getElementById('topic-msg')
+    topicMsg: document.getElementById('topic-msg'),
+    noSourceMsg: document.getElementById('no-source-msg')
   };
 
   // Charge un jeu de cartes via une balise <script> (pas de fetch : fonctionne hors serveur).
@@ -341,6 +343,13 @@
   function renderCards() {
     els.cardCount.textContent = String(cards.length);
     els.emptyMsg.classList.toggle('hidden', cards.length > 0);
+    var sansSource = window.FlashcardsCore.validateDeck(cards);
+    if (sansSource.length > 0) {
+      els.noSourceMsg.textContent = '⚠ ' + sansSource.length + ' carte(s) sans source citée — renseignez l\'URL de la source (règle : aucune carte sans source).';
+      els.noSourceMsg.classList.remove('hidden');
+    } else {
+      els.noSourceMsg.classList.add('hidden');
+    }
     els.cardList.innerHTML = '';
     cards.forEach(function (card, index) {
       var div = document.createElement('div');
@@ -362,6 +371,16 @@
       a.addEventListener('change', function () {
         card.answer = a.value;
         save();
+      });
+
+      var s = document.createElement('input');
+      s.value = card.source && card.source.url ? card.source.url : '';
+      s.placeholder = 'Source (URL) — obligatoire';
+      s.addEventListener('change', function () {
+        var url = s.value.trim();
+        card.source = url ? { titre: url, url: url, date: (card.source && card.source.date) || '' } : null;
+        save();
+        renderCards();
       });
 
       var meta = document.createElement('div');
@@ -391,6 +410,7 @@
 
       div.appendChild(q);
       div.appendChild(a);
+      div.appendChild(s);
       div.appendChild(meta);
       div.appendChild(actions);
       els.cardList.appendChild(div);

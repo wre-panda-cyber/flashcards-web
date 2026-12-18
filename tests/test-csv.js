@@ -22,7 +22,7 @@ function test(name, fn) {
 // Cas 1 : en-tête avec séparateur tabulation
 test('en-tête « Question<TAB>Réponse »', () => {
   const csv = toCsv([{ question: 'Q1', answer: 'R1' }]);
-  assert.ok(csv.startsWith('Question\tRéponse\r\n'));
+  assert.ok(csv.startsWith('Question\tRéponse\tSource\r\n'));
 });
 
 // Cas 2 : une ligne par carte, champs entre guillemets, CRLF
@@ -32,16 +32,16 @@ test('format des lignes en CRLF avec champs cités', () => {
     { question: 'Port SSH ?', answer: '22' }
   ]);
   const lines = csv.split('\r\n');
-  assert.equal(lines[0], 'Question\tRéponse');
-  assert.equal(lines[1], '"Capitale ?"\t"Paris"');
-  assert.equal(lines[2], '"Port SSH ?"\t"22"');
+  assert.equal(lines[0], 'Question\tRéponse\tSource');
+  assert.equal(lines[1], '"Capitale ?"\t"Paris"\t""');
+  assert.equal(lines[2], '"Port SSH ?"\t"22"\t""');
   assert.equal(lines[3], '');
 });
 
 // Cas 3 : guillemets internes doublés (échappement CSV)
 test('guillemets internes doublés', () => {
   const csv = toCsv([{ question: 'Il a dit "oui"', answer: 'ok' }]);
-  assert.ok(csv.includes('"Il a dit ""oui"""\t"ok"'));
+  assert.ok(csv.includes('"Il a dit ""oui"""\t"ok"\t""'));
 });
 
 // Cas 4 : aucun retour à la ligne dans les champs ne casse la structure (les \n restent dans le champ cité)
@@ -54,7 +54,7 @@ test('retours à la ligne dans un champ restent dans le champ cité', () => {
 
 // Cas 5 : liste vide -> seulement l'en-tête
 test('liste vide -> en-tête seul', () => {
-  assert.equal(toCsv([]), 'Question\tRéponse\r\n');
+  assert.equal(toCsv([]), 'Question\tRéponse\tSource\r\n');
 });
 
 console.log(passed + ' tests réussis');
