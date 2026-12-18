@@ -76,24 +76,28 @@ test('estQcm : false sans distracteurs', () => {
   assert.equal(estQcm(bonne), true);
 });
 
-// Cas 9 : toutes les cartes QCM de data/*.js passent la validation
-test('toutes les cartes avec distracteurs dans data/*.js sont valides', () => {
+// Cas 9 : CHAQUE carte de data/*.js est un QCM valide (aucun contournement)
+test('chaque carte de data/*.js est un QCM valide (3 distracteurs, explication)', () => {
   const dir = path.join(__dirname, '..', 'data');
   let qcm = 0;
+  const parSujet = {};
   for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.js'))) {
     const sandbox = { window: {} };
     vm.runInNewContext(fs.readFileSync(path.join(dir, f), 'utf8'), sandbox);
-    for (const deck of Object.values(sandbox.window.FLASHCARDS_DECKS || {})) {
+    for (const [slug, deck] of Object.entries(sandbox.window.FLASHCARDS_DECKS || {})) {
+      parSujet[slug] = (parSujet[slug] || 0) + deck.cartes.length;
       for (const c of deck.cartes) {
-        if (estQcm(c)) {
-          qcm++;
-          const r = validateQcmCard(c);
-          assert.ok(r.ok, `${f}: ${r.errors.join('; ')} — Q: ${c.question}`);
-        }
+        assert.ok(estQcm(c), `${f}: carte sans QCM (distracteurs manquants) — Q: ${c.question}`);
+        qcm++;
+        const r = validateQcmCard(c);
+        assert.ok(r.ok, `${f}: ${r.errors.join('; ')} — Q: ${c.question}`);
       }
     }
   }
-  console.log('   (' + qcm + ' carte(s) QCM présentes dans data/)');
+  console.log('   (' + qcm + ' carte(s) QCM dans data/)');
+  for (const [slug, n] of Object.entries(parSujet)) {
+    assert.ok(n >= 10, `sujet ${slug} : seulement ${n} carte(s) QCM (minimum 10)`);
+  }
 });
 
 // Cas 10 : score de session (bonnes réponses / total)
@@ -114,7 +118,6 @@ test('bonne_reponse : 40-250 car., se termine par une ponctuation', () => {
     vm.runInNewContext(fs.readFileSync(path.join(dir, f), 'utf8'), sandbox);
     for (const deck of Object.values(sandbox.window.FLASHCARDS_DECKS || {})) {
       for (const c of deck.cartes) {
-        if (!estQcm(c)) continue;
         const b = c.bonne_reponse;
         assert.ok(b.length >= 40 && b.length <= 250, `${f}: bonne_reponse ${b.length} car. — "${b}"`);
         assert.ok(/[.!?]$/.test(b.trim()), `${f}: bonne_reponse sans ponctuation finale — "${b}"`);
@@ -132,7 +135,6 @@ test('distracteurs : 3 par carte, uniques dans le sujet', () => {
     for (const deck of Object.values(sandbox.window.FLASHCARDS_DECKS || {})) {
       const vus = new Set();
       for (const c of deck.cartes) {
-        if (!estQcm(c)) continue;
         assert.equal(c.distracteurs.length, 3, `${f}: ${c.question}`);
         for (const d of c.distracteurs) {
           assert.ok(d.trim().length > 0, `${f}: distracteur vide`);
@@ -154,7 +156,7 @@ test('explication non vide sur chaque carte QCM', () => {
     vm.runInNewContext(fs.readFileSync(path.join(dir, f), 'utf8'), sandbox);
     for (const deck of Object.values(sandbox.window.FLASHCARDS_DECKS || {})) {
       for (const c of deck.cartes) {
-        if (estQcm(c)) assert.ok(c.explication && c.explication.trim().length > 0, `${f}: explication vide — ${c.question}`);
+        assert.ok(c.explication && c.explication.trim().length > 0, `${f}: explication vide — ${c.question}`);
       }
     }
   }
@@ -186,6 +188,16 @@ test('rendu : mode QCM par défaut (4 options, pas de bouton « Afficher la rép
   const iCard = html.indexOf('id="study-card"');
   assert.ok(iCard !== -1 && iQcm !== -1, 'blocs carte/QCM présents');
   assert.ok(iBtn > iCard, '« Afficher la réponse » reste dans le bloc carte (masqué en QCM)');
+});
+
+// Cas 16 : le chargeur d'index.html préserve les champs QCM (régression : newCard les supprimait)
+test('index.html : newCard conserve bonne_reponse/distracteurs/explication', () => {
+  const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+  assert.ok(/function newCard\(question, answer, source, sujet, extra\)/.test(html), 'newCard sans paramètre extra');
+  assert.ok(html.includes('c.bonne_reponse = extra.bonne_reponse'), 'bonne_reponse non copiée');
+  assert.ok(html.includes('c.distracteurs = extra.distracteurs'), 'distracteurs non copiés');
+  assert.ok(html.includes('c.explication = extra.explication'), 'explication non copiée');
+  assert.ok(/newCard\(c\.question, c\.answer, c\.source, slug, c\)/.test(html), 'le chargeur de sujet ne passe pas la carte complète');
 });
 
 console.log(passed + ' tests réussis');

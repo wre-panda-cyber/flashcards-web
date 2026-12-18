@@ -279,8 +279,16 @@
   function uid() {
     return 'c' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
   }
-  function newCard(question, answer, source, sujet) {
-    return { id: uid(), question: question || '', answer: answer || '', source: source || null, sujet: sujet || 'import', ease: 2.5, interval: 0, reps: 0, due: Date.now() };
+  function newCard(question, answer, source, sujet, extra) {
+    var c = { id: uid(), question: question || '', answer: answer || '', source: source || null, sujet: sujet || 'import', ease: 2.5, interval: 0, reps: 0, due: Date.now() };
+    // Champs QCM éventuellement présents dans le fichier data/<sujet>.js
+    if (extra) {
+      if (extra.bonne_reponse) c.bonne_reponse = extra.bonne_reponse;
+      if (Array.isArray(extra.distracteurs)) c.distracteurs = extra.distracteurs;
+      if (extra.explication) c.explication = extra.explication;
+      if (extra.qcm_statut) c.qcm_statut = extra.qcm_statut;
+    }
+    return c;
   }
 
   var TOPICS = {
@@ -357,7 +365,7 @@
       cards = [];
       currentSlug = slug;
       acceptees.forEach(function (c) {
-        window.FlashcardsCore.addCardToDeck(cards, newCard(c.question, c.answer, c.source, slug));
+        window.FlashcardsCore.addCardToDeck(cards, newCard(c.question, c.answer, c.source, slug, c));
       });
       save();
       renderCards();
