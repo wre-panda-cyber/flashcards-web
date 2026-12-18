@@ -2,6 +2,14 @@
   "sujet": "Géopolitique",
   "brouillons": [
     {
+      "titre": "Accueil | France Diplomatie",
+      "url": "https://www.diplomatie.gouv.fr/",
+      "date_recuperation": "2026-12-18",
+      "extrait": "Accueil | France Diplomatie Accéder au contenu Ministère de l'europe et des affaires étrangères Rechercher Menu principal France Diplomatie Je pars à l'étranger Je vis à l'étranger Je viens en France FR - Français FR - Français EN - English DE - Deutsch Fermer Rechercher Rechercher Fermer Le ministè…",
+      "http": 200,
+      "statut": "a-relire"
+    },
+    {
       "titre": "Agreement | NATO Official text",
       "url": "https://www.nato.int/cps/en/natolive/official_texts_17265.htm",
       "date_recuperation": "2026-12-18",

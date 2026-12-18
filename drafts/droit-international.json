@@ -16,6 +16,22 @@
       "extrait": "Cour internationale de Justice - International Court of Justice | INTERNATIONAL COURT OF JUSTICE Skip to main content Cour internationale de Justice International Court of Justice Français English العر بية Español Русский 中文 La Cour internationale de Justice, qui a son siège à La Haye , est l'organe…",
       "http": 200,
       "statut": "a-relire"
+    },
+    {
+      "titre": "https://ihl-databases.icrc.org/",
+      "url": "https://ihl-databases.icrc.org/",
+      "date_recuperation": "2026-12-18",
+      "extrait": "(aucun extrait disponible — consulter la source)",
+      "http": 200,
+      "statut": "a-relire"
+    },
+    {
+      "titre": "CCDCOE - The NATO Cooperative Cyber Defence Centre of Excellence is a multinational and interdisciplinary hub of cyber defence expertise.",
+      "url": "https://www.ccdcoe.org/",
+      "date_recuperation": "2026-12-18",
+      "extrait": "CCDCOE - The NATO Cooperative Cyber Defence Centre of Excellence is a multinational and interdisciplinary hub of cyber defence expertise. About us Research Library Training Exercises CyCon Careers News Contact The NATO Cooperative Cyber Defence Centre of Excellence is a multinational and interdiscip…",
+      "http": 200,
+      "statut": "a-relire"
     }
   ]
 }

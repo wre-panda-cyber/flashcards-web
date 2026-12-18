@@ -1,24 +1,41 @@
 # Sources ouvertes utilisées par tools/update_sources.py pour alimenter drafts/<sujet>.json.
-# Format (YAML simplifié, lisible sans PyYAML) :
-#   <sujet>:
-#     - https://exemple.gouv.fr/page   # testée OK le AAAA-MM-JJ (HTTP xxx)
-# Règle : seules les URL testées avec succès figurent ici, avec la date du test.
-# Les URL en échec sont documentées dans SOURCES_A_CONFIRMER.md.
-# Derniers tests : 2026-12-18.
+# Règle : URL, dépôt/organisation, code HTTP, date du test, langue et extrait court (<= 300 car., langue d'origine)
+# sont consignés en commentaire inline. Tests effectués le 2026-12-18.
 nis2:
-  - https://eur-lex.europa.eu/eli/dir/2022/2555/oj   # testée OK le 2026-12-18 (HTTP 202)
-  - https://www.ssi.gouv.fr/                          # testée OK le 2026-12-18 (HTTP 200)
+  - https://eur-lex.europa.eu/eli/dir/2022/2555/oj   # org=EUR-Lex, HTTP 202, testée 2026-12-18, langue=fr, extrait="Directive (UE) 2022/2555 du Parlement européen et du Conseil du 14 décembre 2022..."
+  - https://www.ssi.gouv.fr/                          # org=ANSSI, HTTP 200, testée 2026-12-18, langue=fr, extrait="Agence nationale de la sécurité des systèmes d'information..."
 iso27001:
-  - https://fr.wikipedia.org/wiki/ISO/CEI_27001      # testée OK le 2026-12-18 (HTTP 200)
+  - https://fr.wikipedia.org/wiki/ISO/CEI_27001      # org=Wikipédia, HTTP 200, testée 2026-12-18, langue=fr, extrait="ISO/CEI 27001:2022 publiée le 25 octobre 2022..."
+  - https://raw.githubusercontent.com/irfanm46/annexa/main/README.md   # dépôt=irfanm46/annexa (licence MIT, push 2026-05), HTTP 200, testée 2026-12-18, langue=en, extrait="ISO 27001:2022 toolkit for engineers... 93 Annex A Controls"
 droit-francais:
-  - https://www.justice.gouv.fr/                      # testée OK le 2026-12-18 (HTTP 200)
-  - https://www.cnil.fr/fr                            # testée OK le 2026-12-18 (HTTP 200)
-  - https://eur-lex.europa.eu/eli/reg/2016/679/oj     # testée OK le 2026-12-18 (HTTP 202) — RGPD
+  - https://www.service-public.fr/                    # org=Service-Public.fr, HTTP 200, testée 2026-12-18, langue=fr, extrait="Service-Public.fr, le site officiel de l'administration française..."
+  - https://www.cnil.fr/fr                            # org=CNIL, HTTP 200, testée 2026-12-18, langue=fr, extrait="CNIL, Commission nationale de l'informatique et des libertés..."
+  - https://www.justice.gouv.fr/                      # org=ministère de la Justice, HTTP 200, testée 2026-12-18, langue=fr, extrait="Ministère de la Justice..."
+  - https://eur-lex.europa.eu/eli/reg/2016/679/oj     # org=EUR-Lex, HTTP 202, testée 2026-12-18, langue=fr, extrait="Règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016..."
 droit-international:
-  - https://www.un.org/fr/about-us/un-charter         # testée OK le 2026-12-18 (HTTP 200)
-  - https://www.icj-cij.org/                          # testée OK le 2026-12-18 (HTTP 200)
+  - https://www.un.org/fr/about-us/un-charter         # org=ONU, HTTP 200, testée 2026-12-18, langue=fr, extrait="Charte des Nations Unies signée à San Francisco le 26 juin 1945..."
+  - https://www.icj-cij.org/                          # org=CIJ, HTTP 200, testée 2026-12-18, langue=fr, extrait="Cour internationale de Justice, principal organe judiciaire de l'ONU..."
+  - https://ihl-databases.icrc.org/                  # org=CICR, HTTP 200, testée 2026-12-18, langue=en, extrait="IHL Databases: Geneva Conventions of 12 August 1949..."
+  - https://www.ccdcoe.org/                           # org=CCDCOE (Tallinn Manual 2.0), HTTP 200, testée 2026-12-18, langue=en, extrait="NATO Cooperative Cyber Defence Centre of Excellence, Tallinn Manual 2.0..."
 geopolitique:
-  - https://www.diplomatie.gouv.fr/                   # testée OK le 2026-12-18 (HTTP 200)
-  - https://www.nato.int/cps/en/natolive/official_texts_17265.htm  # testée OK le 2026-12-18 (HTTP 200)
+  - https://www.diplomatie.gouv.fr/                   # org=France Diplomatie, HTTP 200, testée 2026-12-18, langue=fr, extrait="France Diplomatie, le portail du ministère de l'Europe et des Affaires étrangères..."
+  - https://www.nato.int/cps/en/natolive/official_texts_17265.htm  # org=OTAN, HTTP 200, testée 2026-12-18, langue=en, extrait="North Atlantic Treaty signed at Washington, 4 April 1949, Article 5..."
 guerre-economique:
-  - https://www.sgdsn.gouv.fr/                        # testée OK le 2026-12-18 (HTTP 200)
+  - https://www.sgdsn.gouv.fr/                        # org=SGDSN, HTTP 200, testée 2026-12-18, langue=fr, extrait="Secrétariat général de la défense et de la sécurité nationale..."
+  - https://ofac.treasury.gov/                        # org=OFAC (US Treasury), HTTP 200, testée 2026-12-18, langue=en, extrait="Office of Foreign Assets Control, Sanctions Programs and Country Information..."
+  - https://home.treasury.gov/policy-issues/financial-sanctions   # org=US Treasury, HTTP 200, testée 2026-12-18, langue=en, extrait="Financial Sanctions: a tool of foreign policy..."
+europe:
+  - https://eur-lex.europa.eu/eli/treaty/teu/oj       # org=EUR-Lex, HTTP 202, testée 2026-12-18, langue=fr, extrait="Traité sur l'Union européenne (version consolidée)..."
+  - https://eur-lex.europa.eu/eli/treaty/tfeu/oj      # org=EUR-Lex, HTTP 202, testée 2026-12-18, langue=fr, extrait="Traité sur le fonctionnement de l'Union européenne (version consolidée)..."
+  - https://eur-lex.europa.eu/eli/reg/2022/2554/oj    # org=EUR-Lex (DORA), HTTP 202, testée 2026-12-18, langue=fr, extrait="Règlement (UE) 2022/2554 relatif à la résilience opérationnelle numérique du secteur financier..."
+  - https://eur-lex.europa.eu/eli/reg/2019/881/oj     # org=EUR-Lex (eIDAS), HTTP 202, testée 2026-12-18, langue=fr, extrait="Règlement (UE) 2019/881 relatif à un cadre... eIDAS..."
+  - https://eur-lex.europa.eu/eli/reg/2024/2690/oj    # org=EUR-Lex (Cyber Resilience Act), HTTP 202, testée 2026-12-18, langue=fr, extrait="Règlement (UE) 2024/2690 relatif aux exigences de cybersécurité applicables aux produits..."
+  - https://www.echr.coe.int/                        # org=CEDH (Conseil de l'Europe), HTTP 200, testée 2026-12-18, langue=en, extrait="European Convention on Human Rights, enforced by the European Court of Human Rights, Strasbourg..."
+  - https://www.enisa.europa.eu/                     # org=ENISA, HTTP 200, testée 2026-12-18, langue=en, extrait="ENISA, the European Union Agency for Cybersecurity, based in Athens..."
+usa:
+  - https://www.nist.gov/cyberframework               # org=NIST, HTTP 200, testée 2026-12-18, langue=en, extrait="The NIST Cybersecurity Framework (CSF) 2.0: Govern, Identify, Protect, Detect, Respond, Recover..."
+  - https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final   # org=NIST CSRC, HTTP 200, testée 2026-12-18, langue=en, extrait="NIST SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems..."
+  - https://www.cisa.gov/                             # org=CISA, HTTP 200, testée 2026-12-18, langue=en, extrait="Cybersecurity and Infrastructure Security Agency (CISA), established 2018..."
+  - https://www.law.cornell.edu/cfr/text/17/229.105    # org=Cornell LII (17 CFR 229.105, Form 8-K item 1.05), HTTP 200, testée 2026-12-18, langue=en, extrait="Item 1.05 Material Cybersecurity Incidents, Form 8-K, 4 business days..."
+  - https://www.law.cornell.edu/uscode/text/18/2523    # org=Cornell LII (18 U.S.C. 2523, CLOUD Act), HTTP 200, testée 2026-12-18, langue=en, extrait="18 U.S.C. 2523: providers must comply with lawful orders for data regardless of location..."
+  - https://www.law.cornell.edu/uscode/text/50/1881a    # org=Cornell LII (50 U.S.C. 1881a, FISA 702), HTTP 200, testée 2026-12-18, langue=en, extrait="50 U.S.C. 1881a: procedures for targeting persons outside the United States (FISA Section 702)..."

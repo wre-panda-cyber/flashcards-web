@@ -1,0 +1,53 @@
+{
+  "sujet": "usa",
+  "brouillons": [
+    {
+      "titre": "Cybersecurity Framework | NIST",
+      "url": "https://www.nist.gov/cyberframework",
+      "date_recuperation": "2026-12-18",
+      "extrait": "Cybersecurity Framework | NIST Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock…",
+      "http": 200,
+      "statut": "a-relire"
+    },
+    {
+      "titre": "SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems and Organizations | CSRC",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "date_recuperation": "2026-12-18",
+      "extrait": "SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems and Organizations | CSRC You are viewing this page in an unauthorized frame window. This is a potential security issue, you are being redirected to https://csrc.nist.gov . An official website of the United States government Here…",
+      "http": 200,
+      "statut": "a-relire"
+    },
+    {
+      "titre": "Home Page | CISA",
+      "url": "https://www.cisa.gov/",
+      "date_recuperation": "2026-12-18",
+      "extrait": "Home Page | CISA Skip to main content An official website of the United States government Here’s how you know Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlo…",
+      "http": 200,
+      "statut": "a-relire"
+    },
+    {
+      "titre": "17 CFR § 229.105 - (Item 105) Risk factors. | Electronic Code of Federal Regulations (e-CFR) | US Law | LII / Legal Information Institute",
+      "url": "https://www.law.cornell.edu/cfr/text/17/229.105",
+      "date_recuperation": "2026-12-18",
+      "extrait": "CHAPTER II—SECURITIES AND EXCHANGE COMMISSION > PART 229—STANDARD INSTRUCTIONS FOR FILING FORMS UNDER SECURITIES ACT OF 1933, SECURITIES EXCHANGE ACT OF 1934 AND ENERGY POLICY AND CONSERVATION ACT OF 1975—REGULATION S-K > Subpart 229.100—Business > § 229.105 (Item 105) Risk factors.\" /> 17 CFR § 229…",
+      "http": 200,
+      "statut": "a-relire"
+    },
+    {
+      "titre": "18 U.S. Code § 2523 - Executive agreements on access to data by foreign governments | U.S. Code | US Law | LII / Legal Information Institute",
+      "url": "https://www.law.cornell.edu/uscode/text/18/2523",
+      "date_recuperation": "2026-12-18",
+      "extrait": "PART I > CHAPTER 119 > § 2523\" /> 18 U.S. Code § 2523 - Executive agreements on access to data by foreign governments | U.S. Code | US Law | LII / Legal Information Institute Please help us improve our site! × No thank you Skip to main content Cornell Law School Search Cornell Toggle navigation Plea…",
+      "http": 200,
+      "statut": "a-relire"
+    },
+    {
+      "titre": "50 U.S. Code § 1881a - Procedures for targeting certain persons outside the United States other than United States persons | U.S. Code | US Law | LII / Legal Information Institute",
+      "url": "https://www.law.cornell.edu/uscode/text/50/1881a",
+      "date_recuperation": "2026-12-18",
+      "extrait": "CHAPTER 36 > SUBCHAPTER VI > § 1881a\" /> 50 U.S. Code § 1881a - Procedures for targeting certain persons outside the United States other than United States persons | U.S. Code | US Law | LII / Legal Information Institute Please help us improve our site! × No thank you Skip to main content Cornell La…",
+      "http": 200,
+      "statut": "a-relire"
+    }
+  ]
+}
