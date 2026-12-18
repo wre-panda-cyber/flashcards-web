@@ -99,6 +99,23 @@
 </header>
 <main>
   <p class="muted hidden" id="stockage-msg" role="alert"></p>
+  <details id="dashboard-section" open>
+    <summary><strong>📊 Tableau de bord</strong> — progression par sujet et courbe hebdomadaire (données locales à ce navigateur)</summary>
+    <div id="dashboard-empty"><p class="muted">Aucune révision enregistrée. Commencez une session pour voir votre progression.</p></div>
+    <div id="dashboard-content" class="hidden">
+      <table id="dashboard-table">
+        <caption class="muted">Progression par sujet</caption>
+        <thead><tr><th>Sujet</th><th>Cartes</th><th>Maîtrisées (≥ 21 j)</th><th>À revoir aujourd'hui</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <canvas id="courbe-canvas" width="600" height="200" role="img" aria-label="Courbe hebdomadaire des révisions"></canvas>
+      <table id="courbe-table">
+        <caption class="muted">Courbe hebdomadaire (équivalent texte de la courbe)</caption>
+        <thead><tr><th>Semaine</th><th>Réponses</th><th>Taux de bonnes réponses</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </details>
   <section id="import-section">
     <h2>1. Importer un texte</h2>
     <p class="muted">Formats reconnus : « Terme : définition », « Q: … » suivi de « R: … », ou titre Markdown (# Titre) suivi de son texte.</p>
@@ -190,8 +207,8 @@
   function uid() {
     return 'c' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
   }
-  function newCard(question, answer, source) {
-    return { id: uid(), question: question || '', answer: answer || '', source: source || null, ease: 2.5, interval: 0, reps: 0, due: Date.now() };
+  function newCard(question, answer, source, sujet) {
+    return { id: uid(), question: question || '', answer: answer || '', source: source || null, sujet: sujet || 'import', ease: 2.5, interval: 0, reps: 0, due: Date.now() };
   }
 
   var TOPICS = {
@@ -255,7 +272,7 @@
       cards = [];
       currentSlug = slug;
       acceptees.forEach(function (c) {
-        window.FlashcardsCore.addCardToDeck(cards, newCard(c.question, c.answer, c.source));
+        window.FlashcardsCore.addCardToDeck(cards, newCard(c.question, c.answer, c.source, slug));
       });
       save();
       renderCards();
@@ -396,6 +413,7 @@
       current.due = window.FlashcardsCore.dueDate(s, Date.now());
       recordEvent(current, grade, intervalAvant, s.interval);
       save();
+      renderDashboard();
       nextCard();
     });
   });
@@ -494,7 +512,77 @@
     URL.revokeObjectURL(url);
   });
 
+  /* --- Tableau de bord --- */
+  function renderDashboard() {
+    var stats = window.FlashcardsCore.computeStats(cards, journal, Date.now(), 21);
+    var empty = document.getElementById('dashboard-empty');
+    var content = document.getElementById('dashboard-content');
+    if (stats.total === 0) {
+      empty.classList.remove('hidden');
+      content.classList.add('hidden');
+      return;
+    }
+    empty.classList.add('hidden');
+    content.classList.remove('hidden');
+    var tbody = document.querySelector('#dashboard-table tbody');
+    tbody.innerHTML = '';
+    Object.keys(stats.parSujet).sort().forEach(function (slug) {
+      var s = stats.parSujet[slug];
+      var tr = document.createElement('tr');
+      [slug, s.cartes, s.maitrisees, s.aRevoir].forEach(function (v) {
+        var td = document.createElement('td');
+        td.textContent = String(v);
+        tr.appendChild(td);
+      });
+      tbody.appendChild(tr);
+    });
+    var ct = document.querySelector('#courbe-table tbody');
+    ct.innerHTML = '';
+    stats.courbe.forEach(function (w) {
+      var tr = document.createElement('tr');
+      [w.semaine, w.reponses, w.tauxBonnes + ' %'].forEach(function (v) {
+        var td = document.createElement('td');
+        td.textContent = String(v);
+        tr.appendChild(td);
+      });
+      ct.appendChild(tr);
+    });
+    drawCourbe(stats.courbe);
+  }
+
+  function drawCourbe(courbe) {
+    var canvas = document.getElementById('courbe-canvas');
+    var ctx = canvas.getContext('2d');
+    var w = canvas.width, h = canvas.height;
+    ctx.clearRect(0, 0, w, h);
+    if (!courbe.length) return;
+    var maxR = Math.max(1, Math.max.apply(null, courbe.map(function (x) { return x.reponses; })));
+    var marge = 30, pw = w - 2 * marge, ph = h - 2 * marge;
+    ctx.strokeStyle = '#2563eb';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    courbe.forEach(function (pt, i) {
+      var x = marge + (courbe.length === 1 ? pw / 2 : (i / (courbe.length - 1)) * pw);
+      var y = h - marge - (pt.reponses / maxR) * ph;
+      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    });
+    ctx.stroke();
+    ctx.fillStyle = '#1f2933';
+    ctx.font = '11px sans-serif';
+    courbe.forEach(function (pt, i) {
+      var x = marge + (courbe.length === 1 ? pw / 2 : (i / (courbe.length - 1)) * pw);
+      ctx.fillText(pt.semaine, x - 18, h - 8);
+      ctx.fillText(String(pt.reponses), x - 4, h - marge - (pt.reponses / maxR) * ph - 6);
+    });
+  }
+
+  window.addEventListener('resize', function () {
+    var stats = window.FlashcardsCore.computeStats(cards, journal, Date.now(), 21);
+    drawCourbe(stats.courbe);
+  });
+
   renderCards();
+  renderDashboard();
 })();
 </script>
 </body>

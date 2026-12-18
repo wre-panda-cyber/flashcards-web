@@ -267,6 +267,48 @@
     storage.setItem(JOURNAL_KEY, JSON.stringify(journal || []));
   }
 
+  /*
+   * Statistiques de progression (pures, testables).
+   * - maitrisee : intervalle >= seuilMaitrise (défaut 21 jours)
+   * - aRevoir   : due <= now
+   * - courbe hebdomadaire (semaine ISO) : réponses et taux de bonnes réponses (note >= 3)
+   */
+  function computeStats(cards, journal, now, seuilMaitrise) {
+    var seuil = seuilMaitrise || 21;
+    var parSujet = {};
+    (cards || []).forEach(function (c) {
+      var slug = c.sujet || 'import';
+      if (!parSujet[slug]) parSujet[slug] = { cartes: 0, maitrisees: 0, aRevoir: 0 };
+      parSujet[slug].cartes++;
+      if (c.interval >= seuil) parSujet[slug].maitrisees++;
+      if (c.due <= now) parSujet[slug].aRevoir++;
+    });
+    var semaines = {};
+    (journal || []).forEach(function (ev) {
+      if (ev.note === undefined || !ev.date) return;
+      var cle = semaineISO(new Date(ev.date));
+      if (!semaines[cle]) semaines[cle] = { reponses: 0, bonnes: 0 };
+      semaines[cle].reponses++;
+      if (ev.note >= 3) semaines[cle].bonnes++;
+    });
+    var courbe = Object.keys(semaines).sort().map(function (cle) {
+      var s = semaines[cle];
+      return { semaine: cle, reponses: s.reponses, tauxBonnes: s.reponses ? Math.round((s.bonnes / s.reponses) * 100) : 0 };
+    });
+    return { parSujet: parSujet, courbe: courbe, total: (journal || []).length };
+  }
+
+  // Label de semaine ISO : AAAA-Www (ex. 2026-W51)
+  function semaineISO(d) {
+    var date = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
+    var jour = date.getUTCDay() || 7;
+    date.setUTCDate(date.getUTCDate() + 4 - jour);
+    var annee = date.getUTCFullYear();
+    var num = Math.ceil(((date - new Date(Date.UTC(annee, 0, 1))) / 86400000 + 1) / 7);
+    return annee + '-W' + (num < 10 ? '0' + num : num);
+  }
+
   return { parseText, schedule, dueDate, toCsv, validateDeck, addCardToDeck, splitSession,
-    JOURNAL_KEY, JOURNAL_LIMIT, makeEvent, appendEvent, loadJournal, saveJournal };
+    JOURNAL_KEY, JOURNAL_LIMIT, makeEvent, appendEvent, loadJournal, saveJournal,
+    computeStats, semaineISO };
 });
