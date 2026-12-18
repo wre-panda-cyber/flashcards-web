@@ -201,6 +201,45 @@
       <button id="btn-stop-study">Terminer la session</button>
     </div>
   </section>
+  <details id="reset-section">
+    <summary><strong>🗑 Réinitialisation</strong> — actions irréversibles, jamais automatiques</summary>
+    <p class="muted">Les cartes des fichiers <code>data/*.js</code> ne sont jamais effacées : seul l'état de révision (intervalles, prochaines dates) et/ou le journal le sont.</p>
+
+    <div class="reset-bloc" data-niveau="journal">
+      <h3>1. Réinitialiser le journal seul</h3>
+      <p class="muted">Efface les événements de révision, garde l'état des cartes.</p>
+      <p class="muted" data-count></p>
+      <label><input type="checkbox" class="reset-check"> J'ai conscience que cette action est irréversible</label>
+      <div class="toolbar">
+        <button class="reset-btn" disabled>Réinitialiser</button>
+        <button class="reset-export-btn">Exporter puis réinitialiser</button>
+      </div>
+    </div>
+
+    <div class="reset-bloc" data-niveau="sujet">
+      <h3>2. Réinitialiser la progression d'un sujet</h3>
+      <p class="muted">Remet à zéro l'état des cartes de ce sujet et efface ses événements. Les autres sujets ne sont pas touchés.</p>
+      <select class="reset-sujet"><option value="">— Choisir un sujet…</option></select>
+      <p class="muted" data-count></p>
+      <label><input type="checkbox" class="reset-check"> J'ai conscience que cette action est irréversible</label>
+      <div class="toolbar">
+        <button class="reset-btn" disabled>Réinitialiser</button>
+        <button class="reset-export-btn">Exporter puis réinitialiser</button>
+      </div>
+    </div>
+
+    <div class="reset-bloc" data-niveau="tout">
+      <h3>3. Tout réinitialiser</h3>
+      <p class="muted">Journal, état de toutes les cartes et réglages locaux. Les fichiers data/*.js restent intacts.</p>
+      <p class="muted" data-count></p>
+      <label><input type="checkbox" class="reset-check"> J'ai conscience que cette action est irréversible</label>
+      <div class="toolbar">
+        <button class="reset-btn" disabled>Réinitialiser</button>
+        <button class="reset-export-btn">Exporter puis réinitialiser</button>
+      </div>
+    </div>
+    <p class="muted hidden" id="reset-msg" role="status"></p>
+  </details>
 </main>
 <script src="flashcards-core.js"></script>
 <script>
@@ -641,6 +680,96 @@
     reader.readAsText(file);
     ev.target.value = '';
   });
+
+  /* --- Réinitialisation (3 niveaux, confirmation en deux étapes) --- */
+  function remplirSelectSujets() {
+    var sel = document.querySelector('.reset-bloc[data-niveau="sujet"] .reset-sujet');
+    Object.keys(TOPICS).forEach(function (slug) {
+      var o = document.createElement('option');
+      o.value = slug;
+      o.textContent = TOPICS[slug];
+      sel.appendChild(o);
+    });
+  }
+
+  function majCompteursReset() {
+    document.querySelectorAll('.reset-bloc').forEach(function (bloc) {
+      var niveau = bloc.dataset.niveau;
+      var msg = bloc.querySelector('[data-count]');
+      if (niveau === 'journal') {
+        msg.textContent = journal.length + ' événement(s) seront effacés ; l\'état de ' + cards.length + ' carte(s) est conservé.';
+      } else if (niveau === 'sujet') {
+        var slug = bloc.querySelector('.reset-sujet').value;
+        var n = cards.filter(function (c) { return c.sujet === slug; }).length;
+        var e = journal.filter(function (ev) { return ev.sujet === slug; }).length;
+        msg.textContent = slug ? (n + ' carte(s) et ' + e + ' événement(s) du sujet « ' + TOPICS[slug] + ' » seront effacés.') : 'Choisissez un sujet.';
+      } else {
+        msg.textContent = journal.length + ' événements et ' + cards.length + ' cartes (état de révision) seront effacés, ainsi que les réglages locaux.';
+      }
+    });
+  }
+
+  function resetMsg(texte) {
+    var m = document.getElementById('reset-msg');
+    m.textContent = texte;
+    m.classList.remove('hidden');
+  }
+
+  function faireReset(niveau, slug) {
+    if (niveau === 'journal') {
+      var r = window.FlashcardsCore.appendEvent([], window.FlashcardsCore.makeResetEvent('journal', Date.now()));
+      journal = r.journal;
+      saveJournalSafe();
+      resetMsg('Journal réinitialisé (événement « reset » conservé). L\'état des cartes est intact.');
+    } else if (niveau === 'sujet') {
+      cards = window.FlashcardsCore.resetCardsState(cards, slug, Date.now());
+      journal = journal.filter(function (ev) { return ev.sujet !== slug; });
+      journal = window.FlashcardsCore.appendEvent(journal, window.FlashcardsCore.makeResetEvent('sujet:' + slug, Date.now())).journal;
+      save();
+      saveJournalSafe();
+      resetMsg('Sujet « ' + (TOPICS[slug] || slug) + ' » réinitialisé. Les autres sujets sont intacts.');
+    } else {
+      cards = window.FlashcardsCore.resetCardsState(cards, null, Date.now());
+      journal = [];
+      save();
+      saveJournalSafe();
+      try { window.localStorage.removeItem(NEW_LIMIT_KEY); } catch (e) {}
+      resetMsg('Réinitialisation totale effectuée. Le journal est vide ; les fichiers data/*.js sont intacts.');
+    }
+    renderCards();
+    renderDashboard();
+    majCompteursReset();
+  }
+
+  document.querySelectorAll('.reset-bloc').forEach(function (bloc) {
+    var niveau = bloc.dataset.niveau;
+    var check = bloc.querySelector('.reset-check');
+    var btn = bloc.querySelector('.reset-btn');
+    var btnExport = bloc.querySelector('.reset-export-btn');
+    check.addEventListener('change', function () {
+      btn.disabled = !check.checked; // désactivé tant que la case n'est pas cochée
+    });
+    btn.addEventListener('click', function () {
+      if (btn.disabled) return;
+      var slug = niveau === 'sujet' ? bloc.querySelector('.reset-sujet').value : null;
+      if (niveau === 'sujet' && !slug) { resetMsg('Choisissez un sujet.'); return; }
+      faireReset(niveau, slug);
+      check.checked = false;
+      btn.disabled = true;
+    });
+    btnExport.addEventListener('click', function () {
+      // L'export précède TOUJOURS l'effacement.
+      downloadBlob('flashcards-sauvegarde-avant-reset.json', window.FlashcardsCore.exportStateJson(cards, journal), 'application/json;charset=utf-8');
+      var slug = niveau === 'sujet' ? bloc.querySelector('.reset-sujet').value : null;
+      if (niveau === 'sujet' && !slug) { resetMsg('Choisissez un sujet avant de réinitialiser.'); return; }
+      faireReset(niveau, slug);
+      check.checked = false;
+      btn.disabled = true;
+    });
+  });
+
+  remplirSelectSujets();
+  majCompteursReset();
 
   renderCards();
   renderDashboard();

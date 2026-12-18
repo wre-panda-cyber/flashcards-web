@@ -361,7 +361,42 @@
     return { ok: true, data: { cartes: obj.cartes, journal: obj.journal } };
   }
 
+  /*
+   * Réinitialisation (jamais automatique, toujours volontaire).
+   * - resetCardsState(cards, slug|null) : remet à zéro l'état de révision
+   *   (ease 2.5, interval 0, reps 0, due = now) des cartes du sujet (ou de
+   *   toutes si slug est null). Les cartes de data/*.js ne sont jamais effacées.
+   * - makeResetEvent(niveau, now) : événement « reset » pour le journal.
+   */
+  function resetCardsState(cards, slug, now) {
+    var t = now || Date.now();
+    return (cards || []).map(function (c) {
+      if (slug && c.sujet !== slug) return c;
+      var copie = {};
+      for (var k in c) { if (Object.prototype.hasOwnProperty.call(c, k)) copie[k] = c[k]; }
+      copie.ease = 2.5;
+      copie.interval = 0;
+      copie.reps = 0;
+      copie.due = t;
+      return copie;
+    });
+  }
+
+  function makeResetEvent(niveau, now) {
+    return {
+      date: new Date(now || Date.now()).toISOString(),
+      sujet: '',
+      carte: '',
+      note: -1,
+      intervalle_avant: 0,
+      intervalle_apres: 0,
+      duree_secondes: 0,
+      reset: niveau
+    };
+  }
+
   return { parseText, schedule, dueDate, toCsv, validateDeck, addCardToDeck, splitSession,
     JOURNAL_KEY, JOURNAL_LIMIT, makeEvent, appendEvent, loadJournal, saveJournal,
-    computeStats, semaineISO, journalToCsv, exportStateJson, validateImportJson };
+    computeStats, semaineISO, journalToCsv, exportStateJson, validateImportJson,
+    resetCardsState, makeResetEvent };
 });
