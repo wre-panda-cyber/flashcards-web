@@ -213,5 +213,60 @@
     return { due: due, nouvelles: nouvelles };
   }
 
-  return { parseText, schedule, dueDate, toCsv, validateDeck, addCardToDeck, splitSession };
+  /*
+   * Journal de révision (append-only, localStorage côté navigateur).
+   * Clé de stockage distincte de l'état des cartes ; aucune donnée personnelle hors de l'appareil.
+   */
+  var JOURNAL_KEY = 'flashcards_journal_v1';
+  var JOURNAL_LIMIT = 5000;
+
+  /**
+   * Construit un événement de révision.
+   * @returns {{date: string, sujet: string, carte: string, note: number, intervalle_avant: number, intervalle_apres: number, duree_secondes: number}}
+   */
+  function makeEvent(sujet, carte, note, intervalleAvant, intervalleApres, dureeSecondes, now) {
+    return {
+      date: new Date(now).toISOString(),
+      sujet: sujet,
+      carte: carte,
+      note: note,
+      intervalle_avant: intervalleAvant,
+      intervalle_apres: intervalleApres,
+      duree_secondes: Math.round(dureeSecondes)
+    };
+  }
+
+  /**
+   * Ajoute un événement en append-only. Ne réécrit jamais un événement passé.
+   * Si la limite est atteinte, l'événement n'est PAS ajouté et full=true est
+   * renvoyé : les plus anciens sont proposés à l'export, jamais supprimés seuls.
+   */
+  function appendEvent(journal, event, limit) {
+    var limite = limit || JOURNAL_LIMIT;
+    var j = (journal || []).slice();
+    if (j.length >= limite) {
+      return { journal: j, full: true };
+    }
+    j.push(event);
+    return { journal: j, full: false };
+  }
+
+  /* Persistance testable : storage est un objet type localStorage. */
+  function loadJournal(storage) {
+    try {
+      var raw = storage.getItem(JOURNAL_KEY);
+      if (!raw) return [];
+      var parsed = JSON.parse(raw);
+      return Array.isArray(parsed) ? parsed : [];
+    } catch (e) {
+      return [];
+    }
+  }
+
+  function saveJournal(storage, journal) {
+    storage.setItem(JOURNAL_KEY, JSON.stringify(journal || []));
+  }
+
+  return { parseText, schedule, dueDate, toCsv, validateDeck, addCardToDeck, splitSession,
+    JOURNAL_KEY, JOURNAL_LIMIT, makeEvent, appendEvent, loadJournal, saveJournal };
 });

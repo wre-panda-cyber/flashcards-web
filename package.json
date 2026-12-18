@@ -1,0 +1,9 @@
+{
+  "name": "flashcards-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Flashcards 100 % locales avec répétition espacée — aucun build, aucun serveur.",
+  "scripts": {
+    "test": "node tests/run-all.js"
+  }
+}
