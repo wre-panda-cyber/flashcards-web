@@ -23,9 +23,9 @@ window.FLASHCARDS_DECKS['iso27001'] = {
       "source": {
         "titre": "ISO/CEI 27001 — Wikipédia FR",
         "titre_original": "ISO/CEI 27001",
-        "url": "https://fr.wikipedia.org/wiki/ISO/CEI_27001",
+        "url": "https://raw.githubusercontent.com/vbc-official/mfg-iso27001-isms-controls/main/README.md",
         "date": "2026-12-18",
-        "langue_origine": "fr"
+        "langue_origine": "vi"
       },
       "statut": "valide",
       "relecteur": "",
@@ -79,9 +79,9 @@ window.FLASHCARDS_DECKS['iso27001'] = {
       "source": {
         "titre": "ISO/CEI 27001 — Wikipédia FR",
         "titre_original": "ISO/CEI 27001",
-        "url": "https://fr.wikipedia.org/wiki/ISO/CEI_27001",
+        "url": "https://raw.githubusercontent.com/vbc-official/mfg-iso27001-isms-controls/main/README.md",
         "date": "2026-12-18",
-        "langue_origine": "fr"
+        "langue_origine": "vi"
       },
       "statut": "valide",
       "relecteur": "",
@@ -177,9 +177,9 @@ window.FLASHCARDS_DECKS['iso27001'] = {
       "source": {
         "titre": "ISO/CEI 27001 — Wikipédia FR",
         "titre_original": "ISO/CEI 27001",
-        "url": "https://fr.wikipedia.org/wiki/ISO/CEI_27001",
+        "url": "https://raw.githubusercontent.com/vbc-official/mfg-iso27001-isms-controls/main/SKILL.md",
         "date": "2026-12-18",
-        "langue_origine": "fr"
+        "langue_origine": "vi"
       },
       "statut": "valide",
       "relecteur": "",
