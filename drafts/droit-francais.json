@@ -2,10 +2,10 @@
   "sujet": "Droit français",
   "brouillons": [
     {
-      "titre": "Site en cours de maintenance | Justice.fr",
-      "url": "https://www.justice.gouv.fr/",
+      "titre": "Accueil | Service Public",
+      "url": "https://www.service-public.fr/",
       "date_recuperation": "2026-12-18",
-      "extrait": "Site en cours de maintenance | Justice.fr En cours de maintenance -->",
+      "extrait": "Accueil | Service Public Contenu Menu Recherche Pied de page République Française Ouvrir la recherche Menu Se connecter Accéder au site pour les entreprises Fermer Recherche Rechercher sur le site Fermer Accueil Actualité de vos droits et démarches Fiches pratiques par événement de vie Je déménage J…",
       "http": 200,
       "statut": "a-relire"
     },
@@ -14,6 +14,14 @@
       "url": "https://www.cnil.fr/fr",
       "date_recuperation": "2026-12-18",
       "extrait": "Particulier | CNIL Aller au contenu principal Menu de navigation Rechercher Particuliers Professionnels Presse Fr En Gestionnaire de cookies Particuliers Professionnels Presse Mon quotidien Ma sécurité numérique Sites web et réseaux sociaux Téléphones et applications Objets connectés Enfants et ados…",
+      "http": 200,
+      "statut": "a-relire"
+    },
+    {
+      "titre": "Site en cours de maintenance | Justice.fr",
+      "url": "https://www.justice.gouv.fr/",
+      "date_recuperation": "2026-12-18",
+      "extrait": "Site en cours de maintenance | Justice.fr En cours de maintenance -->",
       "http": 200,
       "statut": "a-relire"
     },

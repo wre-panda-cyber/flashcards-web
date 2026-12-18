@@ -8,6 +8,22 @@
       "extrait": "Accueil | SGDSN Accéder au contenu PREMIER MINISTRE Menu principal SGDSN Secrétariat général de la défense et de la sécurité nationale Fermer Notre organisation Fermer Notre organisation Voir toute la rubrique Découvrir le SGDSN Un service au coeur de l'exécutif Textes concernant le SGDSN Circulaire…",
       "http": 200,
       "statut": "a-relire"
+    },
+    {
+      "titre": "Home | Office of Foreign Assets Control",
+      "url": "https://ofac.treasury.gov/",
+      "date_recuperation": "2026-12-18",
+      "extrait": "Home | Office of Foreign Assets Control Skip to main content An official website of the United States government Here’s how you know Here’s how you know The .gov means it’s official. Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a fe…",
+      "http": 200,
+      "statut": "a-relire"
+    },
+    {
+      "titre": "Home | Office of Foreign Assets Control",
+      "url": "https://home.treasury.gov/policy-issues/financial-sanctions",
+      "date_recuperation": "2026-12-18",
+      "extrait": "Home | Office of Foreign Assets Control Skip to main content An official website of the United States government Here’s how you know Here’s how you know The .gov means it’s official. Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a fe…",
+      "http": 200,
+      "statut": "a-relire"
     }
   ]
 }

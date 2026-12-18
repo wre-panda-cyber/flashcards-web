@@ -1,0 +1,61 @@
+{
+  "sujet": "europe",
+  "brouillons": [
+    {
+      "titre": "https://eur-lex.europa.eu/eli/treaty/teu/oj",
+      "url": "https://eur-lex.europa.eu/eli/treaty/teu/oj",
+      "date_recuperation": "2026-12-18",
+      "extrait": "(aucun extrait disponible — consulter la source)",
+      "http": 202,
+      "statut": "a-relire"
+    },
+    {
+      "titre": "https://eur-lex.europa.eu/eli/treaty/tfeu/oj",
+      "url": "https://eur-lex.europa.eu/eli/treaty/tfeu/oj",
+      "date_recuperation": "2026-12-18",
+      "extrait": "(aucun extrait disponible — consulter la source)",
+      "http": 202,
+      "statut": "a-relire"
+    },
+    {
+      "titre": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+      "date_recuperation": "2026-12-18",
+      "extrait": "(aucun extrait disponible — consulter la source)",
+      "http": 202,
+      "statut": "a-relire"
+    },
+    {
+      "titre": "https://eur-lex.europa.eu/eli/reg/2019/881/oj",
+      "url": "https://eur-lex.europa.eu/eli/reg/2019/881/oj",
+      "date_recuperation": "2026-12-18",
+      "extrait": "(aucun extrait disponible — consulter la source)",
+      "http": 202,
+      "statut": "a-relire"
+    },
+    {
+      "titre": "https://eur-lex.europa.eu/eli/reg/2024/2690/oj",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/2690/oj",
+      "date_recuperation": "2026-12-18",
+      "extrait": "(aucun extrait disponible — consulter la source)",
+      "http": 202,
+      "statut": "a-relire"
+    },
+    {
+      "titre": "ECHR - Homepage of the European Court of Human Rights - ECHR - ECHR / CEDH",
+      "url": "https://www.echr.coe.int/",
+      "date_recuperation": "2026-12-18",
+      "extrait": "ECHR - Homepage of the European Court of Human Rights - ECHR - ECHR / CEDH Skip to Main Content ECHR ECHR-KS | HUDOC | Council of Europe Council of Europe | ECHR-KS | HUDOC english français Home The Court General presentation Presidency of the Court Former President O’Leary Annual reports Dialogue b…",
+      "http": 200,
+      "statut": "a-relire"
+    },
+    {
+      "titre": "Home | ENISA",
+      "url": "https://www.enisa.europa.eu/",
+      "date_recuperation": "2026-12-18",
+      "extrait": "Home | ENISA ENISA, European Union Agency for Cybersecurity Go to the main content Topics Topics Learn more about the topics Access For National / EU authorities Cyber Threats EU incident response and cyber crisis management Market Product Security and Certification Risk Management Skills and compet…",
+      "http": 200,
+      "statut": "a-relire"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+# Glossaire de traduction — référence de cohérence pour les cartes en français.
+# Mis à jour à chaque sujet. Format : terme original, langue, équivalent français retenu, source de l'équivalent.
+glossaire:
+  - terme_original: "security control"
+    langue: en
+    equivalent_fr: "mesure de sécurité"
+    source_equivalent: "ISO/CEI 27002:2022, version française officielle (traduction ISO)"
+  - terme_original: "statement of applicability"
+    langue: en
+    equivalent_fr: "déclaration d'applicabilité"
+    source_equivalent: "ISO/CEI 27001:2022, version française officielle"
+  - terme_original: "risk assessment"
+    langue: en
+    equivalent_fr: "appréciation des risques"
+    source_equivalent: "ISO/CEI 27005, version française officielle"
+  - terme_original: "notification deadline"
+    langue: en
+    equivalent_fr: "délai de notification"
+    source_equivalent: "traduction EUR-Lex du règlement RGPD en français"
+  - terme_original: "incident"
+    langue: en
+    equivalent_fr: "incident de sécurité"
+    source_equivalent: "règlement (UE) 2022/2555 (NIS2), version française EUR-Lex"
+  - terme_original: "supply chain"
+    langue: en
+    equivalent_fr: "chaîne d'approvisionnement"
+    source_equivalent: "directive (UE) 2022/2555, art. 21, version française EUR-Lex"
+  - terme_original: "Plan-Do-Check-Act"
+    langue: en
+    equivalent_fr: "cycle PDCA (planifier, faire, vérifier, agir)"
+    source_equivalent: "ISO/CEI 27001:2022, clause 10, version française officielle"
+  - terme_original: "Form 8-K"
+    langue: en
+    equivalent_fr: "Form 8-K (formulaire SEC conservé en l'état)"
+    source_equivalent: "17 CFR 229.105 (règlement SEC, anglais uniquement)"
+  - terme_original: "Cyber Resilience Act"
+    langue: en
+    equivalent_fr: "Cyber Resilience Act (titre officiel conservé)"
+    source_equivalent: "règlement (UE) 2024/2690, titre identique dans toutes les versions linguistiques"
+  - terme_original: "due diligence"
+    langue: en
+    equivalent_fr: "diligence raisonnable"
+    source_equivalent: "usage juridique français consacré"
+  - terme_original: "hard power / soft power"
+    langue: en
+    equivalent_fr: "puissance coercitive / puissance d'influence (hard power / soft power conservés entre parenthèses)"
+    source_equivalent: "Joseph Nye, « Soft Power » (1990) ; usage académique français"
