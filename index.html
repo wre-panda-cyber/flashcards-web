@@ -139,6 +139,11 @@
 
   <section id="study-section" class="hidden">
     <h2>3. Session de révision</h2>
+    <p class="muted">
+      Nouvelles cartes par session :
+      <input type="number" id="new-limit" min="0" max="100" value="10" style="width:4.5rem">
+      (les cartes dues passent d'abord, puis les nouvelles)
+    </p>
     <p class="muted" id="study-progress"></p>
     <div id="study-card" class="card hidden">
       <p class="q" id="study-question"></p>
@@ -219,8 +224,11 @@
     btnStopStudy: document.getElementById('btn-stop-study'),
     topicSelect: document.getElementById('topic-select'),
     topicMsg: document.getElementById('topic-msg'),
-    noSourceMsg: document.getElementById('no-source-msg')
+    noSourceMsg: document.getElementById('no-source-msg'),
+    newLimit: document.getElementById('new-limit')
   };
+  els.newLimit.value = localStorage.getItem('flashcards-web.newLimit') || '10';
+  els.newLimit.addEventListener('change', function () { newLimit(); });
 
   // Charge un jeu de cartes via une balise <script> (pas de fetch : fonctionne hors serveur).
   els.topicSelect.addEventListener('change', function () {
@@ -288,15 +296,18 @@
   /* --- Session de révision (répétition espacée, SM-2 simplifié) --- */
   var queue = [];
   var current = null;
+  var NEW_LIMIT_KEY = 'flashcards-web.newLimit';
 
-  function dueCards() {
-    var now = Date.now();
-    return cards.filter(function (c) { return c.due <= now; })
-      .sort(function (a, b) { return a.due - b.due; });
+  function newLimit() {
+    var v = parseInt(els.newLimit.value, 10);
+    if (isNaN(v) || v < 0) v = 10;
+    localStorage.setItem(NEW_LIMIT_KEY, String(v));
+    return v;
   }
 
   function startStudy() {
-    queue = dueCards();
+    var parts = window.FlashcardsCore.splitSession(cards, Date.now(), newLimit());
+    queue = parts.due.concat(parts.nouvelles); // cartes dues d'abord, puis nouvelles
     if (queue.length === 0) {
       window.alert('Aucune carte à réviser pour le moment. Revenez plus tard !');
       return;
@@ -314,7 +325,9 @@
       renderCards();
       return;
     }
-    els.studyProgress.textContent = 'Carte ' + (dueCards().length + 1) + ' — restantes dans la session : ' + (queue.length + 1);
+    var estNouvelle = current.reps === 0 && current.interval === 0;
+    els.studyProgress.textContent = (estNouvelle ? '🆕 Nouvelle carte — ' : 'Carte due — ')
+      + 'restantes dans la session : ' + (queue.length + 1);
     els.studyQuestion.textContent = current.question;
     els.studyAnswer.textContent = current.answer;
     els.studyAnswer.classList.add('hidden');
