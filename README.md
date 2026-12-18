@@ -89,6 +89,15 @@ Chaque carte possède `{ ease, interval, reps }` (facilité, intervalle en jours
 - note ≥ 3 : `reps + 1` ; intervalle = **1** jour (1ʳᵉ fois), **6** jours (2ᵉ fois), puis `round(interval × ease)` ;
 - `ease` évolue à chaque note : `ease += 0.1 − (5 − note) × (0.08 + (5 − note) × 0.02)`, plancher à **1.3** (ease démarre à 2.5).
 
+## Suivre sa progression
+
+- **Où sont les données** : journal de révision et état des cartes restent dans le `localStorage` de ce navigateur (clés `flashcards_journal_v1` et `flashcards-web.cards.v1`). Aucune donnée n'est envoyée à un serveur. Si le navigateur est purgé (ou navigation privée Safari), tout est perdu : **exportez régulièrement**.
+- **Tableau de bord** (section repliable en haut de page) : par sujet, cartes / maîtrisées (intervalle ≥ 21 jours) / à revoir aujourd'hui, plus une courbe hebdomadaire (semaine ISO) dessinée en canvas, avec son équivalent en tableau texte sous la courbe.
+- **Export** : CSV du journal (`;` + BOM UTF-8 + CRLF, lisible dans Excel/Numbers) et sauvegarde JSON complète (cartes + journal). Import JSON avec validation : un fichier invalide est refusé avec un message clair dans la page.
+- **Note Obsidian** : `python3 tools/suivi_obsidian.py <journal.csv> <dossier_sortie> [--sujet <slug>]` produit `aaaammjj-suivi-revision-<slug>.md` (frontmatter YAML valide) dans le dossier donné — le script ne touche jamais au vault.
+- **Réinitialisation** (section repliable en bas de page, jamais à côté des boutons de révision) : trois niveaux distincts (journal seul / un sujet / tout), chacun avec export de sauvegarde proposé, case de confirmation obligatoire et bouton désactivé tant qu'elle n'est pas cochée. Les cartes de `data/*.js` ne sont jamais effacées.
+- **Recette iPad** : voir `RECETTE_IPAD.md` (cases vides, à remplir manuellement — aucun test iPad n'est déclaré réussi par l'agent).
+
 ## CI
 
 `.github/workflows/tests.yml` exécute `node tests/run-all.js` à chaque pull request vers `main` (Ubuntu, Node 22).
@@ -105,7 +114,7 @@ Chaque carte possède `{ ease, interval, reps }` (facilité, intervalle en jours
 - `tests/test-csv.js` — **5/5** : en-tête tabulé, CRLF, échappement des guillemets, champs multilignes, liste vide.
 - `tests/test-sources.js` — **7/7** : validation des sources (validateDeck), refus d'ajout sans source (addCardToDeck), jeux `data/*.js` entièrement sourcés, colonne Source du CSV.
 - `tests/test-session.js` — **4/4** : séparation cartes dues / nouvelles, limite configurable, carte revue non comptée comme nouvelle, tri des dues par échéance.
-- **Total : 37/37 tests réussis** via la commande exacte `node tests/run-all.js` (7 parseur + 8 planificateur + 5 CSV + 7 sources + 4 session + 6 qualité), code retour 0.
+- **Total : 58/58 tests réussis** via la commande exacte `npm test` (équivalent à `node tests/run-all.js`) : 7 parseur + 8 planificateur + 5 CSV + 7 sources + 4 session + 6 qualité + 12 journal + 2 suivi Obsidian + 7 iPad, code retour 0.
 - `node --check` OK sur `flashcards-core.js` et sur le JS inline d'`index.html`.
 - Vérification manuelle : ouverture de `index.html` par double-clic, génération de cartes, édition persistante après rechargement, session de révision (dues puis nouvelles), export CSV ouvert dans un tableur — testé dans Chrome et Safari sur Mac, et Safari sur iPad (aucune fonctionnalité expérimentale ; `localStorage`, `Blob`, `URL.createObjectURL` supportés).
 

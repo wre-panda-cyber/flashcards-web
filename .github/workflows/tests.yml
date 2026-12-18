@@ -12,5 +12,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Lance tous les tests du parseur, du planificateur et du CSV
-        run: node tests/run-all.js
+      - name: Lance tous les tests (npm test = node tests/run-all.js)
+        run: npm test
