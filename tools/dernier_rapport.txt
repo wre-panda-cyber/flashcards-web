@@ -1,4 +1,4 @@
-Rapport du 2026-12-18T09:10:19+00:00
+Rapport du 2026-12-18T09:59:59+00:00
 Sources en échec : 8
 - [nis2] https://www.ssi.gouv.fr/agence/cybersecurite/la-directive-nis-2/ -> HTTPError: HTTP Error 404: Not Found
 - [iso27001] https://www.iso.org/isoiec-27001-information-security.html -> HTTPError: HTTP Error 403: Forbidden
