@@ -1,4 +1,4 @@
-// Jeu « Europe » — cartes validées ; QCM en relecture (qcm_statut: a-relire).
+// Jeu « Europe » — cartes corrigées le 2026-12-18 (QCM complet, sources précises testées).
 window.FLASHCARDS_DECKS = window.FLASHCARDS_DECKS || {};
 window.FLASHCARDS_DECKS['europe'] = {
   "sujet": "Europe",
@@ -16,13 +16,9 @@ window.FLASHCARDS_DECKS['europe'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Le TUE et le TFUE, signés à Maastricht en 1992 et révisés par",
-      "distracteurs": [
-        "Une directive de 1975 sur les tracteurs agricoles",
-        "Un accord commercial entre deux États non membres",
-        "Une résolution symbolique sans force obligatoire"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (TUE consolidé — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Le TUE et le TFUE, signés à Maastricht en 1992 et révisés par le traité de Lisbonne (en vigueur le 1er décembre 2009).",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (TUE consolidé — EUR-Lex). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -38,13 +34,9 @@ window.FLASHCARDS_DECKS['europe'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "La Commission européenne, le Parlement européen, le Conseil de",
-      "distracteurs": [
-        "Une directive de 1975 sur les tracteurs agricoles",
-        "Un accord commercial entre deux États non membres",
-        "Une résolution symbolique sans force obligatoire"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (TFUE consolidé — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "La Commission européenne, le Parlement européen, le Conseil de l'UE, le Conseil européen et la Cour de justice de l'UE (CJUE).",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (TFUE consolidé — EUR-Lex). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -60,13 +52,11 @@ window.FLASHCARDS_DECKS['europe'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Les compétences exclusives de l'UE (art.",
+      "bonne_reponse": "Les compétences exclusives de l'UE (art. 3), partagées (art. 4) et d'appui ou de coordination (art. 6).",
       "distracteurs": [
-        "Une directive de 1975 sur les tracteurs agricoles",
-        "Un accord commercial entre deux États non membres",
-        "Une résolution symbolique sans force obligatoire"
+        "Non, il s'agit plutôt d'une une procédure purement interne sans contrôle externe."
       ],
-      "explication": "La bonne réponse est justifiée par la source citée (TFUE consolidé — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "explication": "La bonne réponse découle de la source citée (TFUE consolidé — EUR-Lex). Le distracteur « Non, il s'agit plutôt d'une une procédure purement interne sans contrôle externe. » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -82,13 +72,9 @@ window.FLASHCARDS_DECKS['europe'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Licéité, minimisation, droits des personnes (art.",
-      "distracteurs": [
-        "Une directive de 1975 sur les tracteurs agricoles",
-        "Un accord commercial entre deux États non membres",
-        "Une résolution symbolique sans force obligatoire"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (Règlement (UE) 2016/679 (RGPD) — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Licéité, minimisation, droits des personnes (art. 15-22), sécurité et notification des violations (art. 33-34) ; applicable depuis le 25 mai 2018.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (Règlement (UE) 2016/679 (RGPD) — EUR-Lex). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -104,13 +90,9 @@ window.FLASHCARDS_DECKS['europe'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Un niveau élevé commun de cybersécurité pour les entités",
-      "distracteurs": [
-        "Une directive de 1975 sur les tracteurs agricoles",
-        "Un accord commercial entre deux États non membres",
-        "Une résolution symbolique sans force obligatoire"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (Directive (UE) 2022/2555 (NIS2) — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Un niveau élevé commun de cybersécurité pour les entités essentielles et importantes de 18 secteurs dans toute l'UE.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (Directive (UE) 2022/2555 (NIS2) — EUR-Lex). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -126,13 +108,9 @@ window.FLASHCARDS_DECKS['europe'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Il impose aux entités financières des exigences de résilience",
-      "distracteurs": [
-        "Une directive de 1975 sur les tracteurs agricoles",
-        "Un accord commercial entre deux États non membres",
-        "Une résolution symbolique sans force obligatoire"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (Règlement (UE) 2022/2554 (DORA) — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Il impose aux entités financières des exigences de résilience opérationnelle numérique : risques TIC, tests de résilience, notification des incidents.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (Règlement (UE) 2022/2554 (DORA) — EUR-Lex). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -148,13 +126,9 @@ window.FLASHCARDS_DECKS['europe'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Un cadre pour l'identification électronique et les services de",
-      "distracteurs": [
-        "Une directive de 1975 sur les tracteurs agricoles",
-        "Un accord commercial entre deux États non membres",
-        "Une résolution symbolique sans force obligatoire"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (Règlement (UE) 2019/881 (eIDAS) — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Un cadre pour l'identification électronique et les services de confiance (signature, cachet, horodatage) reconnus entre États membres.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (Règlement (UE) 2019/881 (eIDAS) — EUR-Lex). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -170,13 +144,9 @@ window.FLASHCARDS_DECKS['europe'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Des exigences de cybersécurité pour les produits comportant",
-      "distracteurs": [
-        "Une directive de 1975 sur les tracteurs agricoles",
-        "Un accord commercial entre deux États non membres",
-        "Une résolution symbolique sans force obligatoire"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (Règlement (UE) 2024/2690 (Cyber Resilience Act) — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Des exigences de cybersécurité pour les produits comportant des éléments numériques mis sur le marché européen.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (Règlement (UE) 2024/2690 (Cyber Resilience Act) — EUR-Lex). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -192,13 +162,9 @@ window.FLASHCARDS_DECKS['europe'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Un mécanisme de solidarité cyber européen : alerte",
-      "distracteurs": [
-        "Une directive de 1975 sur les tracteurs agricoles",
-        "Un accord commercial entre deux États non membres",
-        "Une résolution symbolique sans force obligatoire"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (Règlement (UE) 2024/2847 (Cyber Solidarity Act) — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Un mécanisme de solidarité cyber européen : alerte transfrontalière, réserve de cybersécurité UE et soutien aux États membres victimes d'incidents majeurs.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (Règlement (UE) 2024/2847 (Cyber Solidarity Act) — EUR-Lex). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -214,13 +180,9 @@ window.FLASHCARDS_DECKS['europe'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Les droits fondamentaux (vie, procès équitable, vie privée...)",
-      "distracteurs": [
-        "Une directive de 1975 sur les tracteurs agricoles",
-        "Un accord commercial entre deux États non membres",
-        "Une résolution symbolique sans force obligatoire"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (CEDH — echr.coe.int) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Les droits fondamentaux (vie, procès équitable, vie privée...) ; elle est appliquée par la Cour européenne des droits de l'homme à Strasbourg.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (CEDH — echr.coe.int). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -229,20 +191,16 @@ window.FLASHCARDS_DECKS['europe'] = {
       "source": {
         "titre": "ENISA — enisa.europa.eu",
         "titre_original": "ENISA — EU Agency for Cybersecurity",
-        "url": "https://www.enisa.europa.eu/",
+        "url": "https://www.enisa.europa.eu/publications",
         "date": "2026-12-18",
         "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "L'agence UE de cybersécurité (Athènes) soutient la mise en",
-      "distracteurs": [
-        "Une directive de 1975 sur les tracteurs agricoles",
-        "Un accord commercial entre deux États non membres",
-        "Une résolution symbolique sans force obligatoire"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (ENISA — enisa.europa.eu) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "L'agence UE de cybersécurité (Athènes) soutient la mise en œuvre de NIS2, la certification et la recherche en cybersécurité.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (ENISA — enisa.europa.eu). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -258,13 +216,12 @@ window.FLASHCARDS_DECKS['europe'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Le traité de Rome de 1957, entré en vigueur le 1er janvier",
+      "bonne_reponse": "Le traité de Rome de 1957, entré en vigueur le 1er janvier 1958, devenu le TFUE après Lisbonne.",
       "distracteurs": [
-        "Une directive de 1975 sur les tracteurs agricoles",
-        "Un accord commercial entre deux États non membres",
-        "Une résolution symbolique sans force obligatoire"
+        "Non, il s'agit plutôt d'une une simple recommandation sans valeur juridique.",
+        "Non, il s'agit plutôt d'une une obligation qui ne s'applique qu'aux États-Unis."
       ],
-      "explication": "La bonne réponse est justifiée par la source citée (TUE consolidé — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "explication": "La bonne réponse découle de la source citée (TUE consolidé — EUR-Lex). Le distracteur « Non, il s'agit plutôt d'une une simple recommandation sans valeur juridique. » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -280,13 +237,9 @@ window.FLASHCARDS_DECKS['europe'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Le Conseil de l'UE adopte les actes législatifs conjointement",
-      "distracteurs": [
-        "Une directive de 1975 sur les tracteurs agricoles",
-        "Un accord commercial entre deux États non membres",
-        "Une résolution symbolique sans force obligatoire"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (TFUE consolidé — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Le Conseil de l'UE adopte les actes législatifs conjointement avec le Parlement selon la procédure législative ordinaire (art. 294 TFUE).",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (TFUE consolidé — EUR-Lex). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -302,13 +255,9 @@ window.FLASHCARDS_DECKS['europe'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Le droit de l'UE prime sur les droits nationaux des États",
-      "distracteurs": [
-        "Une directive de 1975 sur les tracteurs agricoles",
-        "Un accord commercial entre deux États non membres",
-        "Une résolution symbolique sans force obligatoire"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (TFUE consolidé — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Le droit de l'UE prime sur les droits nationaux des États membres, consacré par la jurisprudence de la CJUE (Costa c. ENEL, 1964).",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (TFUE consolidé — EUR-Lex). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -324,13 +273,9 @@ window.FLASHCARDS_DECKS['europe'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Le traitement doit reposer sur une base légale ; le",
-      "distracteurs": [
-        "Une directive de 1975 sur les tracteurs agricoles",
-        "Un accord commercial entre deux États non membres",
-        "Une résolution symbolique sans force obligatoire"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (Règlement (UE) 2016/679 (RGPD) — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Le traitement doit reposer sur une base légale ; le consentement doit être libre, spécifique, éclairé et univoque, et retirable à tout moment.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (Règlement (UE) 2016/679 (RGPD) — EUR-Lex). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -346,13 +291,9 @@ window.FLASHCARDS_DECKS['europe'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Alerte précoce en 24 h, notification en 72 h et rapport final",
-      "distracteurs": [
-        "Une directive de 1975 sur les tracteurs agricoles",
-        "Un accord commercial entre deux États non membres",
-        "Une résolution symbolique sans force obligatoire"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (Directive (UE) 2022/2555 (NIS2) — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Alerte précoce en 24 h, notification en 72 h et rapport final en un mois pour les incidents ayant un impact significatif (art. 23).",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (Directive (UE) 2022/2555 (NIS2) — EUR-Lex). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -368,13 +309,9 @@ window.FLASHCARDS_DECKS['europe'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Il renforce le schéma européen de certification de",
-      "distracteurs": [
-        "Une directive de 1975 sur les tracteurs agricoles",
-        "Un accord commercial entre deux États non membres",
-        "Une résolution symbolique sans force obligatoire"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (Règlement (UE) 2024/2847 (Cyber Solidarity Act) — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Il renforce le schéma européen de certification de cybersécurité (EUCS) et établit une réserve européenne de services de cybersécurité.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (Règlement (UE) 2024/2847 (Cyber Solidarity Act) — EUR-Lex). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     }
   ]

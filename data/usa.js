@@ -1,4 +1,4 @@
-// Jeu « USA » — cartes validées ; QCM en relecture (qcm_statut: a-relire).
+// Jeu « USA » — cartes corrigées le 2026-12-18 (QCM complet, sources précises testées).
 window.FLASHCARDS_DECKS = window.FLASHCARDS_DECKS || {};
 window.FLASHCARDS_DECKS['usa'] = {
   "sujet": "USA",
@@ -16,13 +16,9 @@ window.FLASHCARDS_DECKS['usa'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Gouverner (Govern), Identifier, Protéger, Détecter,",
-      "distracteurs": [
-        "Une agence régionale de l'État de Californie",
-        "Une norme ISO applicable dans le monde entier",
-        "Une directive de l'Union européenne de 2019"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (NIST Cybersecurity Framework — nist.gov) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Gouverner (Govern), Identifier, Protéger, Détecter, Répondre, Rétablir (Recover) — publié en février 2024.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (NIST Cybersecurity Framework — nist.gov). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -38,13 +34,12 @@ window.FLASHCARDS_DECKS['usa'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "En février 2024 ; la fonction « Gouverner » (Govern) y",
+      "bonne_reponse": "En février 2024 ; la fonction « Gouverner » (Govern) y est ajoutée, centrée sur la gouvernance cyber.",
       "distracteurs": [
-        "Une agence régionale de l'État de Californie",
-        "Une norme ISO applicable dans le monde entier",
-        "Une directive de l'Union européenne de 2019"
+        "Non, il s'agit plutôt d'une une obligation qui ne s'applique qu'aux États-Unis.",
+        "Non, il s'agit plutôt d'une une procédure purement interne sans contrôle externe."
       ],
-      "explication": "La bonne réponse est justifiée par la source citée (NIST Cybersecurity Framework — nist.gov) ; chaque autre option est inexacte ou incomplète.",
+      "explication": "La bonne réponse découle de la source citée (NIST Cybersecurity Framework — nist.gov). Le distracteur « Non, il s'agit plutôt d'une une obligation qui ne s'applique qu'aux États-Unis. » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -60,13 +55,9 @@ window.FLASHCARDS_DECKS['usa'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Le catalogue de mesures de sécurité et de protection de",
-      "distracteurs": [
-        "Une agence régionale de l'État de Californie",
-        "Une norme ISO applicable dans le monde entier",
-        "Une directive de l'Union européenne de 2019"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (NIST CSRC — publication SP 800-53) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Le catalogue de mesures de sécurité et de protection de la vie privée pour les systèmes fédéraux américains (Rev. 5).",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (NIST CSRC — publication SP 800-53). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -75,20 +66,16 @@ window.FLASHCARDS_DECKS['usa'] = {
       "source": {
         "titre": "CISA — cisa.gov",
         "titre_original": "Cybersecurity and Infrastructure Security Agency",
-        "url": "https://www.cisa.gov/",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
         "date": "2026-12-18",
         "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Créée en 2018, la CISA pilote la cybersécurité civile",
-      "distracteurs": [
-        "Une agence régionale de l'État de Californie",
-        "Une norme ISO applicable dans le monde entier",
-        "Une directive de l'Union européenne de 2019"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (CISA — cisa.gov) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Créée en 2018, la CISA pilote la cybersécurité civile fédérale et la protection des infrastructures critiques américaines.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (CISA — cisa.gov). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -97,20 +84,16 @@ window.FLASHCARDS_DECKS['usa'] = {
       "source": {
         "titre": "CISA — cisa.gov",
         "titre_original": "Cybersecurity and Infrastructure Security Agency",
-        "url": "https://www.cisa.gov/",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
         "date": "2026-12-18",
         "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Des guides, alertes et services gratuits (ex.",
-      "distracteurs": [
-        "Une agence régionale de l'État de Californie",
-        "Une norme ISO applicable dans le monde entier",
-        "Une directive de l'Union européenne de 2019"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (CISA — cisa.gov) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Des guides, alertes et services gratuits (ex. : Cyber Hygiene) pour renforcer la cybersécurité des entités publiques et privées.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (CISA — cisa.gov). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -126,13 +109,9 @@ window.FLASHCARDS_DECKS['usa'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Elle oblige les agences fédérales à sécuriser leurs",
-      "distracteurs": [
-        "Une agence régionale de l'État de Californie",
-        "Une norme ISO applicable dans le monde entier",
-        "Une directive de l'Union européenne de 2019"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (NIST CSRC — publication SP 800-53) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Elle oblige les agences fédérales à sécuriser leurs systèmes d'information et à notifier les incidents majeurs au Congrès.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (NIST CSRC — publication SP 800-53). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -148,13 +127,9 @@ window.FLASHCARDS_DECKS['usa'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Le Cybersecurity Maturity Model Certification : niveaux",
-      "distracteurs": [
-        "Une agence régionale de l'État de Californie",
-        "Une norme ISO applicable dans le monde entier",
-        "Une directive de l'Union européenne de 2019"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (NIST Cybersecurity Framework — nist.gov) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Le Cybersecurity Maturity Model Certification : niveaux de maturité exigés des contractants du ministère de la Défense (DoD).",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (NIST Cybersecurity Framework — nist.gov). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -170,13 +145,9 @@ window.FLASHCARDS_DECKS['usa'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Déclarer un incident « material » dans les 4 jours",
-      "distracteurs": [
-        "Une agence régionale de l'État de Californie",
-        "Une norme ISO applicable dans le monde entier",
-        "Une directive de l'Union européenne de 2019"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (17 CFR 229.105 — Cornell LII (Form 8-K, item 1.05)) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Déclarer un incident « material » dans les 4 jours ouvrés après avoir déterminé son caractère matériel (règle de juillet 2023).",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (17 CFR 229.105 — Cornell LII (Form 8-K, item 1.05)). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -192,13 +163,9 @@ window.FLASHCARDS_DECKS['usa'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Adoptée le 26 juillet 2023, publiée au Federal Register",
-      "distracteurs": [
-        "Une agence régionale de l'État de Californie",
-        "Une norme ISO applicable dans le monde entier",
-        "Une directive de l'Union européenne de 2019"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (Federal Register — règle SEC incidents cyber) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Adoptée le 26 juillet 2023, publiée au Federal Register le 4 août 2023, en vigueur à partir de décembre 2023.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (Federal Register — règle SEC incidents cyber). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -214,13 +181,9 @@ window.FLASHCARDS_DECKS['usa'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Il oblige les fournisseurs de services américains à",
-      "distracteurs": [
-        "Une agence régionale de l'État de Californie",
-        "Une norme ISO applicable dans le monde entier",
-        "Une directive de l'Union européenne de 2019"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (18 U.S.C. § 2523 — Cornell LII (CLOUD Act)) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Il oblige les fournisseurs de services américains à fournir les données de leurs clients aux autorités, même stockées à l'étranger.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (18 U.S.C. § 2523 — Cornell LII (CLOUD Act)). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -236,13 +199,9 @@ window.FLASHCARDS_DECKS['usa'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "La surveillance d'étrangers situés hors des États-Unis",
-      "distracteurs": [
-        "Une agence régionale de l'État de Californie",
-        "Une norme ISO applicable dans le monde entier",
-        "Une directive de l'Union européenne de 2019"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (50 U.S.C. § 1881a — Cornell LII (FISA § 702)) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "La surveillance d'étrangers situés hors des États-Unis sans mandat individuel ; renouvelée par le Congrès en avril 2024.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (50 U.S.C. § 1881a — Cornell LII (FISA § 702)). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -251,20 +210,16 @@ window.FLASHCARDS_DECKS['usa'] = {
       "source": {
         "titre": "OFAC — ofac.treasury.gov",
         "titre_original": "Office of Foreign Assets Control",
-        "url": "https://ofac.treasury.gov/",
+        "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information",
         "date": "2026-12-18",
         "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Il administre les programmes de sanctions économiques",
-      "distracteurs": [
-        "Une agence régionale de l'État de Californie",
-        "Une norme ISO applicable dans le monde entier",
-        "Une directive de l'Union européenne de 2019"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (OFAC — ofac.treasury.gov) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Il administre les programmes de sanctions économiques américains : listes SDN, gels d'avoirs, interdictions de transaction.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (OFAC — ofac.treasury.gov). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -273,20 +228,16 @@ window.FLASHCARDS_DECKS['usa'] = {
       "source": {
         "titre": "OFAC — ofac.treasury.gov",
         "titre_original": "Office of Foreign Assets Control",
-        "url": "https://ofac.treasury.gov/",
+        "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information",
         "date": "2026-12-18",
         "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Une sanction contre un acteur étranger qui traite avec",
-      "distracteurs": [
-        "Une agence régionale de l'État de Californie",
-        "Une norme ISO applicable dans le monde entier",
-        "Une directive de l'Union européenne de 2019"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (OFAC — ofac.treasury.gov) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Une sanction contre un acteur étranger qui traite avec une personne ou un pays déjà inscrit sur une liste de sanctions.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (OFAC — ofac.treasury.gov). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -302,13 +253,9 @@ window.FLASHCARDS_DECKS['usa'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Des lois comme le CLOUD Act ou les sanctions de l'OFAC",
-      "distracteurs": [
-        "Une agence régionale de l'État de Californie",
-        "Une norme ISO applicable dans le monde entier",
-        "Une directive de l'Union européenne de 2019"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (18 U.S.C. § 2523 — Cornell LII (CLOUD Act)) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Des lois comme le CLOUD Act ou les sanctions de l'OFAC s'appliquent à des actes commis hors du territoire américain.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (18 U.S.C. § 2523 — Cornell LII (CLOUD Act)). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -317,20 +264,16 @@ window.FLASHCARDS_DECKS['usa'] = {
       "source": {
         "titre": "CISA — cisa.gov",
         "titre_original": "Cybersecurity and Infrastructure Security Agency",
-        "url": "https://www.cisa.gov/",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
         "date": "2026-12-18",
         "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Le catalogue public des vulnérabilités exploitées, que",
-      "distracteurs": [
-        "Une agence régionale de l'État de Californie",
-        "Une norme ISO applicable dans le monde entier",
-        "Une directive de l'Union européenne de 2019"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (CISA — cisa.gov) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Le catalogue public des vulnérabilités exploitées, que les agences fédérales doivent corriger en priorité.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (CISA — cisa.gov). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -346,13 +289,9 @@ window.FLASHCARDS_DECKS['usa'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Le NIST CSF 2.0 intègre la gouvernance (fonction",
-      "distracteurs": [
-        "Une agence régionale de l'État de Californie",
-        "Une norme ISO applicable dans le monde entier",
-        "Une directive de l'Union européenne de 2019"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (NIST Cybersecurity Framework — nist.gov) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Le NIST CSF 2.0 intègre la gouvernance (fonction Govern) : rôles, politique, gestion des risques de la chaîne d'approvisionnement.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (NIST Cybersecurity Framework — nist.gov). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     }
   ]

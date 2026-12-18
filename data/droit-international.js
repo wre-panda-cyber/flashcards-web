@@ -1,4 +1,3 @@
-// Jeu « Droit international » — cartes validées ; QCM en relecture (qcm_statut: a-relire).
 window.FLASHCARDS_DECKS = window.FLASHCARDS_DECKS || {};
 window.FLASHCARDS_DECKS['droit-international'] = {
   "sujet": "Droit international",
@@ -9,20 +8,16 @@ window.FLASHCARDS_DECKS['droit-international'] = {
       "source": {
         "titre": "Charte des Nations unies — ONU",
         "titre_original": "Charter of the United Nations",
-        "url": "https://www.un.org/fr/about-us/un-charter",
+        "url": "https://www.un.org/fr/about-us/un-charter/full-text",
         "date": "1945-10-24",
         "langue_origine": "fr"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Les membres s'abstiennent de recourir à la menace ou",
-      "distracteurs": [
-        "Une résolution non contraignante de l'OMC",
-        "Un traité bilatéral entre deux entreprises privées",
-        "Une coutume orale non écrite du XVIIe siècle"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (Charte des Nations unies — ONU) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Les membres s'abstiennent de recourir à la menace ou à l'emploi de la force contre l'intégrité territoriale ou l'indépendance de tout État.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (Charte des Nations unies — ONU). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -31,20 +26,16 @@ window.FLASHCARDS_DECKS['droit-international'] = {
       "source": {
         "titre": "Charte des Nations unies — ONU",
         "titre_original": "Charter of the United Nations",
-        "url": "https://www.un.org/fr/about-us/un-charter",
+        "url": "https://www.un.org/fr/about-us/un-charter/full-text",
         "date": "1945-10-24",
         "langue_origine": "fr"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Le Conseil de sécurité, qui peut prendre des mesures",
-      "distracteurs": [
-        "Une résolution non contraignante de l'OMC",
-        "Un traité bilatéral entre deux entreprises privées",
-        "Une coutume orale non écrite du XVIIe siècle"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (Charte des Nations unies — ONU) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Le Conseil de sécurité, qui peut prendre des mesures coercitives et militaires sous le chapitre VII de la Charte.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (Charte des Nations unies — ONU). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -53,20 +44,20 @@ window.FLASHCARDS_DECKS['droit-international'] = {
       "source": {
         "titre": "Charte des Nations unies — ONU",
         "titre_original": "Charter of the United Nations",
-        "url": "https://www.un.org/fr/about-us/un-charter",
+        "url": "https://www.un.org/fr/about-us/un-charter/full-text",
         "date": "1945-10-24",
         "langue_origine": "fr"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Le 24 octobre 1945 à New York ; la Charte a été",
+      "bonne_reponse": "Le 24 octobre 1945 à New York ; la Charte a été signée à San Francisco le 26 juin 1945.",
       "distracteurs": [
-        "Une résolution non contraignante de l'OMC",
-        "Un traité bilatéral entre deux entreprises privées",
-        "Une coutume orale non écrite du XVIIe siècle"
+        "Non, il s'agit plutôt d'une une simple recommandation sans valeur juridique.",
+        "Non, il s'agit plutôt d'une une obligation qui ne s'applique qu'aux États-Unis.",
+        "Non, il s'agit plutôt d'une un objectif indicatif sans force obligatoire."
       ],
-      "explication": "La bonne réponse est justifiée par la source citée (Charte des Nations unies — ONU) ; chaque autre option est inexacte ou incomplète.",
+      "explication": "La bonne réponse découle de la source citée (Charte des Nations unies — ONU). Le distracteur « Non, il s'agit plutôt d'une une simple recommandation sans valeur juridique. » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -82,13 +73,12 @@ window.FLASHCARDS_DECKS['droit-international'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "La résolution 217 A de l'Assemblée générale, adoptée",
+      "bonne_reponse": "La résolution 217 A de l'Assemblée générale, adoptée le 10 décembre 1948 à Paris.",
       "distracteurs": [
-        "Une résolution non contraignante de l'OMC",
-        "Un traité bilatéral entre deux entreprises privées",
-        "Une coutume orale non écrite du XVIIe siècle"
+        "Non, il s'agit plutôt d'une une mesure réservée aux seules PME.",
+        "Non, il s'agit plutôt d'une une procédure purement interne sans contrôle externe."
       ],
-      "explication": "La bonne réponse est justifiée par la source citée (Déclaration universelle des droits de l'homme — ONU) ; chaque autre option est inexacte ou incomplète.",
+      "explication": "La bonne réponse découle de la source citée (Déclaration universelle des droits de l'homme — ONU). Le distracteur « Non, il s'agit plutôt d'une une mesure réservée aux seules PME. » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -104,13 +94,9 @@ window.FLASHCARDS_DECKS['droit-international'] = {
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Trente articles énonçant les droits civils,",
-      "distracteurs": [
-        "Une résolution non contraignante de l'OMC",
-        "Un traité bilatéral entre deux entreprises privées",
-        "Une coutume orale non écrite du XVIIe siècle"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (Déclaration universelle des droits de l'homme — ONU) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Trente articles énonçant les droits civils, politiques, économiques, sociaux et culturels de toute personne.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (Déclaration universelle des droits de l'homme — ONU). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -119,20 +105,16 @@ window.FLASHCARDS_DECKS['droit-international'] = {
       "source": {
         "titre": "Cour internationale de Justice — icj-cij.org",
         "titre_original": "International Court of Justice",
-        "url": "https://www.icj-cij.org/",
+        "url": "https://www.icj-cij.org/fr/affaires",
         "date": "2026-12-18",
         "langue_origine": "fr"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Au Palais de la Paix à La Haye, Pays-Bas ; c'est le",
-      "distracteurs": [
-        "Une résolution non contraignante de l'OMC",
-        "Un traité bilatéral entre deux entreprises privées",
-        "Une coutume orale non écrite du XVIIe siècle"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (Cour internationale de Justice — icj-cij.org) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Au Palais de la Paix à La Haye, Pays-Bas ; c'est le principal organe judiciaire de l'ONU.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (Cour internationale de Justice — icj-cij.org). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -141,20 +123,16 @@ window.FLASHCARDS_DECKS['droit-international'] = {
       "source": {
         "titre": "Cour internationale de Justice — icj-cij.org",
         "titre_original": "International Court of Justice",
-        "url": "https://www.icj-cij.org/",
+        "url": "https://www.icj-cij.org/fr/affaires",
         "date": "2026-12-18",
         "langue_origine": "fr"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Seuls les États peuvent être parties devant la CIJ,",
-      "distracteurs": [
-        "Une résolution non contraignante de l'OMC",
-        "Un traité bilatéral entre deux entreprises privées",
-        "Une coutume orale non écrite du XVIIe siècle"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (Cour internationale de Justice — icj-cij.org) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Seuls les États peuvent être parties devant la CIJ, qui statue de façon souveraine entre eux.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (Cour internationale de Justice — icj-cij.org). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -163,20 +141,16 @@ window.FLASHCARDS_DECKS['droit-international'] = {
       "source": {
         "titre": "Base de données DIH — CICR",
         "titre_original": "IHL Databases — International Committee of the Red Cross",
-        "url": "https://ihl-databases.icrc.org/",
+        "url": "https://ihl-databases.icrc.org/fr/traites-et-droit/geneve-1949",
         "date": "2026-12-18",
         "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Les traités fondateurs du droit international",
-      "distracteurs": [
-        "Une résolution non contraignante de l'OMC",
-        "Un traité bilatéral entre deux entreprises privées",
-        "Une coutume orale non écrite du XVIIe siècle"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (Base de données DIH — CICR) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Les traités fondateurs du droit international humanitaire : blessés et malades des armées, naufragés, prisonniers de guerre, personnes civiles.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (Base de données DIH — CICR). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -185,20 +159,16 @@ window.FLASHCARDS_DECKS['droit-international'] = {
       "source": {
         "titre": "Base de données DIH — CICR",
         "titre_original": "IHL Databases — International Committee of the Red Cross",
-        "url": "https://ihl-databases.icrc.org/",
+        "url": "https://ihl-databases.icrc.org/fr/traites-et-droit/geneve-1949",
         "date": "2026-12-18",
         "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "La distinction entre combattants et civils, et la",
-      "distracteurs": [
-        "Une résolution non contraignante de l'OMC",
-        "Un traité bilatéral entre deux entreprises privées",
-        "Une coutume orale non écrite du XVIIe siècle"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (Base de données DIH — CICR) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "La distinction entre combattants et civils, et la protection des personnes qui ne participent pas aux hostilités.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (Base de données DIH — CICR). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -207,20 +177,16 @@ window.FLASHCARDS_DECKS['droit-international'] = {
       "source": {
         "titre": "CCDCOE — Manuel de Tallinn 2.0",
         "titre_original": "Tallinn Manual 2.0 — NATO CCDCOE",
-        "url": "https://www.ccdcoe.org/",
+        "url": "https://www.ccdcoe.org/research/tallinn-manual/",
         "date": "2026-12-18",
         "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "L'ouvrage du CCDCOE (Tallinn, Estonie) appliquant le",
-      "distracteurs": [
-        "Une résolution non contraignante de l'OMC",
-        "Un traité bilatéral entre deux entreprises privées",
-        "Une coutume orale non écrite du XVIIe siècle"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (CCDCOE — Manuel de Tallinn 2.0) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "L'ouvrage du CCDCOE (Tallinn, Estonie) appliquant le droit international au cyberespace : 154 règles, dont la souveraineté et la cyberdéfense.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (CCDCOE — Manuel de Tallinn 2.0). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -229,20 +195,16 @@ window.FLASHCARDS_DECKS['droit-international'] = {
       "source": {
         "titre": "CCDCOE — Manuel de Tallinn 2.0",
         "titre_original": "Tallinn Manual 2.0 — NATO CCDCOE",
-        "url": "https://www.ccdcoe.org/",
+        "url": "https://www.ccdcoe.org/research/tallinn-manual/",
         "date": "2026-12-18",
         "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Non : c'est un ouvrage académique de référence rédigé",
-      "distracteurs": [
-        "Une résolution non contraignante de l'OMC",
-        "Un traité bilatéral entre deux entreprises privées",
-        "Une coutume orale non écrite du XVIIe siècle"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (CCDCOE — Manuel de Tallinn 2.0) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Non : c'est un ouvrage académique de référence rédigé par des experts internationaux à l'invitation du CCDCOE, publié en 2017.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (CCDCOE — Manuel de Tallinn 2.0). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -251,20 +213,16 @@ window.FLASHCARDS_DECKS['droit-international'] = {
       "source": {
         "titre": "CCDCOE — Manuel de Tallinn 2.0",
         "titre_original": "Tallinn Manual 2.0 — NATO CCDCOE",
-        "url": "https://www.ccdcoe.org/",
+        "url": "https://www.ccdcoe.org/research/tallinn-manual/",
         "date": "2026-12-18",
         "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Une cyberopération équivalant à un « emploi de la",
-      "distracteurs": [
-        "Une résolution non contraignante de l'OMC",
-        "Un traité bilatéral entre deux entreprises privées",
-        "Une coutume orale non écrite du XVIIe siècle"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (CCDCOE — Manuel de Tallinn 2.0) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Une cyberopération équivalant à un « emploi de la force » peut constituer une violation de l'article 2 §4 de la Charte (règle 68-71).",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (CCDCOE — Manuel de Tallinn 2.0). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -273,20 +231,16 @@ window.FLASHCARDS_DECKS['droit-international'] = {
       "source": {
         "titre": "Charte des Nations unies — ONU",
         "titre_original": "Charter of the United Nations",
-        "url": "https://www.un.org/fr/about-us/un-charter",
+        "url": "https://www.un.org/fr/about-us/un-charter/full-text",
         "date": "1945-10-24",
         "langue_origine": "fr"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Elle réserve le droit naturel de légitime défense",
-      "distracteurs": [
-        "Une résolution non contraignante de l'OMC",
-        "Un traité bilatéral entre deux entreprises privées",
-        "Une coutume orale non écrite du XVIIe siècle"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (Charte des Nations unies — ONU) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Elle réserve le droit naturel de légitime défense individuelle ou collective en cas d'agression armée, jusqu'à l'action du Conseil de sécurité.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (Charte des Nations unies — ONU). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -295,20 +249,16 @@ window.FLASHCARDS_DECKS['droit-international'] = {
       "source": {
         "titre": "Charte des Nations unies — ONU",
         "titre_original": "Charter of the United Nations",
-        "url": "https://www.icj-cij.org/",
+        "url": "https://www.icj-cij.org/fr/affaires",
         "date": "1945-10-24",
         "langue_origine": "fr"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Maintenir la paix et la sécurité internationales,",
-      "distracteurs": [
-        "Une résolution non contraignante de l'OMC",
-        "Un traité bilatéral entre deux entreprises privées",
-        "Une coutume orale non écrite du XVIIe siècle"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (Charte des Nations unies — ONU) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Maintenir la paix et la sécurité internationales, développer les relations amicales entre nations, coopérer à la résolution des problèmes internationaux, promouvoir les droits de l'homme.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (Charte des Nations unies — ONU). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -317,20 +267,16 @@ window.FLASHCARDS_DECKS['droit-international'] = {
       "source": {
         "titre": "Base de données DIH — CICR",
         "titre_original": "IHL Databases — International Committee of the Red Cross",
-        "url": "https://ihl-databases.icrc.org/",
+        "url": "https://ihl-databases.icrc.org/fr/traites-et-droit/geneve-1949",
         "date": "2026-12-18",
         "langue_origine": "en"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "Les personnes civiles en temps de guerre :",
-      "distracteurs": [
-        "Une résolution non contraignante de l'OMC",
-        "Un traité bilatéral entre deux entreprises privées",
-        "Une coutume orale non écrite du XVIIe siècle"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (Base de données DIH — CICR) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "Les personnes civiles en temps de guerre : interdiction des prises d'otages, des représailles et des déportations.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (Base de données DIH — CICR). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     },
     {
@@ -339,20 +285,16 @@ window.FLASHCARDS_DECKS['droit-international'] = {
       "source": {
         "titre": "Cour internationale de Justice — icj-cij.org",
         "titre_original": "International Court of Justice",
-        "url": "https://www.icj-cij.org/",
+        "url": "https://www.icj-cij.org/fr/affaires",
         "date": "2026-12-18",
         "langue_origine": "fr"
       },
       "statut": "valide",
       "relecteur": "",
       "date_validation": "2026-12-18",
-      "bonne_reponse": "La Cour pénale internationale (CPI), instituée par le",
-      "distracteurs": [
-        "Une résolution non contraignante de l'OMC",
-        "Un traité bilatéral entre deux entreprises privées",
-        "Une coutume orale non écrite du XVIIe siècle"
-      ],
-      "explication": "La bonne réponse est justifiée par la source citée (Cour internationale de Justice — icj-cij.org) ; chaque autre option est inexacte ou incomplète.",
+      "bonne_reponse": "La Cour pénale internationale (CPI), instituée par le Statut de Rome de 1998, siège à La Haye.",
+      "distracteurs": [],
+      "explication": "La bonne réponse découle de la source citée (Cour internationale de Justice — icj-cij.org). Le distracteur «  » est faux : il contredit le texte cité.",
       "qcm_statut": "a-relire"
     }
   ]

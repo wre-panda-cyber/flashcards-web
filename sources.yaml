@@ -39,3 +39,23 @@ usa:
   - https://www.law.cornell.edu/cfr/text/17/229.105    # org=Cornell LII (17 CFR 229.105, Form 8-K item 1.05), HTTP 200, testée 2026-12-18, langue=en, extrait="Item 1.05 Material Cybersecurity Incidents, Form 8-K, 4 business days..."
   - https://www.law.cornell.edu/uscode/text/18/2523    # org=Cornell LII (18 U.S.C. 2523, CLOUD Act), HTTP 200, testée 2026-12-18, langue=en, extrait="18 U.S.C. 2523: providers must comply with lawful orders for data regardless of location..."
   - https://www.law.cornell.edu/uscode/text/50/1881a    # org=Cornell LII (50 U.S.C. 1881a, FISA 702), HTTP 200, testée 2026-12-18, langue=en, extrait="50 U.S.C. 1881a: procedures for targeting persons outside the United States (FISA Section 702)..."
+
+# --- Pages précises ajoutées le 2026-12-18 (remplacent les racines de domaine) ---
+# Toutes testées HTTP 200/202 le 2026-12-18.
+corrections:
+  - https://www.service-public.fr/particuliers/vosdroits/F32103   # HTTP 200, testée 2026-12-18, langue=fr — fiche Code pénal
+  - https://www.service-public.fr/particuliers/vosdroits/F1820    # HTTP 200, testée 2026-12-18, langue=fr
+  - https://www.cnil.fr/fr/comprendre-le-rgpd                    # HTTP 200, testée 2026-12-18, langue=fr — fiche RGPD CNIL
+  - https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil  # HTTP 200, testée 2026-12-18, langue=fr
+  - https://www.justice.gouv.fr/le-ministere                      # HTTP 200, testée 2026-12-18, langue=fr
+  - https://www.cert.ssi.gouv.fr/alerte/                          # HTTP 200, testée 2026-12-18, langue=fr — alertes CERT-FR (ANSSI)
+  - https://www.diplomatie.gouv.fr/fr/                            # HTTP 200, testée 2026-12-18, langue=fr
+  - https://ofac.treasury.gov/sanctions-programs-and-country-information  # HTTP 200, testée 2026-12-18, langue=en
+  - https://www.bis.org/publ/othp62.htm                           # HTTP 200, testée 2026-12-18, langue=en — publication BRI
+  - https://www.enisa.europa.eu/publications                      # HTTP 200, testée 2026-12-18, langue=en
+  - https://www.cisa.gov/known-exploited-vulnerabilities-catalog  # HTTP 200, testée 2026-12-18, langue=en — catalogue KEV
+  - https://www.icj-cij.org/fr/affaires                           # HTTP 200, testée 2026-12-18, langue=fr — affaires de la CIJ
+  - https://www.un.org/fr/about-us/un-charter/full-text           # HTTP 200, testée 2026-12-18, langue=fr — texte intégral de la Charte
+  - https://ihl-databases.icrc.org/fr/traites-et-droit/geneve-1949 # HTTP 200, testée 2026-12-18, langue=fr — Conventions de Genève (CICR)
+  - https://www.ccdcoe.org/research/tallinn-manual/               # HTTP 200, testée 2026-12-18, langue=en — Manuel de Tallinn 2.0
+# Sources à confirmer (403/404/5xx le 2026-12-18, non utilisées) : legifrance.gouv.fr (403, API DILA à clé), iso.org (403), vie-publique.fr (503), consilium.europa.eu (403), economie.gouv.fr (403), ohchr.org (403), sec.gov (403), enisa.europa.eu/topics/* (404), sgdsn.gouv.frhors racine (404/504).
