@@ -178,11 +178,26 @@
   <section id="study-section" class="hidden">
     <h2>3. Session de révision</h2>
     <p class="muted">
-      Nouvelles cartes par session :
+      Mode :
+      <select id="study-mode">
+        <option value="qcm" selected>QCM (par défaut)</option>
+        <option value="carte">Carte recto/verso</option>
+      </select>
+      — Nouvelles cartes par session :
       <input type="number" id="new-limit" min="0" max="100" value="10" style="width:4.5rem">
       (les cartes dues passent d'abord, puis les nouvelles)
     </p>
     <p class="muted" id="study-progress"></p>
+    <div id="qcm-block" class="hidden">
+      <p class="q" id="qcm-question"></p>
+      <div class="toolbar" id="qcm-options" style="flex-direction:column; align-items:stretch"></div>
+      <div id="qcm-feedback" class="hidden">
+        <p id="qcm-verdict"></p>
+        <p id="qcm-explication"></p>
+        <p class="muted" id="qcm-source"></p>
+        <div class="toolbar"><button id="btn-qcm-next" class="primary">Suivant</button></div>
+      </div>
+    </div>
     <div id="study-card" class="card hidden">
       <p class="q" id="study-question"></p>
       <p id="study-answer" class="hidden"></p>
@@ -304,8 +319,21 @@
     topicSelect: document.getElementById('topic-select'),
     topicMsg: document.getElementById('topic-msg'),
     noSourceMsg: document.getElementById('no-source-msg'),
-    newLimit: document.getElementById('new-limit')
+    newLimit: document.getElementById('new-limit'),
+    studyMode: document.getElementById('study-mode'),
+    qcmBlock: document.getElementById('qcm-block'),
+    qcmQuestion: document.getElementById('qcm-question'),
+    qcmOptions: document.getElementById('qcm-options'),
+    qcmFeedback: document.getElementById('qcm-feedback'),
+    qcmVerdict: document.getElementById('qcm-verdict'),
+    qcmExplication: document.getElementById('qcm-explication'),
+    qcmSource: document.getElementById('qcm-source'),
+    btnQcmNext: document.getElementById('btn-qcm-next')
   };
+  els.studyMode.value = localStorage.getItem('flashcards-web.mode') || 'qcm';
+  els.studyMode.addEventListener('change', function () {
+    localStorage.setItem('flashcards-web.mode', els.studyMode.value);
+  });
   els.newLimit.value = localStorage.getItem('flashcards-web.newLimit') || '10';
   els.newLimit.addEventListener('change', function () { newLimit(); });
 
@@ -415,11 +443,27 @@
     return v;
   }
 
+  var qcmScore = { bonnes: 0, total: 0 };
+
   function startStudy() {
+    var mode = els.studyMode.value;
     var parts = window.FlashcardsCore.splitSession(cards, Date.now(), newLimit());
     queue = parts.due.concat(parts.nouvelles); // cartes dues d'abord, puis nouvelles
+    if (mode === 'qcm') {
+      queue = queue.filter(function (c) { return window.FlashcardsCore.estQcm(c); });
+      if (queue.length === 0) {
+        var hasCards = parts.due.concat(parts.nouvelles).length > 0;
+        document.getElementById('stockage-msg').textContent = hasCards
+          ? 'Aucune carte QCM pour le moment (les cartes sans distracteurs restent en mode « Carte »).'
+          : 'Aucune carte à réviser pour le moment. Revenez plus tard !';
+        document.getElementById('stockage-msg').classList.remove('hidden');
+        return;
+      }
+      qcmScore = { bonnes: 0, total: 0 };
+    }
     if (queue.length === 0) {
-      window.alert('Aucune carte à réviser pour le moment. Revenez plus tard !');
+      document.getElementById('stockage-msg').textContent = 'Aucune carte à réviser pour le moment. Revenez plus tard !';
+      document.getElementById('stockage-msg').classList.remove('hidden');
       return;
     }
     els.studySection.classList.remove('hidden');
@@ -427,12 +471,53 @@
     nextCard();
   }
 
+  function showQcm(card) {
+    els.studyCard.classList.add('hidden');
+    els.qcmBlock.classList.remove('hidden');
+    els.qcmFeedback.classList.add('hidden');
+    els.qcmQuestion.textContent = card.question;
+    els.qcmOptions.innerHTML = '';
+    window.FlashcardsCore.qcmOptions(card).forEach(function (opt) {
+      var b = document.createElement('button');
+      b.textContent = opt.texte;
+      b.addEventListener('click', function () {
+        if (!els.qcmFeedback.classList.contains('hidden')) return;
+        var correct = opt.bonne;
+        qcmScore.total++;
+        if (correct) qcmScore.bonnes++;
+        var note = correct ? 5 : 0;
+        var intervalAvant = card.interval;
+        var s = window.FlashcardsCore.schedule(card, note);
+        card.ease = s.ease; card.interval = s.interval; card.reps = s.reps;
+        card.due = window.FlashcardsCore.dueDate(s, Date.now());
+        recordEvent(card, note, intervalAvant, s.interval);
+        save();
+        Array.prototype.forEach.call(els.qcmOptions.children, function (btn, i) {
+          btn.disabled = true;
+        });
+        b.style.fontWeight = 'bold';
+        els.qcmVerdict.textContent = correct ? '✅ Bonne réponse.' : '❌ Mauvaise réponse — la bonne réponse est mise en évidence.';
+        els.qcmExplication.textContent = card.explication || '';
+        els.qcmSource.textContent = card.source && card.source.url ? 'Source : ' + (card.source.titre || card.source.url) : '';
+        els.qcmFeedback.classList.remove('hidden');
+      });
+      els.qcmOptions.appendChild(b);
+    });
+  }
+
   function nextCard() {
     current = queue.shift() || null;
     if (!current) {
       els.studyCard.classList.add('hidden');
-      els.studyProgress.textContent = 'Session terminée. Bravo !';
+      els.qcmBlock.classList.add('hidden');
+      els.studyProgress.textContent = 'Session terminée. Bravo !'
+        + (els.studyMode.value === 'qcm' ? ' Score : ' + qcmScore.bonnes + '/' + qcmScore.total + ' bonnes réponses.' : '');
       renderCards();
+      renderDashboard();
+      return;
+    }
+    if (els.studyMode.value === 'qcm' && window.FlashcardsCore.estQcm(current)) {
+      showQcm(current);
       return;
     }
     cardShownAt = Date.now();
@@ -447,6 +532,7 @@
     els.studyInterval.textContent = 'Intervalle actuel : ' + current.interval + ' jour(s) — prochaine révision prévue le ' + new Date(current.due).toLocaleDateString('fr-FR');
   }
 
+  els.btnQcmNext.addEventListener('click', function () { nextCard(); });
   els.btnStudy.addEventListener('click', startStudy);
   els.btnStopStudy.addEventListener('click', function () {
     queue = [];
