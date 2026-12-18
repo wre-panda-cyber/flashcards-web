@@ -1,0 +1,22 @@
+# Sources ouvertes utilisées par tools/update_sources.py pour régénérer data/<sujet>.js.
+# Format (YAML simplifié, lisible sans PyYAML) :
+#   <sujet>:
+#     - https://exemple.gouv.fr/page
+# Les lignes vides et les commentaires (#) sont ignorés.
+nis2:
+  - https://eur-lex.europa.eu/eli/dir/2022/2555/oj
+  - https://www.ssi.gouv.fr/agence/cybersecurite/la-directive-nis-2/
+iso27001:
+  - https://www.iso.org/isoiec-27001-information-security.html
+droit-francais:
+  - https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070721
+  - https://www.cnil.fr/fr/composition-et-organisation
+droit-international:
+  - https://www.un.org/fr/about-us/un-charter
+  - https://www.icj-cij.org/fr/la-cour
+geopolitique:
+  - https://www.vie-publique.fr/dicogeo/geopolitique
+  - https://www.diplomatie.gouv.fr/fr/le-ministere-et-son-reseau/
+guerre-economique:
+  - https://www.vie-publique.fr/dicogeo/guerre-economique
+  - https://www.sgdsn.gouv.fr/
