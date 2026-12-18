@@ -1,3 +1,0 @@
-Rapport du 2026-12-18T10:02:57+00:00
-Sources en échec : 1
-- [geopolitique] https://www.diplomatie.gouv.fr/ -> HTTPError: HTTP Error 502: Bad Gateway
