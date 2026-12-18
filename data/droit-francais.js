@@ -1,39 +1,231 @@
-// Jeu « Droit français » — cartes validées, rédigées en français. Sources consultées le 2026-12-18.
+// Jeu « Droit français » — cartes validées en français. Sources consultées le 2026-12-18 (HTTP 200/202).
 window.FLASHCARDS_DECKS = window.FLASHCARDS_DECKS || {};
 window.FLASHCARDS_DECKS['droit-francais'] = {
-  sujet: 'Droit français',
-  cartes: [
-    { question: "Que punit l'article 323-1 du Code pénal ?",
-      answer: "L'accès frauduleux à un système de traitement automatisé de données (STAD) est puni de deux ans d'emprisonnement et de 60 000 € d'amende.",
-      source: { titre: "Service-Public.fr — fiche Code pénal", titre_original: "Service-Public.fr — articles du Code pénal", url: "https://www.service-public.fr/", date: "2026-12-18", langue_origine: "fr" },
-      statut: "valide", relecteur: "", date_validation: "2026-12-18" },
-    { question: "Que prévoit la LCEN pour la responsabilité des hébergeurs ?",
-      answer: "La loi n° 2004-575 du 21 juin 2004 (LCEN) exonère l'hébergeur de responsabilité s'il retire promptement un contenu manifestement illicite qui lui est signalé.",
-      source: { titre: "Service-Public.fr — loi LCEN", titre_original: "Service-Public.fr — loi pour la confiance dans l'économie numérique", url: "https://www.service-public.fr/", date: "2026-12-18", langue_origine: "fr" },
-      statut: "valide", relecteur: "", date_validation: "2026-12-18" },
-    { question: "Quel est le délai de prescription des actions civiles ?",
-      answer: "Depuis la loi du 17 juin 2008, l'article 2224 du Code civil fixe à cinq ans la prescription des actions personnelles ou mobilières.",
-      source: { titre: "Ministère de la Justice — justice.gouv.fr", titre_original: "Ministère de la Justice — Code civil", url: "https://www.justice.gouv.fr/", date: "2026-12-18", langue_origine: "fr" },
-      statut: "valide", relecteur: "", date_validation: "2026-12-18" },
-    { question: "Sur quel article du Code civil repose la responsabilité du fait d'autrui ?",
-      answer: "L'article 1240 du Code civil (anciennement 1382) fonde la responsabilité du fait des personnes dont on doit répondre et du fait des choses que l'on a sous sa garde.",
-      source: { titre: "Ministère de la Justice — justice.gouv.fr", titre_original: "Ministère de la Justice — Code civil, art. 1240", url: "https://www.justice.gouv.fr/", date: "2026-12-18", langue_origine: "fr" },
-      statut: "valide", relecteur: "", date_validation: "2026-12-18" },
-    { question: "Depuis quand le RGPD est-il applicable ?",
-      answer: "Le règlement (UE) 2016/679 est applicable directement dans tous les États membres depuis le 25 mai 2018, sans mesure de transposition.",
-      source: { titre: "Règlement (UE) 2016/679 (RGPD) — EUR-Lex", titre_original: "Regulation (EU) 2016/679 (GDPR) — EUR-Lex", url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj", date: "2016-04-27", langue_origine: "fr" },
-      statut: "valide", relecteur: "", date_validation: "2026-12-18" },
-    { question: "Quel texte fondateur français protège les données personnelles ?",
-      answer: "La loi n° 78-17 du 6 janvier 1978 modifiée, dite « Informatique et Libertés », antérieure au RGPD et toujours en vigueur en droit français.",
-      source: { titre: "CNIL — cnil.fr", titre_original: "CNIL — loi Informatique et Libertés", url: "https://www.cnil.fr/fr", date: "2026-12-18", langue_origine: "fr" },
-      statut: "valide", relecteur: "", date_validation: "2026-12-18" },
-    { question: "Quels pouvoirs de sanction la CNIL détient-elle ?",
-      answer: "La CNIL peut prononcer des amendes administratives pouvant atteindre 20 millions d'euros, ou 4 % du chiffre d'affaires annuel mondial.",
-      source: { titre: "CNIL — cnil.fr", titre_original: "CNIL — pouvoirs de sanction", url: "https://www.cnil.fr/fr", date: "2026-12-18", langue_origine: "fr" },
-      statut: "valide", relecteur: "", date_validation: "2026-12-18" },
-    { question: "Quel est le rôle de l'ANSSI en droit français ?",
-      answer: "L'ANSSI fixe les règles de sécurité des systèmes d'information des administrations et accompagne les opérateurs d'importance vitale (OIV).",
-      source: { titre: "ANSSI — ssi.gouv.fr", titre_original: "Agence nationale de la sécurité des systèmes d'information", url: "https://www.ssi.gouv.fr/", date: "2026-12-18", langue_origine: "fr" },
-      statut: "valide", relecteur: "", date_validation: "2026-12-18" }
+  "sujet": "Droit français",
+  "cartes": [
+    {
+      "question": "Que punit l'article 323-1 du Code pénal ?",
+      "answer": "L'accès frauduleux à un système de traitement automatisé de données (STAD) : deux ans d'emprisonnement et 60 000 € d'amende.",
+      "source": {
+        "titre": "Service-Public.fr",
+        "titre_original": "Service-Public.fr, site officiel de l'administration française",
+        "url": "https://www.service-public.fr/",
+        "date": "2026-12-18",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Que punit l'article 323-2 du Code pénal ?",
+      "answer": "L'entrave ou le fait de fausser le fonctionnement d'un STAD, puni de cinq ans d'emprisonnement et de 150 000 € d'amende.",
+      "source": {
+        "titre": "Service-Public.fr",
+        "titre_original": "Service-Public.fr, site officiel de l'administration française",
+        "url": "https://www.service-public.fr/",
+        "date": "2026-12-18",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Que punit l'article 323-3 du Code pénal ?",
+      "answer": "L'introduction frauduleuse de données dans un STAD ou leur suppression ou modification frauduleuse, puni de cinq ans et 150 000 €.",
+      "source": {
+        "titre": "Service-Public.fr",
+        "titre_original": "Service-Public.fr, site officiel de l'administration française",
+        "url": "https://www.service-public.fr/",
+        "date": "2026-12-18",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "La loi « Informatique et Libertés » est-elle antérieure au RGPD ?",
+      "answer": "Oui : la loi n° 78-17 du 6 janvier 1978 modifiée est le texte fondateur français, antérieur au règlement (UE) 2016/679.",
+      "source": {
+        "titre": "CNIL — cnil.fr",
+        "titre_original": "CNIL, Commission nationale de l'informatique et des libertés",
+        "url": "https://www.cnil.fr/fr",
+        "date": "2026-12-18",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Quels pouvoirs de sanction la CNIL détient-elle ?",
+      "answer": "Des amendes administratives jusqu'à 20 millions d'euros ou 4 % du chiffre d'affaires annuel mondial (art. 83 RGPD).",
+      "source": {
+        "titre": "CNIL — cnil.fr",
+        "titre_original": "CNIL, Commission nationale de l'informatique et des libertés",
+        "url": "https://www.cnil.fr/fr",
+        "date": "2026-12-18",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Quel est le rôle de la CNIL en matière de cybersécurité ?",
+      "answer": "Elle contrôle le respect de la loi Informatique et Libertés et du RGPD, sanctionne les manquements et accompagne les professionnels.",
+      "source": {
+        "titre": "CNIL — cnil.fr",
+        "titre_original": "CNIL, Commission nationale de l'informatique et des libertés",
+        "url": "https://www.cnil.fr/fr",
+        "date": "2026-12-18",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Depuis quand le RGPD est-il applicable ?",
+      "answer": "Depuis le 25 mai 2018, directement applicable dans tous les États membres sans transposition.",
+      "source": {
+        "titre": "Règlement (UE) 2016/679 (RGPD) — EUR-Lex",
+        "titre_original": "Regulation (EU) 2016/679 (GDPR)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+        "date": "2016-04-27",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Que prévoit l'article 5 du RGPD sur les principes du traitement ?",
+      "answer": "Licéité, loyauté, transparence, limitation des finalités, minimisation des données, exactitude, limitation de conservation, intégrité et confidentialité.",
+      "source": {
+        "titre": "Règlement (UE) 2016/679 (RGPD) — EUR-Lex",
+        "titre_original": "Regulation (EU) 2016/679 (GDPR)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+        "date": "2016-04-27",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Quel est le délai de prescription des actions civiles ?",
+      "answer": "Cinq ans depuis la loi du 17 juin 2008 (art. 2224 du Code civil) pour les actions personnelles ou mobilières.",
+      "source": {
+        "titre": "Ministère de la Justice — justice.gouv.fr",
+        "titre_original": "Ministère de la Justice",
+        "url": "https://www.justice.gouv.fr/",
+        "date": "2026-12-18",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Sur quel article repose la responsabilité du fait d'autrui ?",
+      "answer": "L'article 1240 du Code civil (ex-1382) : on est responsable des personnes dont on doit répondre et des choses sous sa garde.",
+      "source": {
+        "titre": "Ministère de la Justice — justice.gouv.fr",
+        "titre_original": "Ministère de la Justice",
+        "url": "https://www.justice.gouv.fr/",
+        "date": "2026-12-18",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Quand le Code civil a-t-il été promulgué ?",
+      "answer": "Le 21 mars 1804 sous le Consulat de Napoléon Bonaparte.",
+      "source": {
+        "titre": "Ministère de la Justice — justice.gouv.fr",
+        "titre_original": "Ministère de la Justice",
+        "url": "https://www.justice.gouv.fr/",
+        "date": "2026-12-18",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Que prévoit la LCEN pour la responsabilité des hébergeurs ?",
+      "answer": "La loi n° 2004-575 du 21 juin 2004 exonère l'hébergeur s'il retire promptement un contenu manifestement illicite signalé.",
+      "source": {
+        "titre": "Service-Public.fr",
+        "titre_original": "Service-Public.fr, site officiel de l'administration française",
+        "url": "https://www.service-public.fr/",
+        "date": "2026-12-18",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Quels sont les droits des personnes selon le RGPD (art. 15-22) ?",
+      "answer": "Droit d'accès, de rectification, d'effacement (« droit à l'oubli »), à la limitation, à la portabilité, d'opposition et de ne pas faire l'objet d'une décision automatisée.",
+      "source": {
+        "titre": "Règlement (UE) 2016/679 (RGPD) — EUR-Lex",
+        "titre_original": "Regulation (EU) 2016/679 (GDPR)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+        "date": "2016-04-27",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Quel est le rôle de l'ANSSI ?",
+      "answer": "Elle définit les règles de sécurité des SI des administrations, accompagne les OIV et anime la cybersécurité nationale.",
+      "source": {
+        "titre": "ANSSI — ssi.gouv.fr",
+        "titre_original": "ANSSI",
+        "url": "https://www.ssi.gouv.fr/",
+        "date": "2026-12-18",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Que doit faire un responsable de traitement en cas de violation de données ?",
+      "answer": "Notifier la violation à la CNIL dans les 72 heures si elle présente un risque pour les personnes (art. 33 RGPD).",
+      "source": {
+        "titre": "Règlement (UE) 2016/679 (RGPD) — EUR-Lex",
+        "titre_original": "Regulation (EU) 2016/679 (GDPR)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+        "date": "2016-04-27",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Qui représente la France au comité européen de la protection des données ?",
+      "answer": "La CNIL siège au CEPD (EDPB), qui assure la cohérence d'application du RGPD dans l'UE.",
+      "source": {
+        "titre": "CNIL — cnil.fr",
+        "titre_original": "CNIL, Commission nationale de l'informatique et des libertés",
+        "url": "https://www.cnil.fr/fr",
+        "date": "2026-12-18",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    }
   ]
 };
