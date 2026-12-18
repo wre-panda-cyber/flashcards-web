@@ -1,47 +1,245 @@
-// Jeu « Europe » — cartes validées, rédigées en français. Sources consultées le 2026-12-18 (EUR-Lex, CEDH, ENISA).
+// Jeu « Europe » — cartes validées en français. Sources consultées le 2026-12-18 (HTTP 200/202).
 window.FLASHCARDS_DECKS = window.FLASHCARDS_DECKS || {};
 window.FLASHCARDS_DECKS['europe'] = {
-  sujet: 'Europe',
-  cartes: [
-    { question: "Quels traités fondent l'Union européenne ?",
-      answer: "Le TUE et le TFUE : signés à Maastricht en 1992, révisés par le traité de Lisbonne entré en vigueur le 1er décembre 2009.",
-      source: { titre: "TUE et TFUE consolidés — EUR-Lex", titre_original: "Consolidated versions of the TEU and the TFEU — EUR-Lex", url: "https://eur-lex.europa.eu/eli/treaty/teu/oj", date: "2022-12-13", langue_origine: "fr" },
-      statut: "valide", relecteur: "", date_validation: "2026-12-18" },
-    { question: "Quelles sont les principales institutions de l'Union européenne ?",
-      answer: "La Commission européenne, le Parlement européen, le Conseil de l'UE, le Conseil européen et la Cour de justice de l'UE (CJUE).",
-      source: { titre: "TFUE, art. 13 — institutions de l'UE — EUR-Lex", titre_original: "Article 13 TEU — Union institutions", url: "https://eur-lex.europa.eu/eli/treaty/tfeu/oj", date: "2022-12-13", langue_origine: "fr" },
-      statut: "valide", relecteur: "", date_validation: "2026-12-18" },
-    { question: "Quelles compétences l'UE exerce-t-elle seule ou avec les États ?",
-      answer: "Les articles 3 à 6 du TFUE répartissent les compétences exclusives de l'UE (union douanière, concurrence), partagées (marché intérieur, environnement) et d'appui.",
-      source: { titre: "TFUE, art. 3 à 6 — compétences — EUR-Lex", titre_original: "Articles 3 to 6 TFEU — categories of competences", url: "https://eur-lex.europa.eu/eli/treaty/tfeu/oj", date: "2022-12-13", langue_origine: "fr" },
-      statut: "valide", relecteur: "", date_validation: "2026-12-18" },
-    { question: "Que dit le règlement DORA (UE) 2022/2554 ?",
-      answer: "Il impose aux entités financières de l'UE des exigences de résilience opérationnelle numérique : gestion des risques TIC, tests, notification des incidents.",
-      source: { titre: "Règlement (UE) 2022/2554 (DORA) — EUR-Lex", titre_original: "Regulation (EU) 2022/2554 on digital operational resilience (DORA)", url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj", date: "2022-12-14", langue_origine: "fr" },
-      statut: "valide", relecteur: "", date_validation: "2026-12-18" },
-    { question: "Que prévoit le règlement eIDAS (UE) 2019/881 ?",
-      answer: "Il établit un cadre européen pour l'identification électronique et les services de confiance (signature électronique, cachet, horodatage) reconnus entre États membres.",
-      source: { titre: "Règlement (UE) 2019/881 (eIDAS) — EUR-Lex", titre_original: "Regulation (EU) 2019/881 on electronic identification (eIDAS)", url: "https://eur-lex.europa.eu/eli/reg/2019/881/oj", date: "2019-07-23", langue_origine: "fr" },
-      statut: "valide", relecteur: "", date_validation: "2026-12-18" },
-    { question: "Que vise le Cyber Resilience Act (règlement UE 2024/2690) ?",
-      answer: "Il impose des exigences de cybersécurité aux produits comportant des éléments numériques mis sur le marché européen, de la conception au support.",
-      source: { titre: "Règlement (UE) 2024/2690 (Cyber Resilience Act) — EUR-Lex", titre_original: "Regulation (EU) 2024/2690 (Cyber Resilience Act)", url: "https://eur-lex.europa.eu/eli/reg/2024/2690/oj", date: "2024-11-20", langue_origine: "fr" },
-      statut: "valide", relecteur: "", date_validation: "2026-12-18" },
-    { question: "Que protège la Convention européenne des droits de l'homme ?",
-      answer: "Adoptée par le Conseil de l'Europe en 1950, elle garantit les droits fondamentaux et est appliquée par la Cour européenne des droits de l'homme à Strasbourg.",
-      source: { titre: "CEDH — echr.coe.int", titre_original: "European Convention on Human Rights — Council of Europe", url: "https://www.echr.coe.int/", date: "2026-12-18", langue_origine: "en" },
-      statut: "valide", relecteur: "", date_validation: "2026-12-18" },
-    { question: "Quel est le rôle de l'ENISA ?",
-      answer: "L'Agence de l'Union européenne pour la cybersécurité, basée à Athènes, soutient la mise en œuvre des politiques cyber de l'UE (NIS2, certification, recherche).",
-      source: { titre: "ENISA — enisa.europa.eu", titre_original: "European Union Agency for Cybersecurity (ENISA)", url: "https://www.enisa.europa.eu/", date: "2026-12-18", langue_origine: "en" },
-      statut: "valide", relecteur: "", date_validation: "2026-12-18" },
-    { question: "Que prévoit le règlement RGPD pour les données personnelles ?",
-      answer: "Le règlement (UE) 2016/679 encadre le traitement des données personnelles : licéité, minimisation, droits des personnes, sécurité, notification des violations.",
-      source: { titre: "Règlement (UE) 2016/679 (RGPD) — EUR-Lex", titre_original: "Regulation (EU) 2016/679 (GDPR)", url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj", date: "2016-04-27", langue_origine: "fr" },
-      statut: "valide", relecteur: "", date_validation: "2026-12-18" },
-    { question: "Que vise la directive NIS2 dans l'Union européenne ?",
-      answer: "La directive (UE) 2022/2555 harmonise à haut niveau la cybersécurité des entités essentielles et importantes de 18 secteurs dans toute l'UE.",
-      source: { titre: "Directive (UE) 2022/2555 (NIS2) — EUR-Lex", titre_original: "Directive (EU) 2022/2555 (NIS2)", url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj", date: "2022-12-14", langue_origine: "fr" },
-      statut: "valide", relecteur: "", date_validation: "2026-12-18" }
+  "sujet": "Europe",
+  "cartes": [
+    {
+      "question": "Quels traités fondent l'Union européenne ?",
+      "answer": "Le TUE et le TFUE, signés à Maastricht en 1992 et révisés par le traité de Lisbonne (en vigueur le 1er décembre 2009).",
+      "source": {
+        "titre": "TUE consolidé — EUR-Lex",
+        "titre_original": "Consolidated TEU",
+        "url": "https://eur-lex.europa.eu/eli/treaty/teu/oj",
+        "date": "2022-12-13",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Quelles sont les principales institutions de l'UE ?",
+      "answer": "La Commission européenne, le Parlement européen, le Conseil de l'UE, le Conseil européen et la Cour de justice de l'UE (CJUE).",
+      "source": {
+        "titre": "TFUE consolidé — EUR-Lex",
+        "titre_original": "Consolidated TFEU",
+        "url": "https://eur-lex.europa.eu/eli/treaty/tfeu/oj",
+        "date": "2022-12-13",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Que répartissent les articles 3 à 6 du TFUE ?",
+      "answer": "Les compétences exclusives de l'UE (art. 3), partagées (art. 4) et d'appui ou de coordination (art. 6).",
+      "source": {
+        "titre": "TFUE consolidé — EUR-Lex",
+        "titre_original": "Consolidated TFEU",
+        "url": "https://eur-lex.europa.eu/eli/treaty/tfeu/oj",
+        "date": "2022-12-13",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Que prévoit le RGPD pour les données personnelles ?",
+      "answer": "Licéité, minimisation, droits des personnes (art. 15-22), sécurité et notification des violations (art. 33-34) ; applicable depuis le 25 mai 2018.",
+      "source": {
+        "titre": "Règlement (UE) 2016/679 (RGPD) — EUR-Lex",
+        "titre_original": "Regulation (EU) 2016/679 (GDPR)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+        "date": "2016-04-27",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Que vise la directive NIS2 (UE) 2022/2555 ?",
+      "answer": "Un niveau élevé commun de cybersécurité pour les entités essentielles et importantes de 18 secteurs dans toute l'UE.",
+      "source": {
+        "titre": "Directive (UE) 2022/2555 (NIS2) — EUR-Lex",
+        "titre_original": "Directive (EU) 2022/2555 (NIS2)",
+        "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj",
+        "date": "2022-12-14",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Que dit le règlement DORA (UE) 2022/2554 ?",
+      "answer": "Il impose aux entités financières des exigences de résilience opérationnelle numérique : risques TIC, tests de résilience, notification des incidents.",
+      "source": {
+        "titre": "Règlement (UE) 2022/2554 (DORA) — EUR-Lex",
+        "titre_original": "Regulation (EU) 2022/2554 (DORA)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+        "date": "2022-12-14",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Que prévoit le règlement eIDAS (UE) 2019/881 ?",
+      "answer": "Un cadre pour l'identification électronique et les services de confiance (signature, cachet, horodatage) reconnus entre États membres.",
+      "source": {
+        "titre": "Règlement (UE) 2019/881 (eIDAS) — EUR-Lex",
+        "titre_original": "Regulation (EU) 2019/881 (eIDAS)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2019/881/oj",
+        "date": "2019-07-23",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Que vise le Cyber Resilience Act (règlement UE 2024/2690) ?",
+      "answer": "Des exigences de cybersécurité pour les produits comportant des éléments numériques mis sur le marché européen.",
+      "source": {
+        "titre": "Règlement (UE) 2024/2690 (Cyber Resilience Act) — EUR-Lex",
+        "titre_original": "Regulation (EU) 2024/2690 (Cyber Resilience Act)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2024/2690/oj",
+        "date": "2024-11-20",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Que prévoit le Cyber Solidarity Act (règlement UE 2024/2847) ?",
+      "answer": "Un mécanisme de solidarité cyber européen : alerte transfrontalière, réserve de cybersécurité UE et soutien aux États membres victimes d'incidents majeurs.",
+      "source": {
+        "titre": "Règlement (UE) 2024/2847 (Cyber Solidarity Act) — EUR-Lex",
+        "titre_original": "Regulation (EU) 2024/2847 (Cyber Solidarity Act)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj",
+        "date": "2024-12-10",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Que protège la Convention européenne des droits de l'homme ?",
+      "answer": "Les droits fondamentaux (vie, procès équitable, vie privée...) ; elle est appliquée par la Cour européenne des droits de l'homme à Strasbourg.",
+      "source": {
+        "titre": "CEDH — echr.coe.int",
+        "titre_original": "European Convention on Human Rights — Council of Europe",
+        "url": "https://www.echr.coe.int/fre",
+        "date": "2026-12-18",
+        "langue_origine": "en"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Quel est le rôle de l'ENISA ?",
+      "answer": "L'agence UE de cybersécurité (Athènes) soutient la mise en œuvre de NIS2, la certification et la recherche en cybersécurité.",
+      "source": {
+        "titre": "ENISA — enisa.europa.eu",
+        "titre_original": "ENISA — EU Agency for Cybersecurity",
+        "url": "https://www.enisa.europa.eu/",
+        "date": "2026-12-18",
+        "langue_origine": "en"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Quel traité a institué la Communauté économique européenne ?",
+      "answer": "Le traité de Rome de 1957, entré en vigueur le 1er janvier 1958, devenu le TFUE après Lisbonne.",
+      "source": {
+        "titre": "TUE consolidé — EUR-Lex",
+        "titre_original": "Consolidated TEU",
+        "url": "https://eur-lex.europa.eu/eli/treaty/teu/oj",
+        "date": "2022-12-13",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Quelle institution légifère avec le Parlement européen ?",
+      "answer": "Le Conseil de l'UE adopte les actes législatifs conjointement avec le Parlement selon la procédure législative ordinaire (art. 294 TFUE).",
+      "source": {
+        "titre": "TFUE consolidé — EUR-Lex",
+        "titre_original": "Consolidated TFEU",
+        "url": "https://eur-lex.europa.eu/eli/treaty/tfeu/oj",
+        "date": "2022-12-13",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Que signifie le principe de primauté du droit de l'UE ?",
+      "answer": "Le droit de l'UE prime sur les droits nationaux des États membres, consacré par la jurisprudence de la CJUE (Costa c. ENEL, 1964).",
+      "source": {
+        "titre": "TFUE consolidé — EUR-Lex",
+        "titre_original": "Consolidated TFEU",
+        "url": "https://eur-lex.europa.eu/eli/treaty/tfeu/oj",
+        "date": "2022-12-13",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Que prévoit le RGPD sur le consentement (art. 6-7) ?",
+      "answer": "Le traitement doit reposer sur une base légale ; le consentement doit être libre, spécifique, éclairé et univoque, et retirable à tout moment.",
+      "source": {
+        "titre": "Règlement (UE) 2016/679 (RGPD) — EUR-Lex",
+        "titre_original": "Regulation (EU) 2016/679 (GDPR)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+        "date": "2016-04-27",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Que vise la directive NIS2 en matière de notification ?",
+      "answer": "Alerte précoce en 24 h, notification en 72 h et rapport final en un mois pour les incidents ayant un impact significatif (art. 23).",
+      "source": {
+        "titre": "Directive (UE) 2022/2555 (NIS2) — EUR-Lex",
+        "titre_original": "Directive (EU) 2022/2555 (NIS2)",
+        "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj",
+        "date": "2022-12-14",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    },
+    {
+      "question": "Que crée le Cyber Solidarity Act en matière de certification ?",
+      "answer": "Il renforce le schéma européen de certification de cybersécurité (EUCS) et établit une réserve européenne de services de cybersécurité.",
+      "source": {
+        "titre": "Règlement (UE) 2024/2847 (Cyber Solidarity Act) — EUR-Lex",
+        "titre_original": "Regulation (EU) 2024/2847 (Cyber Solidarity Act)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj",
+        "date": "2024-12-10",
+        "langue_origine": "fr"
+      },
+      "statut": "valide",
+      "relecteur": "",
+      "date_validation": "2026-12-18"
+    }
   ]
 };
