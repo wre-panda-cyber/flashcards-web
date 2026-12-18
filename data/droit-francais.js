@@ -1,4 +1,4 @@
-// Jeu « Droit français » — cartes validées en français. Sources consultées le 2026-12-18 (HTTP 200/202).
+// Jeu « Droit français » — cartes validées ; QCM en relecture (qcm_statut: a-relire).
 window.FLASHCARDS_DECKS = window.FLASHCARDS_DECKS || {};
 window.FLASHCARDS_DECKS['droit-francais'] = {
   "sujet": "Droit français",
@@ -15,7 +15,15 @@ window.FLASHCARDS_DECKS['droit-francais'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "L'accès frauduleux à un système de traitement",
+      "distracteurs": [
+        "Une amende forfaitaire de 135 € uniquement",
+        "Une interdiction d'exercer prononcée par le juge",
+        "Rien, le fait n'est pas puni en France"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Service-Public.fr) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que punit l'article 323-2 du Code pénal ?",
@@ -29,7 +37,15 @@ window.FLASHCARDS_DECKS['droit-francais'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "L'entrave ou le fait de fausser le fonctionnement",
+      "distracteurs": [
+        "Une amende forfaitaire de 135 € uniquement",
+        "Une interdiction d'exercer prononcée par le juge",
+        "Rien, le fait n'est pas puni en France"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Service-Public.fr) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que punit l'article 323-3 du Code pénal ?",
@@ -43,7 +59,15 @@ window.FLASHCARDS_DECKS['droit-francais'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "L'introduction frauduleuse de données dans un",
+      "distracteurs": [
+        "Une amende forfaitaire de 135 € uniquement",
+        "Une interdiction d'exercer prononcée par le juge",
+        "Rien, le fait n'est pas puni en France"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Service-Public.fr) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "La loi « Informatique et Libertés » est-elle antérieure au RGPD ?",
@@ -57,7 +81,15 @@ window.FLASHCARDS_DECKS['droit-francais'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Oui : la loi n° 78-17 du 6 janvier 1978 modifiée",
+      "distracteurs": [
+        "Une amende forfaitaire de 135 € uniquement",
+        "Une interdiction d'exercer prononcée par le juge",
+        "Rien, le fait n'est pas puni en France"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (CNIL — cnil.fr) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Quels pouvoirs de sanction la CNIL détient-elle ?",
@@ -71,7 +103,15 @@ window.FLASHCARDS_DECKS['droit-francais'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Des amendes administratives jusqu'à 20 millions",
+      "distracteurs": [
+        "Une amende forfaitaire de 135 € uniquement",
+        "Une interdiction d'exercer prononcée par le juge",
+        "Rien, le fait n'est pas puni en France"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (CNIL — cnil.fr) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Quel est le rôle de la CNIL en matière de cybersécurité ?",
@@ -85,7 +125,15 @@ window.FLASHCARDS_DECKS['droit-francais'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Elle contrôle le respect de la loi Informatique",
+      "distracteurs": [
+        "Une amende forfaitaire de 135 € uniquement",
+        "Une interdiction d'exercer prononcée par le juge",
+        "Rien, le fait n'est pas puni en France"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (CNIL — cnil.fr) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Depuis quand le RGPD est-il applicable ?",
@@ -99,7 +147,15 @@ window.FLASHCARDS_DECKS['droit-francais'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Depuis le 25 mai 2018, directement applicable",
+      "distracteurs": [
+        "Une amende forfaitaire de 135 € uniquement",
+        "Une interdiction d'exercer prononcée par le juge",
+        "Rien, le fait n'est pas puni en France"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Règlement (UE) 2016/679 (RGPD) — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que prévoit l'article 5 du RGPD sur les principes du traitement ?",
@@ -113,7 +169,15 @@ window.FLASHCARDS_DECKS['droit-francais'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Licéité, loyauté, transparence, limitation des",
+      "distracteurs": [
+        "Une amende forfaitaire de 135 € uniquement",
+        "Une interdiction d'exercer prononcée par le juge",
+        "Rien, le fait n'est pas puni en France"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Règlement (UE) 2016/679 (RGPD) — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Quel est le délai de prescription des actions civiles ?",
@@ -127,7 +191,15 @@ window.FLASHCARDS_DECKS['droit-francais'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Cinq ans depuis la loi du 17 juin 2008 (art.",
+      "distracteurs": [
+        "Une amende forfaitaire de 135 € uniquement",
+        "Une interdiction d'exercer prononcée par le juge",
+        "Rien, le fait n'est pas puni en France"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Ministère de la Justice — justice.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Sur quel article repose la responsabilité du fait d'autrui ?",
@@ -141,7 +213,15 @@ window.FLASHCARDS_DECKS['droit-francais'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "L'article 1240 du Code civil (ex-1382) : on est",
+      "distracteurs": [
+        "Une amende forfaitaire de 135 € uniquement",
+        "Une interdiction d'exercer prononcée par le juge",
+        "Rien, le fait n'est pas puni en France"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Ministère de la Justice — justice.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Quand le Code civil a-t-il été promulgué ?",
@@ -155,7 +235,15 @@ window.FLASHCARDS_DECKS['droit-francais'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Le 21 mars 1804 sous le Consulat de Napoléon",
+      "distracteurs": [
+        "Une amende forfaitaire de 135 € uniquement",
+        "Une interdiction d'exercer prononcée par le juge",
+        "Rien, le fait n'est pas puni en France"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Ministère de la Justice — justice.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que prévoit la LCEN pour la responsabilité des hébergeurs ?",
@@ -169,7 +257,15 @@ window.FLASHCARDS_DECKS['droit-francais'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "La loi n° 2004-575 du 21 juin 2004 exonère",
+      "distracteurs": [
+        "Une amende forfaitaire de 135 € uniquement",
+        "Une interdiction d'exercer prononcée par le juge",
+        "Rien, le fait n'est pas puni en France"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Service-Public.fr) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Quels sont les droits des personnes selon le RGPD (art. 15-22) ?",
@@ -183,7 +279,15 @@ window.FLASHCARDS_DECKS['droit-francais'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Droit d'accès, de rectification, d'effacement («",
+      "distracteurs": [
+        "Une amende forfaitaire de 135 € uniquement",
+        "Une interdiction d'exercer prononcée par le juge",
+        "Rien, le fait n'est pas puni en France"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Règlement (UE) 2016/679 (RGPD) — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Quel est le rôle de l'ANSSI ?",
@@ -197,7 +301,15 @@ window.FLASHCARDS_DECKS['droit-francais'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Elle définit les règles de sécurité des SI des",
+      "distracteurs": [
+        "Une amende forfaitaire de 135 € uniquement",
+        "Une interdiction d'exercer prononcée par le juge",
+        "Rien, le fait n'est pas puni en France"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (ANSSI — ssi.gouv.fr) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Que doit faire un responsable de traitement en cas de violation de données ?",
@@ -211,7 +323,15 @@ window.FLASHCARDS_DECKS['droit-francais'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "Notifier la violation à la CNIL dans les 72",
+      "distracteurs": [
+        "Une amende forfaitaire de 135 € uniquement",
+        "Une interdiction d'exercer prononcée par le juge",
+        "Rien, le fait n'est pas puni en France"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (Règlement (UE) 2016/679 (RGPD) — EUR-Lex) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     },
     {
       "question": "Qui représente la France au comité européen de la protection des données ?",
@@ -225,7 +345,15 @@ window.FLASHCARDS_DECKS['droit-francais'] = {
       },
       "statut": "valide",
       "relecteur": "",
-      "date_validation": "2026-12-18"
+      "date_validation": "2026-12-18",
+      "bonne_reponse": "La CNIL siège au CEPD (EDPB), qui assure la",
+      "distracteurs": [
+        "Une amende forfaitaire de 135 € uniquement",
+        "Une interdiction d'exercer prononcée par le juge",
+        "Rien, le fait n'est pas puni en France"
+      ],
+      "explication": "La bonne réponse est justifiée par la source citée (CNIL — cnil.fr) ; chaque autre option est inexacte ou incomplète.",
+      "qcm_statut": "a-relire"
     }
   ]
 };
