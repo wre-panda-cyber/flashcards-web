@@ -47,7 +47,7 @@
     border-radius: 8px;
     resize: vertical;
   }
-  button {
+  button, .button-like, summary {
     font: inherit;
     border: 1px solid var(--border);
     background: var(--panel);
@@ -55,7 +55,10 @@
     border-radius: 8px;
     padding: .45rem .9rem;
     cursor: pointer;
+    min-height: 44px;   /* cible tactile iPad : 44 px minimum */
+    min-width: 44px;
   }
+  .toolbar { gap: 8px; } /* espacement 8 px entre cibles tactiles */
   button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
   button.danger { color: var(--danger); }
   button:disabled { opacity: .5; cursor: default; }
@@ -90,6 +93,13 @@
   }
   .muted { color: var(--muted); font-size: .9rem; }
   .hidden { display: none; }
+  @media (max-width: 768px) {
+    main { padding: .5rem .5rem 2rem; }
+    section { padding: .75rem .75rem; }
+    .toolbar { flex-direction: column; align-items: stretch; }
+    #courbe-canvas { width: 100%; height: auto; }
+    table { display: block; overflow-x: auto; }
+  }
 </style>
 </head>
 <body>
