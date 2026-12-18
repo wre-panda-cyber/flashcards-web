@@ -8,6 +8,14 @@
       "extrait": "(aucun extrait disponible — consulter la source)",
       "http": 202,
       "statut": "a-relire"
+    },
+    {
+      "titre": "Agence nationale de la sécurité des systèmes d'information — ANSSI",
+      "url": "https://www.ssi.gouv.fr/",
+      "date_recuperation": "2026-12-18",
+      "extrait": "Agence nationale de la sécurité des systèmes d'information — ANSSI Contenu Menu Pied de page république française Rechercher Menu ANSSI Agence nationale de la sécurité des systèmes d'information Incident Ouvre une nouvelle fenêtre FR – Français FR - Français EN - Anglais Fermer Rechercher Rechercher…",
+      "http": 200,
+      "statut": "a-relire"
     }
   ]
 }

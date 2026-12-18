@@ -53,7 +53,10 @@ def lire_sources(chemin):
             sujet = ligne.split(":", 1)[0].strip()
             sources.setdefault(sujet, [])
         elif ligne.lstrip().startswith("- ") and sujet:
-            sources[sujet].append(ligne.lstrip()[2:].strip())
+            url = ligne.lstrip()[2:].strip()
+            url = re.split(r"\s+#", url)[0].strip()  # commentaire inline « # testée OK le … »
+            if url:
+                sources[sujet].append(url)
     return sources
 
 
