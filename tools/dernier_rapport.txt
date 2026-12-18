@@ -1,0 +1,10 @@
+Rapport du 2026-12-18T09:10:19+00:00
+Sources en échec : 8
+- [nis2] https://www.ssi.gouv.fr/agence/cybersecurite/la-directive-nis-2/ -> HTTPError: HTTP Error 404: Not Found
+- [iso27001] https://www.iso.org/isoiec-27001-information-security.html -> HTTPError: HTTP Error 403: Forbidden
+- [droit-francais] https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070721 -> HTTPError: HTTP Error 403: Forbidden
+- [droit-francais] https://www.cnil.fr/fr/composition-et-organisation -> HTTPError: HTTP Error 404: Not Found
+- [droit-international] https://www.icj-cij.org/fr/la-cour -> HTTPError: HTTP Error 404: Not Found
+- [geopolitique] https://www.vie-publique.fr/dicogeo/geopolitique -> HTTPError: HTTP Error 503: Service Unavailable
+- [geopolitique] https://www.diplomatie.gouv.fr/fr/le-ministere-et-son-reseau/ -> HTTPError: HTTP Error 404: Not Found
+- [guerre-economique] https://www.vie-publique.fr/dicogeo/guerre-economique -> HTTPError: HTTP Error 503: Service Unavailable
