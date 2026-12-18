@@ -308,7 +308,60 @@
     return annee + '-W' + (num < 10 ? '0' + num : num);
   }
 
+  /*
+   * Export CSV du journal : séparateur « ; », en-tête fixe, CRLF.
+   * Le BOM UTF-8 est ajouté au téléchargement (Blob), pas ici.
+   */
+  function journalToCsv(events) {
+    function champ(v) {
+      return '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"';
+    }
+    var lignes = ['date;sujet;carte;note;intervalle_avant;intervalle_apres;duree_secondes'];
+    (events || []).forEach(function (e) {
+      lignes.push([e.date, e.sujet, e.carte, e.note, e.intervalle_avant, e.intervalle_apres, e.duree_secondes]
+        .map(champ).join(';'));
+    });
+    return lignes.join('\r\n') + '\r\n';
+  }
+
+  /* Export JSON complet : journal + état des cartes. */
+  function exportStateJson(cards, journal) {
+    return JSON.stringify({ version: 1, exporte_le: new Date().toISOString(), cartes: cards || [], journal: journal || [] }, null, 2);
+  }
+
+  /*
+   * Validation d'un fichier JSON d'import.
+   * @returns {{ok: boolean, error?: string, data?: {cartes: Array, journal: Array}}}
+   */
+  function validateImportJson(text) {
+    var obj;
+    try {
+      obj = JSON.parse(text);
+    } catch (e) {
+      return { ok: false, error: 'Fichier JSON invalide : ' + e.message };
+    }
+    if (!obj || typeof obj !== 'object' || Array.isArray(obj)) {
+      return { ok: false, error: 'Fichier invalide : objet attendu à la racine.' };
+    }
+    if (!Array.isArray(obj.cartes) || !Array.isArray(obj.journal)) {
+      return { ok: false, error: 'Fichier invalide : champs « cartes » et « journal » (tableaux) requis.' };
+    }
+    for (var i = 0; i < obj.cartes.length; i++) {
+      var c = obj.cartes[i];
+      if (!c || typeof c.question !== 'string' || typeof c.answer !== 'string') {
+        return { ok: false, error: 'Carte invalide à l\'index ' + i + ' (question/réponse requises).' };
+      }
+    }
+    for (var j = 0; j < obj.journal.length; j++) {
+      var ev = obj.journal[j];
+      if (!ev || typeof ev.date !== 'string' || typeof ev.note !== 'number') {
+        return { ok: false, error: 'Événement invalide à l\'index ' + j + ' (date et note requises).' };
+      }
+    }
+    return { ok: true, data: { cartes: obj.cartes, journal: obj.journal } };
+  }
+
   return { parseText, schedule, dueDate, toCsv, validateDeck, addCardToDeck, splitSession,
     JOURNAL_KEY, JOURNAL_LIMIT, makeEvent, appendEvent, loadJournal, saveJournal,
-    computeStats, semaineISO };
+    computeStats, semaineISO, journalToCsv, exportStateJson, validateImportJson };
 });

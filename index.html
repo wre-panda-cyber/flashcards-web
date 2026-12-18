@@ -151,6 +151,14 @@
       <button id="btn-study" class="primary">Lancer la révision</button>
       <button id="btn-export">Exporter en CSV (Anki)</button>
     </div>
+    <div class="toolbar">
+      <button id="btn-export-journal">Exporter le journal (CSV)</button>
+      <button id="btn-export-json">Exporter la sauvegarde (JSON)</button>
+      <label class="button-like" for="import-json-file">Importer un JSON…</label>
+      <input type="file" id="import-json-file" accept=".json" class="hidden">
+    </div>
+    <p class="muted">⚠ Les données sont dans ce navigateur. Exportez régulièrement.</p>
+    <p class="muted hidden" id="import-msg" role="alert"></p>
     <p class="muted hidden" id="topic-msg"></p>
     <p class="muted hidden" id="no-source-msg"></p>
     <div id="card-list"></div>
@@ -579,6 +587,49 @@
   window.addEventListener('resize', function () {
     var stats = window.FlashcardsCore.computeStats(cards, journal, Date.now(), 21);
     drawCourbe(stats.courbe);
+  });
+
+  function downloadBlob(nom, contenu, type) {
+    var blob = new Blob([contenu], { type: type });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = nom;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  }
+
+  document.getElementById('btn-export-journal').addEventListener('click', function () {
+    downloadBlob('journal-revision.csv', '\ufeff' + window.FlashcardsCore.journalToCsv(journal), 'text/csv;charset=utf-8');
+  });
+  document.getElementById('btn-export-json').addEventListener('click', function () {
+    downloadBlob('flashcards-sauvegarde.json', window.FlashcardsCore.exportStateJson(cards, journal), 'application/json;charset=utf-8');
+  });
+  document.getElementById('import-json-file').addEventListener('change', function (ev) {
+    var file = ev.target.files && ev.target.files[0];
+    if (!file) return;
+    var msg = document.getElementById('import-msg');
+    var reader = new FileReader();
+    reader.onload = function () {
+      var res = window.FlashcardsCore.validateImportJson(String(reader.result));
+      if (!res.ok) {
+        msg.textContent = 'Import refusé : ' + res.error;
+        msg.classList.remove('hidden');
+        return;
+      }
+      cards = res.data.cartes;
+      journal = res.data.journal;
+      save();
+      saveJournalSafe();
+      renderCards();
+      renderDashboard();
+      msg.textContent = 'Import réussi : ' + cards.length + ' carte(s), ' + journal.length + ' événement(s).';
+      msg.classList.remove('hidden');
+    };
+    reader.readAsText(file);
+    ev.target.value = '';
   });
 
   renderCards();
