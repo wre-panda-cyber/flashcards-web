@@ -395,8 +395,73 @@
     };
   }
 
+  /*
+   * Mode QCM.
+   * Une carte QCM valide a : bonne_reponse, exactement 3 distracteurs
+   * (uniques, différents de la bonne réponse), une explication non vide,
+   * et 4 réponses de longueur voisine (écart max 30 %).
+   * Une carte sans ces champs reste utilisable en mode « carte » classique.
+   */
+  function validateQcmCard(card) {
+    var erreurs = [];
+    if (!card || typeof card.bonne_reponse !== 'string' || !card.bonne_reponse.trim()) {
+      erreurs.push('bonne_reponse absente');
+    }
+    var d = card && card.distracteurs;
+    if (!Array.isArray(d) || d.length !== 3) {
+      erreurs.push('exactement 3 distracteurs requis');
+    } else {
+      var tous = d.concat([card.bonne_reponse || '']);
+      var vus = {};
+      tous.forEach(function (t) {
+        var k = String(t).trim().toLowerCase();
+        if (vus[k]) erreurs.push('réponses en double : « ' + t + ' »');
+        vus[k] = true;
+      });
+      d.forEach(function (t) {
+        if (String(t).trim().toLowerCase() === String(card.bonne_reponse || '').trim().toLowerCase()) {
+          erreurs.push('un distracteur est identique à la bonne réponse');
+        }
+      });
+      // longueur voisine : écart max 30 % entre la plus courte et la plus longue
+      var longueurs = tous.map(function (t) { return String(t).length; });
+      var min = Math.min.apply(null, longueurs), max = Math.max.apply(null, longueurs);
+      if (min > 0 && (max - min) / min > 0.30) {
+        erreurs.push('longueurs de réponses trop inégales (écart > 30 %)');
+      }
+    }
+    if (!card || typeof card.explication !== 'string' || !card.explication.trim()) {
+      erreurs.push('explication absente');
+    }
+    return { ok: erreurs.length === 0, errors: erreurs };
+  }
+
+  function estQcm(card) {
+    return !!(card && Array.isArray(card.distracteurs) && card.distracteurs.length === 3 && card.bonne_reponse);
+  }
+
+  /* Mélange Fisher-Yates avec rng injectable (testable). */
+  function shuffle(arr, rng) {
+    var r = rng || Math.random;
+    var a = (arr || []).slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(r() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+
+  /* Construit les 4 options d'un QCM, mélangées à chaque affichage. */
+  function qcmOptions(card, rng) {
+    var options = [{ texte: card.bonne_reponse, bonne: true }];
+    (card.distracteurs || []).forEach(function (d) {
+      options.push({ texte: d, bonne: false });
+    });
+    return shuffle(options, rng);
+  }
+
   return { parseText, schedule, dueDate, toCsv, validateDeck, addCardToDeck, splitSession,
     JOURNAL_KEY, JOURNAL_LIMIT, makeEvent, appendEvent, loadJournal, saveJournal,
     computeStats, semaineISO, journalToCsv, exportStateJson, validateImportJson,
-    resetCardsState, makeResetEvent };
+    resetCardsState, makeResetEvent, validateQcmCard, estQcm, shuffle, qcmOptions };
 });
