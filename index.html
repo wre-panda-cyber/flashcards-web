@@ -344,6 +344,23 @@
     });
   }
 
+  els.btnExport.addEventListener('click', function () {
+    if (cards.length === 0) {
+      window.alert('Aucune carte à exporter.');
+      return;
+    }
+    var csv = window.FlashcardsCore.toCsv(cards);
+    var blob = new Blob(['﻿' + csv], { type: 'text/csv;charset=utf-8' });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = 'flashcards-export.csv';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  });
+
   renderCards();
 })();
 </script>
